@@ -182,12 +182,20 @@ p {
 .site-nav {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  justify-content: flex-end;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
   gap: 4px 6px;
+  min-width: 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.site-nav::-webkit-scrollbar {
+  display: none;
 }
 
 .site-nav a {
+  flex: 0 0 auto;
   color: var(--ink-2);
   font-size: 0.92rem;
   font-weight: 600;
@@ -1592,10 +1600,6 @@ input::placeholder {
   .brand-name {
     font-size: 1.02rem;
   }
-  .site-nav a {
-    font-size: 0.84rem;
-    padding: 6px 7px;
-  }
   .hero {
     padding: 30px 0 8px;
   }
@@ -1943,20 +1947,6 @@ input[type="month"]:focus {
   }
   .je-lines li {
     font-size: 0.82rem;
-  }
-}
-
-/* 모바일 헤더: 메뉴 4개(자영업·급여·회계·소개)가 390px에서 한 줄에 들어가도록 */
-@media (max-width: 640px) {
-  .header-inner {
-    gap: 6px;
-  }
-  .site-nav {
-    gap: 2px;
-  }
-  .site-nav a {
-    font-size: 0.78rem;
-    padding: 5px 5px;
   }
 }
 
@@ -2318,6 +2308,7 @@ details.sim-panel[open] > summary {
   outline-offset: 2px;
 }
 #calculator,
+.section,
 .ref-group,
 details.ref-fold,
 details.journal-filter-fold {
@@ -2883,7 +2874,7 @@ details.journal-filter-fold > summary:focus-visible {
   text-align: right;
 }
 
-/* 모바일 헤더: 메뉴 5개(자영업·급여·회계·금융·소개)가 390px에서 한 줄에 들어가도록 */
+/* 모바일 헤더: 메뉴 7개는 한 줄 유지 + nav 내부만 가로 스크롤(페이지 가로 넘침 0) */
 @media (max-width: 640px) {
   .header-inner {
     gap: 5px;
