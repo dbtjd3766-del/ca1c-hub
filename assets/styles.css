@@ -1669,3 +1669,293 @@ input::placeholder {
     scroll-behavior: auto !important;
   }
 }
+
+/* ───────── 회계·분개 도구 3종 (계정과목·분개 / 적격증빙 / 감가상각) ───────── */
+input[type="month"] {
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: 11px 12px;
+  height: 46px;
+  transition: border-color 0.14s ease, box-shadow 0.14s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+input[type="month"]:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(29, 91, 214, 0.16);
+}
+
+.journal-amount-row {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  gap: 12px;
+  align-items: end;
+  margin-top: 14px;
+}
+.journal-amount-note {
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.55;
+  padding-bottom: 4px;
+}
+.journal-count {
+  margin-top: 12px;
+  font-size: 0.84rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+.journal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+.journal-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  box-shadow: var(--shadow-sm);
+}
+.journal-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.journal-cat {
+  align-self: flex-start;
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+.journal-title {
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+}
+.journal-kw {
+  font-size: 0.78rem;
+  color: var(--muted-2);
+  line-height: 1.45;
+}
+.journal-acct {
+  font-size: 0.85rem;
+  color: var(--ink-2);
+}
+.journal-acct .acct-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--muted);
+  margin-right: 4px;
+}
+.journal-acct strong {
+  color: var(--accent-dark);
+  font-weight: 800;
+}
+.journal-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px;
+  background: #f8faff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px;
+  min-width: 0;
+}
+.je-col {
+  min-width: 0;
+}
+.je-side {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #fff;
+  background: var(--accent);
+  padding: 1px 8px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+  line-height: 1.5;
+}
+.je-credit .je-side {
+  background: var(--teal);
+}
+.je-lines {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+.je-lines li {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+.je-acct {
+  color: var(--ink-2);
+  word-break: keep-all;
+  min-width: 0;
+}
+.je-amt {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--ink);
+}
+.journal-meta {
+  display: grid;
+  gap: 6px;
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+}
+.journal-meta dt {
+  font-weight: 800;
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin-bottom: 1px;
+}
+.journal-meta dd {
+  margin: 0;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+.vat-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 1px 7px;
+  border-radius: 999px;
+  margin-right: 4px;
+  white-space: nowrap;
+}
+.vat-badge.is-o { background: var(--good-soft); color: var(--good); }
+.vat-badge.is-d { background: var(--warn-soft); color: var(--warn); }
+.vat-badge.is-x { background: var(--bad-soft); color: var(--bad); }
+.vat-badge.is-na { background: #eef1f6; color: var(--muted); }
+.vat-badge.is-s { background: var(--accent-soft); color: var(--accent-dark); }
+.journal-copy {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 8px 12px;
+  font-size: 0.82rem;
+}
+.form-note {
+  margin-top: 12px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.result-checklist {
+  margin-top: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 13px 15px;
+}
+.result-checklist h3 {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--ink-2);
+  margin-bottom: 4px;
+}
+.check-list {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+  font-size: 0.86rem;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+.check-list li::marker {
+  color: var(--accent);
+  font-weight: 800;
+}
+.stat.is-d {
+  background: var(--warn-soft);
+  border-color: #f0d3a8;
+}
+.stat.is-d .stat-value {
+  color: var(--warn);
+}
+.journal-two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.journal-box {
+  background: #f8faff;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 12px;
+  min-width: 0;
+}
+.journal-box h3 {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--ink-2);
+  margin-bottom: 8px;
+}
+.journal-box .journal-entry {
+  background: var(--surface);
+}
+.je-empty {
+  font-size: 0.82rem;
+  color: var(--muted);
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 640px) {
+  .journal-amount-row {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+  .journal-amount-note {
+    padding-bottom: 0;
+  }
+  .journal-entry {
+    grid-template-columns: 1fr;
+  }
+  .journal-grid {
+    grid-template-columns: 1fr;
+  }
+  .je-lines li {
+    font-size: 0.82rem;
+  }
+}
+
+/* 모바일 헤더: 메뉴 4개(자영업·급여·회계·소개)가 390px에서 한 줄에 들어가도록 */
+@media (max-width: 640px) {
+  .header-inner {
+    gap: 6px;
+  }
+  .site-nav {
+    gap: 2px;
+  }
+  .site-nav a {
+    font-size: 0.78rem;
+    padding: 5px 5px;
+  }
+}

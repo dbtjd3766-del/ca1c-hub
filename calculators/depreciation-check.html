@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>감가상각·소모품비(100만원) 판정기 — 정액법·정률법 스케줄 | 똑딱계산</title>
+<meta name="description" content="취득가액·품목 유형·내용연수·취득일·상각 방법(정액법·정률법)을 입력하면 거래단위별 100만원 이하 즉시비용(소모품비)과 자산 감가상각 대상을 판정하고, 첫해 월할 상각을 반영한 연도별 감가상각비·장부가액 스케줄과 취득·결산 분개를 보여드립니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://calcddok.com/calculators/depreciation-check.html">
+<meta name="theme-color" content="#1d5bd6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="감가상각·소모품비(100만원) 판정기 — 정액법·정률법 스케줄 | 똑딱계산">
+<meta property="og:description" content="취득가액·품목 유형·내용연수·취득일·상각 방법(정액법·정률법)을 입력하면 거래단위별 100만원 이하 즉시비용(소모품비)과 자산 감가상각 대상을 판정하고, 첫해 월할 상각을 반영한 연도별 감가상각비·장부가액 스케줄과 취득·결산 분개를 보여드립니다.">
+<meta property="og:url" content="https://calcddok.com/calculators/depreciation-check.html">
+<meta property="og:image" content="https://calcddok.com/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="감가상각·소모품비(100만원) 판정기 — 정액법·정률법 스케줄 | 똑딱계산">
+<meta name="twitter:description" content="취득가액·품목 유형·내용연수·취득일·상각 방법(정액법·정률법)을 입력하면 거래단위별 100만원 이하 즉시비용(소모품비)과 자산 감가상각 대상을 판정하고, 첫해 월할 상각을 반영한 연도별 감가상각비·장부가액 스케줄과 취득·결산 분개를 보여드립니다.">
+<meta name="twitter:image" content="https://calcddok.com/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d5bd6'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"100만원 기준은 부가세를 포함한 금액인가요?","acceptedAnswer":{"@type":"Answer","text":"부가가치세 매입세액을 공제받는 사업자는 공급가액(부가세 제외)이 취득가액입니다. 부가세가 포함된 카드 결제액이 1,100,000원이면 공급가액 1,000,000원으로 100만원 이하 즉시비용 대상입니다. 반대로 비영업용 소형승용차처럼 매입세액이 불공제되는 자산은 부가세 포함 금액이 취득가액이 됩니다."}},{"@type":"Question","name":"노트북·PC가 100만원을 넘어도 즉시 비용 처리할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"법인세법 시행령 제31조 제6항·소득세법 시행령 제67조 제7항은 개인용 컴퓨터(주변기기 포함), 전화기, 가구, 전기기구, 공구, 간판 등 열거 자산을 사업에 사용한 날이 속한 과세기간에 비용으로 계상하면 금액과 관계없이 손금·필요경비로 인정합니다. 다만 취득 자체가 자산성이 있는지, 사업 개시·확장용 대량 구매인지, 회계상 자산으로 계상하지 않았는지는 실무에서 세무사와 확인하세요."}},{"@type":"Question","name":"정액법과 정률법 중 무엇을 선택해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"사업자가 신고한 상각 방법을 계속 적용합니다. 신고하지 않으면 건축물·무형자산은 정액법, 그 밖의 유형자산은 정률법이 적용됩니다. 소프트웨어 등 무형자산은 정액법만 가능하며, 이익이 일정한 소규모 사업자는 매년 균등한 정액법이 계산과 관리가 쉽습니다."}},{"@type":"Question","name":"첫해 감가상각비는 왜 월할로 적어지나요?","acceptedAnswer":{"@type":"Answer","text":"법인세법 시행령 제26조 제9항·소득세법 시행령 제67조에 따라 사업연도 중에 취득해 사업에 사용한 자산은 사용한 날부터 그 사업연도 종료일까지의 월수에 비례해 상각합니다. 1월 미만의 일수는 1월로 세므로 7월에 취득하면 6/12, 12월에 취득하면 1/12이 첫해 상각비가 됩니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"감가상각·소모품비(100만원) 판정기 | 똑딱계산","url":"https://calcddok.com/calculators/depreciation-check.html","description":"취득가액·품목 유형·내용연수·취득일·상각 방법(정액법·정률법)을 입력하면 거래단위별 100만원 이하 즉시비용(소모품비)과 자산 감가상각 대상을 판정하고, 첫해 월할 상각을 반영한 연도별 감가상각비·장부가액 스케줄과 취득·결산 분개를 보여드립니다.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"회계·분개","item":"https://calcddok.com/index.html#accounting"},{"@type":"ListItem","position":3,"name":"감가상각·소모품비(100만원) 판정기","item":"https://calcddok.com/calculators/depreciation-check.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../index.html#accounting">회계·분개</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container breadcrumb-wrap"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#accounting">회계·분개</a><span aria-hidden="true">›</span><span aria-current="page">감가상각·소모품비(100만원) 판정기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">📉 회계·분개</span>
+    <h1>감가상각·소모품비(100만원) 판정기</h1>
+    <p class="lead">취득가액과 품목 유형·내용연수·취득일·상각 방법을 입력하면 거래단위별 100만원 이하 즉시비용(소모품비)과 자산 감가상각 대상을 판정하고, 첫해 월할 상각을 반영한 연도별 감가상각비·장부가액 스케줄과 취득·결산 분개를 보여드립니다.</p>
+    <div class="badges"><span class="pill pill-privacy">🔒 입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">정액법 · 정률법</span></div>
+  </section>
+
+  <section class="calc-card" id="calculator" aria-label="감가상각·소모품비 판정기">
+    <div class="calc-head">
+      <h2>자산 조건 입력 · 즉시 판정</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div class="field-grid">
+    <div class="field">
+      <label for="item-type">① 품목 유형</label>
+      <select id="item-type">
+        <option value="laptop" selected>노트북·PC·사무집기 (비품·5년)</option>
+        <option value="software">소프트웨어 (무형자산·5년)</option>
+        <option value="vehicle">차량 (차량운반구·5년)</option>
+        <option value="interior">인테리어·시설 (임차시설물·5년)</option>
+        <option value="machinery">기계장치 (기계장치·8년)</option>
+        <option value="other">기타 (비품·5년)</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="cost">② 취득가액</label>
+      <div class="input-wrap"><input id="cost" class="js-krw" type="text" inputmode="numeric" value="1,500,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="vat-mode">부가세 포함 여부</label>
+      <select id="vat-mode">
+        <option value="incl" selected>부가세 포함 금액</option>
+        <option value="excl">부가세 별도 금액(공급가액)</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="life">③ 사용 기간(내용연수) <span class="hint">(기본값 자동 · 직접 수정)</span></label>
+      <div class="input-wrap"><input id="life" type="number" inputmode="numeric" min="1" max="40" value="5"><span class="unit">년</span></div>
+    </div>
+    <div class="field">
+      <label for="buy-month">④ 취득일(연/월)</label>
+      <input id="buy-month" type="month" value="2026-01">
+    </div>
+    <div class="field">
+      <label for="method">⑤ 상각 방법</label>
+      <select id="method">
+        <option value="straight" selected>정액법 (매년 균등)</option>
+        <option value="declining">정률법 (잔액×상각률)</option>
+      </select>
+    </div>
+  </div>
+  <p class="form-note">100만원 기준은 거래단위별 취득가액(부가세 공제 대상은 공급가액, 불공제면 부가세 포함)이며, 사업 개시·확장용 취득과 고유 업무상 대량 보유 자산은 제외됩니다.</p>
+</form>
+
+<div class="result-panel" aria-live="polite">
+  <p class="result-label">100만원 기준 판정</p>
+  <div class="result-main" id="res-verdict">—</div>
+  <p class="result-note" id="res-status">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">취득가액(감가상각 기준)</span><span class="stat-value" id="res-cost">—</span><span class="stat-sub" id="res-cost-sub">—</span></div>
+    <div class="stat" id="stat-threshold"><span class="stat-label">100만원 기준</span><span class="stat-value" id="res-threshold">—</span><span class="stat-sub" id="res-threshold-sub">—</span></div>
+    <div class="stat"><span class="stat-label">내용연수 · 상각방법</span><span class="stat-value" id="res-life">—</span><span class="stat-sub" id="res-rate">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">첫해 감가상각비</span><span class="stat-value" id="res-first">—</span><span class="stat-sub" id="res-first-sub">—</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:520px" id="dep-table">
+      <thead><tr><th>연도</th><th class="num">감가상각비</th><th class="num">누계</th><th class="num">장부가액</th></tr></thead>
+      <tbody id="dep-tbody"></tbody>
+    </table>
+  </div>
+  <div class="journal-two">
+    <div class="journal-box" id="acq-journal">
+      <h3>취득 시 분개</h3>
+      <div class="journal-entry" id="acq-entry"></div>
+    </div>
+    <div class="journal-box" id="close-journal">
+      <h3>결산 시 분개 (첫해 감가상각)</h3>
+      <div class="journal-entry" id="close-entry"></div>
+    </div>
+  </div>
+  <div class="note-warn" id="res-note" hidden></div>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">📋 결과 복사</button>
+      <span class="copy-hint">참고용 추정치입니다 · 복사한 내용에는 기준일이 함께 담깁니다</span>
+    </div>
+  </section>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <section class="panel" id="example">
+      <h2>계산 예시</h2>
+      <p>부가세 포함 <strong>1,500,000원</strong>(공급가액 1,363,636원)짜리 노트북을 2026년 1월에 취득해 정액법·5년으로 상각하는 경우입니다.</p>
+      <div class="example-box">
+        <div class="example-steps">
+          <span>① 공급가액 1,500,000 ÷ 1.1 = <strong>1,363,636원</strong> (부가세 136,364원은 매입세액 공제)</span>
+          <span>② 취득가액 1,363,636원 &gt; 1,000,000원 → <strong>자산(비품) 감가상각 대상</strong> · 단, PC는 즉시비용 특례 확인</span>
+          <span>③ 정액법 5년: 연 상각비 1,363,636 × 20% = <strong>272,727원</strong> (첫해 1월 취득 → 12/12)</span>
+          <span>④ 장부가액: 1년차 말 1,090,909원 → 5년차 말 1,000원(비망가액)</span>
+          <span>⑤ 취득 시: (차변) 비품 1,363,636 · 부가세대급금 136,364 / (대변) 보통예금 1,500,000</span>
+          <span>⑥ 결산 시: (차변) 감가상각비 272,727 / (대변) 감가상각누계액 272,727</span>
+        </div>
+      </div>
+      <p class="table-caption">같은 노트북을 부가세 별도 900,000원에 샀다면 공급가액 900,000원 ≤ 1,000,000원으로 즉시비용(소모품비) 처리 대상입니다.</p>
+    </section>
+
+    <section class="panel tips-panel" id="tips" aria-labelledby="tips-title">
+  <h2 id="tips-title"><span class="tips-icon" aria-hidden="true">💡</span> 실전 활용 팁 · 자주 틀리는 포인트</h2>
+  <ul class="tip-list">
+<li class="tip-item"><strong class="tip-title">100만원은 &#x27;거래단위&#x27;와 &#x27;취득가액&#x27;으로 판단</strong><span class="tip-body">낱개로 100만원 이하라도 여러 부품이 합쳐져야 작동하는 설비라면 전체 금액으로 따지고, 각각 독립적으로 쓸 수 있는 물건은 하나씩 따집니다. 부가세 공제 대상은 공급가액, 소형승용차처럼 불공제면 부가세 포함 금액이 취득가액입니다. 사업 개시·확장을 위해 대량 구매한 자산과 고유 업무상 대량 보유하는 자산은 즉시비용 대상에서 빠집니다.</span></li>
+<li class="tip-item"><strong class="tip-title">즉시비용은 &#x27;사용한 해&#x27;에 계상해야 인정</strong><span class="tip-body">100만원 이하 자산은 사업에 사용한 날이 속하는 사업연도의 손비로 계상한 것에 한정해 인정됩니다. 올해 자산으로 올려 두고 내년에 비용으로 바꾸거나 신고 후 경정청구로 바꿀 수 없으니, 결산 전에 자산·비용 구분을 정해야 합니다. 이미 자산으로 계상했다면 정액법·정률법으로 감가상각합니다.</span></li>
+<li class="tip-item"><strong class="tip-title">감가상각은 신고한 방법을 계속 적용</strong><span class="tip-body">유형자산은 정액법·정률법 중 신고한 방법을, 무형자산은 정액법을 계속 적용합니다. 정률법은 잔액×상각률로 계산하고 미상각잔액이 취득가액의 5% 이하가 되는 해에 잔존 5%를 모두 상각하는데, 장부에는 비망가액 1,000원이 남습니다. 업무용승용차는 연 800만원 감가상각비 한도와 운행기록 등 업무 사용 비율을 별도로 확인하세요.</span></li>
+  </ul>
+</section>
+
+    <section class="panel" id="criteria">
+      <h2>판정 기준 &amp; 근거 법령</h2>
+
+<h3>2026년 현행 기준 (2026-12-22 확인)</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:540px">
+    <thead><tr><th>항목</th><th>기준</th><th>근거</th></tr></thead>
+    <tbody>
+      <tr><td>소액자산 즉시비용</td><td class="wrap">거래단위별 취득가액 100만원 이하 — 사용한 날이 속한 사업연도에 비용 계상</td><td class="wrap">법인세법 시행령 §31④⑤, 소득세법 시행령 §67④⑤</td></tr>
+      <tr><td>즉시비용 제외</td><td class="wrap">① 그 고유업무의 성질상 대량으로 보유하는 자산 ② 사업의 개시 또는 확장을 위하여 취득한 자산</td><td class="wrap">법인세법 시행령 §31④ 단서, 소득세법 시행령 §67④ 단서</td></tr>
+      <tr><td>금액 무관 열거 자산</td><td class="wrap">어구, 영화필름, 공구, 가구, 전기기구, 가스기기, 가정용 기구·비품, 시계, 시험·측정기기, 간판, 전화기(휴대용 포함), 개인용 컴퓨터(주변기기 포함)</td><td class="wrap">법인세법 시행령 §31⑥, 소득세법 시행령 §67⑦</td></tr>
+      <tr><td>상각 방법</td><td class="wrap">건축물·무형자산: 정액법 / 그 밖의 유형자산: 정률법 또는 정액법 (신고한 방법 계속 적용)</td><td class="wrap">법인세법 §23, 시행령 §26①, 소득세법 시행령 §64①</td></tr>
+      <tr><td>상각률 (5년 예)</td><td class="wrap">정액법 20.0% / 정률법 45.1%</td><td class="wrap">법인세법 시행규칙 별표 4 (정률법 상각률 ≈ 1 − 0.05^(1/n))</td></tr>
+      <tr><td>기준내용연수 예</td><td class="wrap">차량·운반구, 공구·기구·비품 5년(4~6년) / 기계장치 등은 업종별 5~15년 / 상용 소프트웨어 5년</td><td class="wrap">법인세법 시행규칙 별표 5·6, 국세청 상용소프트웨어 유권해석</td></tr>
+      <tr><td>첫해 월할</td><td class="wrap">사업에 사용한 날부터 사업연도 종료일까지 월수 / 12 (1월 미만 1월)</td><td class="wrap">법인세법 시행령 §26⑨, 소득세법 시행령 §67</td></tr>
+      <tr><td>잔존가액·비망가액</td><td class="wrap">정액법 잔존가액 0 / 정률법 잔존가액 취득가액의 5%를 5% 이하가 된 해에 가산 / 최종 장부가액은 5%와 1,000원 중 적은 금액</td><td class="wrap">법인세법 시행령 §26⑥⑦</td></tr>
+      <tr><td>업무용승용차</td><td class="wrap">감가상각비 연 800만원 한도, 업무 사용 비율·운행기록 적용 / 비영업용 소형승용차 매입세액 불공제</td><td class="wrap">법인세법 §27의2, 부가가치세법 §39①5호</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="table-caption">법령은 국가법령정보센터 현행 조문(법인세법 시행 2026.7.1, 법인세법 시행령 시행 2026.12.3, 법인세법 시행규칙 시행 2026.7.1)을 2026-12-22 기준으로 확인했습니다. 업종별 기준내용연수는 사업 내용에 따라 세무사와 확인하세요.</p>
+
+      <div class="note-warn"><strong>꼭 확인하세요.</strong> 100만원 이하 즉시비용은 사업에 사용한 날이 속한 사업연도의 손비로 계상한 것에 한정해 인정됩니다. 사업 개시·확장을 위한 대량 구매 자산, 고유 업무의 성질상 대량으로 보유하는 자산은 즉시비용 대상에서 제외되며, 업무용승용차는 별도의 감가상각비 한도와 운행기록 요건이 적용됩니다.</div>
+      <p class="disclaimer">※ 본 판정기는 일반 중소기업·개인사업자 실무를 위한 <strong>참고용 도구</strong>입니다. 업종별 기준내용연수, 자산성 판단, 신고 방법은 개별 사업의 사실관계에 따라 달라질 수 있으므로 특수 거래 및 최종 신고는 세무사 등 전문가나 국세청(126)에 확인하세요. 법령 기준일: 2026-12-22.</p>
+    </section>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item" open><summary>Q. 100만원 기준은 부가세를 포함한 금액인가요?</summary><div class="faq-a"><p>부가가치세 매입세액을 공제받는 사업자는 공급가액(부가세 제외)이 취득가액입니다. 부가세가 포함된 카드 결제액이 1,100,000원이면 공급가액 1,000,000원으로 100만원 이하 즉시비용 대상입니다. 반대로 비영업용 소형승용차처럼 매입세액이 불공제되는 자산은 부가세 포함 금액이 취득가액이 됩니다.</p></div></details>
+<details class="faq-item"><summary>Q. 노트북·PC가 100만원을 넘어도 즉시 비용 처리할 수 있나요?</summary><div class="faq-a"><p>법인세법 시행령 제31조 제6항·소득세법 시행령 제67조 제7항은 개인용 컴퓨터(주변기기 포함), 전화기, 가구, 전기기구, 공구, 간판 등 열거 자산을 사업에 사용한 날이 속한 과세기간에 비용으로 계상하면 금액과 관계없이 손금·필요경비로 인정합니다. 다만 취득 자체가 자산성이 있는지, 사업 개시·확장용 대량 구매인지, 회계상 자산으로 계상하지 않았는지는 실무에서 세무사와 확인하세요.</p></div></details>
+<details class="faq-item"><summary>Q. 정액법과 정률법 중 무엇을 선택해야 하나요?</summary><div class="faq-a"><p>사업자가 신고한 상각 방법을 계속 적용합니다. 신고하지 않으면 건축물·무형자산은 정액법, 그 밖의 유형자산은 정률법이 적용됩니다. 소프트웨어 등 무형자산은 정액법만 가능하며, 이익이 일정한 소규모 사업자는 매년 균등한 정액법이 계산과 관리가 쉽습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 첫해 감가상각비는 왜 월할로 적어지나요?</summary><div class="faq-a"><p>법인세법 시행령 제26조 제9항·소득세법 시행령 제67조에 따라 사업연도 중에 취득해 사업에 사용한 자산은 사용한 날부터 그 사업연도 종료일까지의 월수에 비례해 상각합니다. 1월 미만의 일수는 1월로 세므로 7월에 취득하면 6/12, 12월에 취득하면 1/12이 첫해 상각비가 됩니다.</p></div></details>
+      </div>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 도구</h2>
+<div class="related-grid">
+<a class="related-card" href="../calculators/account-journal.html"><span class="r-icon" aria-hidden="true">📒</span><span><span class="r-title">계정과목·분개 검색기</span><span class="r-sub">실무 사례 78건 분개 예시</span></span></a>
+<a class="related-card" href="../calculators/expense-evidence.html"><span class="r-icon" aria-hidden="true">🧾</span><span><span class="r-title">경비처리·적격증빙 판정기</span><span class="r-sub">3만원 기준·증빙불비 2%·부가세 공제</span></span></a>
+<a class="related-card" href="../calculators/vat-simplified.html"><span class="r-icon" aria-hidden="true">🧾</span><span><span class="r-title">간이과세자 부가가치세</span><span class="r-sub">자영업·셀러 마진</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+  var ITEMS = {
+    laptop: { label: '노트북·PC·사무집기', asset: '비품', life: 5, kind: 'tangible', listed: true },
+    software: { label: '소프트웨어', asset: '소프트웨어(무형자산)', life: 5, kind: 'intangible' },
+    vehicle: { label: '차량', asset: '차량운반구', life: 5, kind: 'vehicle' },
+    interior: { label: '인테리어·시설', asset: '임차시설물(시설장치)', life: 5, kind: 'tangible', hint: '임차 인테리어는 업종별 기준내용연수(예: 음식점 8년, 소매 5년 등)를 확인해 수정하세요.' },
+    machinery: { label: '기계장치', asset: '기계장치', life: 8, kind: 'tangible', hint: '기계장치는 업종별 기준내용연수 5~15년 범위 — 업종 확인 후 수정하세요.' },
+    other: { label: '기타', asset: '비품', life: 5, kind: 'tangible' }
+  };
+  var DECL_RATES = {2:0.777,3:0.632,4:0.528,5:0.451,6:0.394,7:0.349,8:0.313,9:0.284,10:0.259,11:0.239,12:0.221,13:0.206,14:0.193,15:0.182,16:0.171,17:0.162,18:0.154,19:0.146,20:0.140,21:0.133,22:0.128,23:0.123,24:0.118,25:0.113,26:0.109,27:0.106,28:0.102,29:0.099,30:0.096,31:0.093,32:0.090,33:0.087,34:0.085,35:0.083,36:0.080,37:0.078,38:0.076,39:0.074,40:0.073};
+  var THRESHOLD = 1000000;
+  var DEFAULTS = { type: 'laptop', cost: '1,500,000', vat: 'incl', life: 5, month: '2026-01', method: 'straight' };
+
+  function clamp(n, lo, hi) { return Math.min(hi, Math.max(lo, n)); }
+  function declRate(n) {
+    if (DECL_RATES[n]) return DECL_RATES[n];
+    return Math.round((1 - Math.pow(0.05, 1 / n)) * 1000) / 1000;
+  }
+  function fmtPct(r) { return QQ.fix(r * 100, 1) + '%'; }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]; }); }
+  function linesHtml(lines) {
+    return lines.map(function (l) {
+      return '<li><span class="je-acct">' + esc(l[0]) + '</span><span class="je-amt">' + esc(typeof l[1] === 'number' ? QQ.krw(l[1]) : l[1]) + '</span></li>';
+    }).join('');
+  }
+  function entryHtml(en) {
+    if (!en) return '<p class="je-empty">즉시비용 처리 — 결산 시 별도 감가상각 분개 없음</p>';
+    return '<div class="je-col je-debit"><span class="je-side">차변</span><ul class="je-lines">' + linesHtml(en.d) + '</ul></div>' +
+           '<div class="je-col je-credit"><span class="je-side">대변</span><ul class="je-lines">' + linesHtml(en.c) + '</ul></div>';
+  }
+
+  function calc() {
+    var itemKey = $('item-type').value;
+    var item = ITEMS[itemKey] || ITEMS.other;
+    var amount = Math.max(0, Math.round(QQ.num($('cost').value)));
+    var vatMode = $('vat-mode').value;
+    var life = clamp(Math.round(QQ.num($('life').value)) || item.life, 1, 40);
+    var bm = $('buy-month').value;
+    var m = /^(\d{4})-(\d{2})$/.exec(bm);
+    var buyYear = m ? parseInt(m[1], 10) : 2026;
+    var buyMonth = m ? clamp(parseInt(m[2], 10), 1, 12) : 1;
+    var method = $('method').value;
+    var methodForced = false;
+    if (item.kind === 'intangible' && method === 'declining') { method = 'straight'; methodForced = true; }
+
+    var costBase = 0, vatAmt = 0, vatDeductible = true;
+    if (amount > 0) {
+      if (item.kind === 'vehicle') {
+        vatDeductible = false;
+        costBase = vatMode === 'incl' ? amount : Math.round(amount * 1.1);
+        vatAmt = costBase - amount;
+      } else if (vatMode === 'incl') {
+        var sup = Math.round(amount / 1.1);
+        vatAmt = amount - sup;
+        costBase = sup;
+      } else {
+        costBase = amount;
+        vatAmt = Math.round(amount * 0.1);
+      }
+    }
+    var immediate = costBase > 0 && costBase <= THRESHOLD;
+    var rate = method === 'declining' ? declRate(life) : 1 / life;
+
+    var rows = [];
+    if (costBase > 0 && !immediate) {
+      var book = costBase, acc = 0;
+      var firstMonths = 13 - buyMonth;
+      while (book > 1000 && rows.length < 60) {
+        var idx = rows.length;
+        var frac = idx === 0 ? firstMonths / 12 : 1;
+        var dep;
+        if (method === 'declining') {
+          dep = Math.floor(book * rate * frac);
+          if (book - dep <= Math.round(costBase * 0.05)) dep = book - 1000;
+        } else {
+          dep = Math.floor(costBase * rate * frac);
+        }
+        if (dep > book - 1000) dep = book - 1000;
+        if (dep <= 0) break;
+        book -= dep; acc += dep;
+        rows.push({ year: buyYear + idx, dep: dep, acc: acc, book: book });
+      }
+    }
+    var firstDep = rows.length ? rows[0].dep : 0;
+
+    // 취득·결산 분개
+    var totalPaid = costBase + (vatDeductible ? vatAmt : 0);
+    var acq;
+    if (costBase <= 0) {
+      acq = null;
+    } else if (immediate) {
+      acq = vatDeductible && vatAmt > 0
+        ? { d: [['소모품비', costBase], ['부가세대급금', vatAmt]], c: [['보통예금', totalPaid]] }
+        : { d: [['소모품비', costBase]], c: [['보통예금', totalPaid]] };
+    } else {
+      acq = vatDeductible && vatAmt > 0
+        ? { d: [[item.asset, costBase], ['부가세대급금', vatAmt]], c: [['보통예금', totalPaid]] }
+        : { d: [[item.asset, costBase]], c: [['보통예금', totalPaid]] };
+    }
+    var closeEn = (!immediate && costBase > 0 && firstDep > 0)
+      ? { d: [['감가상각비(또는 무형자산상각비)', firstDep]], c: [['감가상각누계액', firstDep]] }
+      : null;
+
+    var verdictEl = $('res-verdict');
+    if (amount <= 0) {
+      verdictEl.textContent = '—';
+      verdictEl.classList.remove('is-good', 'is-bad');
+      QQ.text('res-status', '취득가액을 입력하면 즉시비용·감가상각 여부를 판정합니다.');
+    } else if (immediate) {
+      verdictEl.textContent = '즉시비용(소모품비) 처리 가능';
+      verdictEl.classList.add('is-good'); verdictEl.classList.remove('is-bad');
+      QQ.text('res-status', '취득가액 ' + QQ.krw(costBase) + ' ≤ 100만원 — 거래단위별 즉시비용 가능. 사업에 사용한 날이 속한 과세연도에 소모품비로 계상해야 인정됩니다.');
+    } else {
+      verdictEl.textContent = '자산 감가상각 대상 — ' + item.asset + ' · ' + life + '년';
+      verdictEl.classList.remove('is-good', 'is-bad');
+      QQ.text('res-status', '취득가액 ' + QQ.krw(costBase) + ' > 100만원 — 자산으로 계상 후 ' + (method === 'declining' ? '정률법' : '정액법') + '으로 감가상각합니다. 첫해는 ' + (13 - buyMonth) + '개월 월할 반영.');
+    }
+
+    QQ.text('res-cost', QQ.krw(costBase));
+    QQ.text('res-cost-sub', item.kind === 'vehicle'
+      ? '비영업용 소형승용차 — 부가세 포함 금액이 취득원가(불공제)'
+      : vatMode === 'incl' ? '부가세 포함 ' + QQ.krw(amount) + ' 중 공급가액(부가세 ' + QQ.krw(vatAmt) + ')' : '부가세 별도 공급가액(부가세 ' + QQ.krw(vatAmt) + ' 별도)');
+    QQ.text('res-threshold', amount <= 0 ? '—' : immediate ? '이하' : '초과');
+    QQ.text('res-threshold-sub', amount <= 0 ? '—' : '기준 ' + QQ.krw(THRESHOLD) + ' (거래단위별)');
+    QQ.text('res-life', life + '년 · ' + (method === 'declining' ? '정률법' : '정액법'));
+    QQ.text('res-rate', '상각률 ' + fmtPct(rate) + (methodForced ? ' · 무형자산은 정액법만' : ''));
+    QQ.text('res-first', QQ.krw(firstDep));
+    QQ.text('res-first-sub', rows.length ? (buyYear + '년 (' + (13 - buyMonth) + '/12개월)' + (rows.length > 1 ? ' · ' + (buyYear + rows.length - 1) + '년까지' : '')) : (immediate ? '즉시비용 — 감가상각 없음' : '—'));
+    QQ.toggleClass('stat-threshold', 'is-good', immediate);
+    QQ.toggleClass('stat-threshold', 'is-bad', amount > 0 && !immediate);
+
+    var tb = $('dep-tbody');
+    if (!rows.length) {
+      tb.innerHTML = '<tr><td colspan="4" class="wrap">' + (amount <= 0 ? '취득가액을 입력하세요.' : immediate ? '100만원 이하 — 즉시비용(소모품비) 처리하여 감가상각 스케줄이 없습니다.' : '스케줄을 계산할 수 없습니다.') + '</td></tr>';
+    } else {
+      tb.innerHTML = rows.map(function (r) {
+        return '<tr><td>' + r.year + '년</td><td class="num">' + QQ.krw(r.dep) + '</td><td class="num">' + QQ.krw(r.acc) + '</td><td class="num">' + QQ.krw(r.book) + '</td></tr>';
+      }).join('');
+    }
+    $('acq-entry').innerHTML = costBase <= 0 ? '<p class="je-empty">취득가액을 입력하세요.</p>' : entryHtml(acq);
+    $('close-entry').innerHTML = costBase <= 0 ? '<p class="je-empty">취득가액을 입력하세요.</p>' : entryHtml(closeEn);
+
+    var notes = [];
+    notes.push('100만원 즉시비용 제외: ① 그 고유업무의 성질상 대량으로 보유하는 자산 ② 사업의 개시 또는 확장을 위해 취득한 자산.');
+    if (item.listed) notes.push('참고: 개인용 컴퓨터(주변기기 포함)·가구·전기기구·공구·전화기 등 법인세법 시행령 §31⑥ 열거 자산은 금액과 관계없이 즉시비용 처리 가능(자산성·사업 개시·확장 여부는 실무 확인).');
+    if (item.kind === 'vehicle') notes.push('비영업용 소형승용차는 매입세액 불공제 → 부가세 포함 금액이 취득원가입니다. 업무용승용차는 감가상각비 연 800만원 한도와 업무 사용 비율·운행기록을 별도로 적용합니다(화물차·경차는 부가세 공제 가능).');
+    if (item.hint) notes.push(item.hint);
+    if (methodForced) notes.push('소프트웨어 등 무형자산은 정액법만 적용됩니다 — 정률법을 선택했지만 정액법으로 계산했습니다.');
+    if (immediate && vatMode === 'incl' && item.kind !== 'vehicle') notes.push('부가세 공제 대상이므로 부가세 포함 결제액이 아닌 공급가액(부가세 제외)을 기준으로 100만원 이하를 판정했습니다.');
+    var noteEl = $('res-note');
+    noteEl.hidden = false;
+    noteEl.innerHTML = notes.map(function (s) { return '<p>' + s + '</p>'; }).join('');
+
+    window.__DEPREC_RESULT__ = {
+      itemType: itemKey, asset: item.asset, amount: amount, vatMode: vatMode, life: life,
+      buyYear: buyYear, buyMonth: buyMonth, method: method, methodForced: methodForced,
+      costBase: costBase, vatAmt: vatAmt, vatDeductible: vatDeductible, rate: rate,
+      immediate: immediate, firstDep: firstDep, rows: rows
+    };
+  }
+
+  function summary() {
+    if (!window.__DEPREC_RESULT__) calc();
+    var r = window.__DEPREC_RESULT__;
+    var lines = [
+      '[똑딱계산] 감가상각·소모품비(100만원) 판정',
+      '· 품목: ' + ITEMS[r.itemType].label + ' · 취득가액(기준): ' + QQ.krw(r.costBase) + ' (' + (r.vatMode === 'incl' ? '부가세 포함' : '부가세 별도') + ')',
+      '· 취득일: ' + r.buyYear + '년 ' + r.buyMonth + '월 · 내용연수 ' + r.life + '년 · ' + (r.method === 'declining' ? '정률법' : '정액법') + ' (상각률 ' + fmtPct(r.rate) + ')',
+      '· 판정: ' + (r.immediate ? '즉시비용(소모품비) 가능 — 100만원 이하' : '자산 감가상각 대상 — 100만원 초과'),
+      '· 첫해 감가상각비: ' + QQ.krw(r.firstDep)
+    ];
+    if (r.rows.length) {
+      lines.push('· 스케줄:');
+      r.rows.forEach(function (x) { lines.push('  ' + x.year + '년 상각비 ' + QQ.krw(x.dep) + ' / 누계 ' + QQ.krw(x.acc) + ' / 장부가액 ' + QQ.krw(x.book)); });
+    }
+    lines.push('※ 참고용 추정치 · 2026-12-22 현행 기준 · 최종 판단은 세무사·국세청(126) 확인');
+    return lines.join('\n');
+  }
+
+  QQ.initKrwInputs();
+  QQ.initCopy(summary);
+  $('item-type').addEventListener('change', function () {
+    var it = ITEMS[$('item-type').value];
+    $('life').value = it.life;
+  });
+  QQ.bind(calc);
+  var rb = $('reset-btn');
+  if (rb) rb.addEventListener('click', function (e) {
+    e.preventDefault();
+    $('item-type').value = DEFAULTS.type;
+    $('cost').value = DEFAULTS.cost;
+    $('vat-mode').value = DEFAULTS.vat;
+    $('life').value = DEFAULTS.life;
+    $('buy-month').value = DEFAULTS.month;
+    $('method').value = DEFAULTS.method;
+    calc();
+  });
+})();
+</script>
+</body>
+</html>
