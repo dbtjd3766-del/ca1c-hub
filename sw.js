@@ -2,7 +2,7 @@
    - 온라인일 때는 항상 네트워크에서 최신 파일을 받고 캐시를 갱신합니다.
    - 오프라인일 때만 캐시에 저장된 파일로 대체합니다.
    - googleda65f69e0b57f945.html / sitemap.xml / ads.txt 는 캐싱하지 않습니다. */
-const CACHE_NAME = 'ttakttak-v1';
+const CACHE_NAME = 'ttakttak-v2';
 const PRECACHE = [
   '/',
   '/index.html',
@@ -12,6 +12,7 @@ const PRECACHE = [
   '/manifest.webmanifest',
   '/assets/styles.css',
   '/assets/common.js',
+  '/assets/mini-calc.js',
   '/assets/icon-192.png',
   '/assets/icon-512.png',
   '/assets/apple-touch-icon.png',
