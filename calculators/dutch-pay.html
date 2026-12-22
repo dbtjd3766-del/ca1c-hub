@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>회식 N빵·더치페이 계산기 — 차수별 합산·빠진 사람·술 안 마신 가중치·절사 | 똑딱계산</title>
+<meta name="description" content="회식 총 금액과 인원 수를 입력하고 1차·2차·3차 항목을 더해 차수별 빠진 사람과 술 안 마신 사람 가중치를 반영한 1인당 부담액을 계산합니다. 10원·100원·1,000원 절사와 자투리 차액 처리, 카톡 공유용 한 줄 정산 문구 복사까지 제공합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://calcddok.com/calculators/dutch-pay.html">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="회식 N빵·더치페이 계산기 — 차수별 합산·빠진 사람·술 안 마신 가중치·절사 | 똑딱계산">
+<meta property="og:description" content="회식 총 금액과 인원 수를 입력하고 1차·2차·3차 항목을 더해 차수별 빠진 사람과 술 안 마신 사람 가중치를 반영한 1인당 부담액을 계산합니다. 10원·100원·1,000원 절사와 자투리 차액 처리, 카톡 공유용 한 줄 정산 문구 복사까지 제공합니다.">
+<meta property="og:url" content="https://calcddok.com/calculators/dutch-pay.html">
+<meta property="og:image" content="https://calcddok.com/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="회식 N빵·더치페이 계산기 — 차수별 합산·빠진 사람·술 안 마신 가중치·절사 | 똑딱계산">
+<meta name="twitter:description" content="회식 총 금액과 인원 수를 입력하고 1차·2차·3차 항목을 더해 차수별 빠진 사람과 술 안 마신 사람 가중치를 반영한 1인당 부담액을 계산합니다. 10원·100원·1,000원 절사와 자투리 차액 처리, 카톡 공유용 한 줄 정산 문구 복사까지 제공합니다.">
+<meta name="twitter:image" content="https://calcddok.com/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"회식 N빵은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"차수별 금액을 각 차수의 참여 인원에게 나누고 사람별로 더합니다. 예를 들어 4명이 1차 200,000원, 2차 80,000원, 3차 30,000원을 모두 함께 냈다면 총 310,000원 ÷ 4 = 1인당 77,500원입니다. 차수마다 빠진 사람이 있으면 그 차수의 분모에서 빼고 계산합니다."}},{"@type":"Question","name":"술 안 마신 사람 가중치는 어떻게 적용되나요?","acceptedAnswer":{"@type":"Answer","text":"그 차수에서 '술 안 마신 사람'으로 지정한 사람은 기본 가중치 1 대신 정한 가중치(기본 0.5)를 적용합니다. 예를 들어 4명이 200,000원을 쓰고 2번이 술을 안 마셨다면 가중치 합은 1+0.5+1+1=3.5가 되어 2번은 200,000×0.5÷3.5=28,571원, 나머지는 200,000×1÷3.5=57,143원을 냅니다. 탄산음료만 마신 사람 등 기준은 모임에서 정하면 됩니다."}},{"@type":"Question","name":"절사 단위와 자투리 차액은 어떻게 처리하나요?","acceptedAnswer":{"@type":"Answer","text":"1인당 금액을 10원·100원·1,000원 단위로 내림(절사)합니다. 절사 후 합계가 총 금액보다 적으면 그 차액을 '자투리 차액'으로 표시합니다. 예를 들어 4명 부담이 84,643원, 56,071원일 때 1,000원 절사하면 84,000원과 56,000원이 되어 2,000원이 남습니다. 남은 차액은 대표(총무)가 부담하거나 인원수로 다시 나눠 조금씩 더 내면 됩니다."}},{"@type":"Question","name":"차수별로 빠진 사람은 어떻게 입력하나요?","acceptedAnswer":{"@type":"Answer","text":"각 차수 항목의 '빠진 사람' 칸에 참여하지 않은 사람 번호를 쉼표로 구분해 적습니다(예: 3, 4). 그 사람은 해당 차수의 분모에서 빠지고 그 차수 금액은 내지 않습니다. '술 안 마신 사람' 칸에는 술을 마시지 않아 가중치를 덜 적용할 사람 번호를 적습니다."}},{"@type":"Question","name":"카톡 정산 문구는 어떻게 공유하나요?","acceptedAnswer":{"@type":"Answer","text":"결과 아래의 '카톡 공유용 한 줄 정산 문구'를 복사 버튼으로 복사해 카톡 단체방에 그대로 붙여넣으면 됩니다. 인원별 금액이 모두 같으면 '각 ○○원', 다르면 '1번 ○○원, 2번 ○○원 …' 형식으로 사람 번호와 절사 단위·차액까지 한 줄에 담깁니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"회식 N빵·더치페이 계산기 | 똑딱계산","url":"https://calcddok.com/calculators/dutch-pay.html","applicationCategory":"UtilityApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"생활·재미","item":"https://calcddok.com/index.html#life"},{"@type":"ListItem","position":3,"name":"회식 N빵·더치페이 계산기","item":"https://calcddok.com/calculators/dutch-pay.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../index.html#accounting">회계·분개</a>
+      <a href="../index.html#finance">금융·대출</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#life">생활·재미</a><span aria-hidden="true">›</span><span aria-current="page">회식 N빵·더치페이 계산기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">생활·재미</span>
+    <h1>회식 N빵·더치페이 계산기</h1>
+    <p class="lead">회식 1차·2차·3차 금액을 더하고, 차수별로 빠진 사람(0원)과 술 안 마신 사람(가중치 0.5 등)을 반영해 사람마다 내야 할 금액을 계산합니다. 10원·100원·1,000원 단위로 절사해 자투리 차액을 알려주고, 카톡에 붙여넣을 한 줄 정산 문구를 바로 복사할 수 있습니다.</p>
+    <div class="badges"><span class="pill pill-privacy">입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">생활·재미</span></div>
+  </section>
+<style>
+#dp-rounds .dp-round{border:1px solid var(--line, #e2e8f0);border-radius:12px;padding:12px;margin-top:10px;background:var(--surface-soft, #f8fafc)}
+#dp-rounds .dp-round-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+#dp-rounds .dp-round-title{font-weight:700;font-size:.9rem;color:#334155}
+#dp-rounds .dp-round .field-grid{margin-top:0}
+#dp-share-text{font-weight:700;color:#1d4ed8;word-break:keep-all;line-height:1.5}
+.dp-remove-btn{background:none;border:1px solid var(--line, #e2e8f0);border-radius:8px;padding:4px 10px;font-size:.78rem;color:#64748b;cursor:pointer}
+</style>
+  <section class="calc-card" id="calculator" aria-label="계산기">
+    <div class="calc-head">
+      <h2>조건 입력 · 결과</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div class="field-grid" style="margin-top:0">
+    <div class="field">
+      <label for="dp-people">인원 수 <span class="hint">(1번~N번으로 계산)</span></label>
+      <div class="input-wrap"><input id="dp-people" type="number" inputmode="numeric" min="1" max="50" step="1" value="4"><span class="unit">명</span></div>
+    </div>
+    <div class="field">
+      <label for="dp-drink-weight">술 안 마신 사람 가중치 <span class="hint">(1=동일 · 0.5=절반 · 0=안 냄)</span></label>
+      <div class="input-wrap"><input id="dp-drink-weight" type="number" inputmode="decimal" min="0" max="1" step="0.1" value="0.5"></div>
+    </div>
+    <div class="field">
+      <label for="dp-unit">절사 단위</label>
+      <select id="dp-unit">
+        <option value="10">10원 단위 절사</option>
+        <option value="100" selected>100원 단위 절사</option>
+        <option value="1000">1,000원 단위 절사</option>
+        <option value="0">절사 없음 (원 단위 반올림)</option>
+      </select>
+    </div>
+  </div>
+  <div id="dp-rounds"></div>
+  <div style="margin-top:10px">
+    <button type="button" id="dp-add-round" class="btn-ghost">+ 항목 추가 (4차 등)</button>
+  </div>
+  <p class="table-caption" style="margin-top:8px">각 차수의 '빠진 사람'은 그 차수에 참여하지 않아 0원을 내는 사람, '술 안 마신 사람'은 그 차수에서 가중치(기본 0.5)를 덜 적용받는 사람입니다. 사람 번호는 1번부터 인원 수까지이며 쉼표로 구분해 적습니다(예: 2, 4).</p>
+</form>
+
+<div class="result-panel" aria-live="polite">
+  <p class="result-label">1인당 내야 할 금액 (절사 반영)</p>
+  <div class="result-main" id="res-dp-main">—</div>
+  <p class="result-note" id="res-dp-verdict">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">총 사용금액</span><span class="stat-value" id="res-dp-total">—</span><span class="stat-sub" id="res-dp-total-sub">—</span></div>
+    <div class="stat"><span class="stat-label">정산 인원</span><span class="stat-value" id="res-dp-people">—</span></div>
+    <div class="stat"><span class="stat-label">절사 후 합계</span><span class="stat-value" id="res-dp-collected">—</span><span class="stat-sub" id="res-dp-collected-sub">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">자투리 차액</span><span class="stat-value" id="res-dp-remain">—</span><span class="stat-sub" id="res-dp-remain-sub">—</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:460px">
+      <thead><tr><th>사람</th><th class="num">부담 금액 (절사 후)</th><th class="num">절사 전 금액</th><th class="num">부담 비율</th></tr></thead>
+      <tbody id="dp-result-rows"></tbody>
+    </table>
+  </div>
+  <div class="example-box" style="margin-top:14px">
+    <p class="result-label" style="margin:0 0 6px">카톡 공유용 한 줄 정산 문구</p>
+    <p id="dp-share-text" style="margin:0">—</p>
+  </div>
+  <div class="note-warn" style="margin-top:14px"><strong>자투리 차액 처리 안내.</strong> 절사 후 합계가 총 사용금액보다 적으면 그 차액(자투리)은 대표·총무가 부담하거나 남은 인원에게 나눠 조금씩 더 내면 됩니다. 반대로 절사 전 금액을 그대로 원 단위까지 정산하려면 절사 단위를 '절사 없음'으로 고르세요. 이 계산기는 참고용이며 실제 정산은 모임에서 합의한 기준을 따르세요.</div>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">정산 문구 복사</button>
+      <span class="copy-hint">복사한 문구를 카톡 단체방에 그대로 붙여넣으세요 · 기준일 2026-12-22</span>
+    </div>
+  </section>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <details class="panel ref-fold" id="example">
+      <summary><span class="ref-head"><span class="ref-title">계산 예시</span><span class="ref-desc">기본값 기준 계산 흐름과 가중치·절사 사례</span></span></summary>
+      <div class="ref-body">
+<p>기본값: 4명, 1차 200,000원 · 2차 80,000원 · 3차 30,000원, 빠진 사람·술 안 마신 사람 없음, 100원 절사 기준입니다.</p>
+<div class="example-box">
+  <div class="example-steps">
+    <span>① 총 사용금액 = 200,000 + 80,000 + 30,000 = <strong>310,000원</strong></span>
+    <span>② 1인당 부담 = 310,000 ÷ 4 = <strong>77,500원</strong> (100원 절사 후에도 동일)</span>
+    <span>③ 카톡 문구: "회식 정산(4명): 총 310,000원 → 각 77,500원 (100원 절사, 차액 0원)"</span>
+  </div>
+</div>
+<p class="table-caption">가중치 사례: 1차 200,000원에 4명 참여·2번 술 안 마심(가중치 0.5), 2차 80,000원·3차 30,000원은 4명 모두 참여 → 2번은 1차에서 200,000×0.5÷3.5=28,571원, 나머지는 57,143원. 2·3차를 27,500원씩 더하면 1번 84,643원, 2번 56,071원. 1,000원 절사 시 1번 84,000원, 2번 56,000원, 자투리 차액 2,000원.</p>
+<p class="table-caption">빠진 사람 사례: 4명 중 2차 80,000원에 3번이 빠지면 2차는 1·2·4번이 26,667원씩 부담하고 3번은 2차 금액을 내지 않습니다.</p>
+      </div>
+    </details>
+
+    <details class="panel ref-fold" id="criteria">
+      <summary><span class="ref-head"><span class="ref-title">계산식 &amp; 적용 기준</span><span class="ref-desc">차수별 가중치 배분과 절사 처리 방식</span></span></summary>
+      <div class="ref-body">
+<h3>차수별 배분 공식</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>차수 r의 참여자 = 전체 인원 − 그 차수 '빠진 사람'</span>
+    <span>참여자 i의 가중치 w(i) = '술 안 마신 사람'이면 지정 가중치(기본 0.5), 아니면 1</span>
+    <span>i의 차수 부담액 = 차수 금액 × w(i) ÷ (참여자 가중치 합)</span>
+    <span>i의 총 부담액 = 모든 차수 부담액의 합 → 절사 단위로 내림(절사 없음은 원 단위 반올림)</span>
+    <span>자투리 차액 = 총 사용금액 − (절사 후 부담액 합계)</span>
+  </div>
+</div>
+
+<h3>입력값 해석</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:480px">
+    <thead><tr><th>항목</th><th>의미</th></tr></thead>
+    <tbody>
+      <tr><td>빠진 사람</td><td class="wrap">그 차수에 참여하지 않은 사람 번호(1~인원 수). 그 차수 분모에서 빠지고 부담액 0원</td></tr>
+      <tr><td>술 안 마신 사람</td><td class="wrap">그 차수에서 가중치(기본 0.5)를 적용할 사람 번호. 0이면 그 차수를 내지 않고, 1이면 동일하게 나눔</td></tr>
+      <tr><td>절사 단위</td><td class="wrap">10원·100원·1,000원 내림 또는 절사 없음(원 단위 반올림)</td></tr>
+      <tr><td>항목 추가</td><td class="wrap">1차·2차·3차 외에 4차 등 항목을 추가하거나 삭제할 수 있음</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="note-warn"><strong>꼭 확인하세요.</strong> ① 모든 차수에서 빠진 사람으로 지정된 사람은 부담액이 0원이 됩니다. ② '술 안 마신 사람' 가중치는 모임에서 정하는 약속이며 법정 기준이 아닙니다. ③ 인원 수보다 큰 번호는 무시합니다. ④ 가중치 합이 0이 되는 경우(모든 참여자가 가중치 0)에는 그 차수를 참여자에게 동일하게 나눕니다. ⑤ 참고용 계산이므로 실제 정산은 모임의 합의 기준을 따르세요.</div>
+      </div>
+    </details>
+
+    <details class="panel tips-panel ref-fold" id="tips" aria-labelledby="tips-title">
+      <summary><span class="ref-head"><span class="ref-title" id="tips-title">실전 활용 팁 · 자주 틀리는 포인트</span><span class="ref-desc">실무에서 순서와 경계를 헷갈리기 쉬운 3가지</span></span></summary>
+      <div class="ref-body">
+      <ul class="tip-list">
+<li class="tip-item"><strong class="tip-title">차수별 빠진 사람은 그 차수 분모에서만 빼세요</strong><span class="tip-body">1차에는 4명이었는데 2차에 3번이 먼저 갔다면 2차 금액은 3명에게만 나눕니다. 이 계산기는 차수마다 참여 인원을 따로 세어 합산하므로, 전체 인원으로 나눈 뒤 빼는 방식보다 실제 부담이 공평합니다. '빠진 사람' 칸에는 그 차수에 아예 참여하지 않은 사람 번호만 적으세요.</span></li>
+<li class="tip-item"><strong class="tip-title">술 안 마신 사람 가중치는 모임에서 먼저 합의하세요</strong><span class="tip-body">가중치 0.5는 술값이 든 회식에서 흔히 쓰는 기준이지만 법이나 정답이 있는 값은 아닙니다. 0으로 두면 술 안 마신 사람은 그 차수를 내지 않고, 1로 두면 모두 똑같이 나눕니다. 계산 전에 가중치를 정해 두고 결과 문구를 공유하면 뒤늦은 불만을 줄일 수 있습니다.</span></li>
+<li class="tip-item"><strong class="tip-title">1,000원 절사는 총무가 차액을 떠안기 쉽습니다</strong><span class="tip-body">1,000원 단위로 내림하면 인원과 금액에 따라 수천 원의 차액이 남습니다. 예를 들어 4명 부담이 84,643원·56,071원일 때 1,000원 절사 후 합계는 308,000원으로 2,000원이 모자랍니다. 차액을 누가 부담할지(총무·연장자·인원 재분배)를 모임에서 정하거나, 차액이 적은 100원 절사를 고르면 깔끔합니다.</span></li>
+      </ul>
+      </div>
+    </details>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item" open><summary>Q. 회식 N빵은 어떻게 계산하나요?</summary><div class="faq-a"><p>차수별 금액을 각 차수의 참여 인원에게 나누고 사람별로 더합니다. 예를 들어 4명이 1차 200,000원, 2차 80,000원, 3차 30,000원을 모두 함께 냈다면 총 310,000원 ÷ 4 = 1인당 77,500원입니다. 차수마다 빠진 사람이 있으면 그 차수의 분모에서 빼고 계산합니다.</p></div></details>
+<details class="faq-item"><summary>Q. 술 안 마신 사람 가중치는 어떻게 적용되나요?</summary><div class="faq-a"><p>그 차수에서 '술 안 마신 사람'으로 지정한 사람은 기본 가중치 1 대신 정한 가중치(기본 0.5)를 적용합니다. 예를 들어 4명이 200,000원을 쓰고 2번이 술을 안 마셨다면 가중치 합은 1+0.5+1+1=3.5가 되어 2번은 200,000×0.5÷3.5=28,571원, 나머지는 200,000×1÷3.5=57,143원을 냅니다. 탄산음료만 마신 사람 등 기준은 모임에서 정하면 됩니다.</p></div></details>
+<details class="faq-item"><summary>Q. 절사 단위와 자투리 차액은 어떻게 처리하나요?</summary><div class="faq-a"><p>1인당 금액을 10원·100원·1,000원 단위로 내림(절사)합니다. 절사 후 합계가 총 금액보다 적으면 그 차액을 '자투리 차액'으로 표시합니다. 예를 들어 4명 부담이 84,643원, 56,071원일 때 1,000원 절사하면 84,000원과 56,000원이 되어 2,000원이 남습니다. 남은 차액은 대표(총무)가 부담하거나 인원수로 다시 나눠 조금씩 더 내면 됩니다.</p></div></details>
+<details class="faq-item"><summary>Q. 차수별로 빠진 사람은 어떻게 입력하나요?</summary><div class="faq-a"><p>각 차수 항목의 '빠진 사람' 칸에 참여하지 않은 사람 번호를 쉼표로 구분해 적습니다(예: 3, 4). 그 사람은 해당 차수의 분모에서 빠지고 그 차수 금액은 내지 않습니다. '술 안 마신 사람' 칸에는 술을 마시지 않아 가중치를 덜 적용할 사람 번호를 적습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 카톡 정산 문구는 어떻게 공유하나요?</summary><div class="faq-a"><p>결과 아래의 '카톡 공유용 한 줄 정산 문구'를 복사 버튼으로 복사해 카톡 단체방에 그대로 붙여넣으면 됩니다. 인원별 금액이 모두 같으면 '각 ○○원', 다르면 '1번 ○○원, 2번 ○○원 …' 형식으로 사람 번호와 절사 단위·차액까지 한 줄에 담깁니다.</p></div></details>
+      </div>
+      <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 부과·정산·지급 금액은 개별 계약, 고시 시점, 신고 내용에 따라 달라질 수 있습니다. 세금·법률 판단이 필요할 때는 세무사·노무사·해당 기관에 확인하세요.</p>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 계산기</h2>
+<div class="related-grid">
+<a class="related-card" href="../calculators/lotto-generator.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">로또 번호 생성기·당첨금 실수령액</span><span class="r-sub">생활·재미</span></span></a>
+<a class="related-card" href="../calculators/unit-percent.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">퍼센트·평수·단위 변환기</span><span class="r-sub">생활·재미</span></span></a>
+<a class="related-card" href="../calculators/parttime-labor-cost.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">알바 총 인건비 계산기</span><span class="r-sub">자영업·셀러</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+    <p class="footer-app">홈 화면에 앱처럼 추가하기 — 브라우저 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script src="/assets/mini-calc.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+  var DEFAULT_ROUNDS = [
+    { name: '1차', amount: '200,000', absent: '', nodrink: '' },
+    { name: '2차', amount: '80,000', absent: '', nodrink: '' },
+    { name: '3차', amount: '30,000', absent: '', nodrink: '' }
+  ];
+  var rounds = DEFAULT_ROUNDS.map(function (r) { return { name: r.name, amount: r.amount, absent: r.absent, nodrink: r.nodrink }; });
+
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+  function readRoundsFromDom() {
+    return rounds.map(function (r, i) {
+      var idx = i + 1;
+      var nEl = $('dp-r' + idx + '-name'), aEl = $('dp-r' + idx + '-amount');
+      var abEl = $('dp-r' + idx + '-absent'), ndEl = $('dp-r' + idx + '-nodrink');
+      return {
+        name: nEl ? nEl.value : r.name,
+        amount: aEl ? aEl.value : r.amount,
+        absent: abEl ? abEl.value : r.absent,
+        nodrink: ndEl ? ndEl.value : r.nodrink
+      };
+    });
+  }
+  function renderRounds() {
+    var host = $('dp-rounds');
+    var html = '';
+    rounds.forEach(function (r, i) {
+      var idx = i + 1;
+      html += '<div class="dp-round" data-round="' + idx + '">'
+        + '<div class="dp-round-head"><span class="dp-round-title">' + idx + '번째 항목</span>'
+        + (rounds.length > 1 ? '<button type="button" class="dp-remove-btn" data-remove="' + i + '">항목 삭제</button>' : '')
+        + '</div>'
+        + '<div class="field-grid">'
+        + '<div class="field"><label for="dp-r' + idx + '-name">항목 이름</label><div class="input-wrap"><input id="dp-r' + idx + '-name" type="text" value="' + esc(r.name) + '" autocomplete="off"></div></div>'
+        + '<div class="field"><label for="dp-r' + idx + '-amount">금액</label><div class="input-wrap"><input id="dp-r' + idx + '-amount" class="js-krw" type="text" inputmode="numeric" value="' + esc(r.amount) + '"><span class="unit">원</span></div></div>'
+        + '<div class="field"><label for="dp-r' + idx + '-absent">빠진 사람 <span class="hint">(0원 · 예: 3,4)</span></label><div class="input-wrap"><input id="dp-r' + idx + '-absent" type="text" inputmode="numeric" value="' + esc(r.absent) + '" placeholder="없음" autocomplete="off"></div></div>'
+        + '<div class="field"><label for="dp-r' + idx + '-nodrink">술 안 마신 사람 <span class="hint">(가중치 · 예: 2)</span></label><div class="input-wrap"><input id="dp-r' + idx + '-nodrink" type="text" inputmode="numeric" value="' + esc(r.nodrink) + '" placeholder="없음" autocomplete="off"></div></div>'
+        + '</div></div>';
+    });
+    host.innerHTML = html;
+    Array.prototype.forEach.call(host.querySelectorAll('input.js-krw'), function (el) {
+      el.addEventListener('input', function () { QQ.formatKrwInput(el); });
+    });
+    Array.prototype.forEach.call(host.querySelectorAll('.dp-remove-btn'), function (btn) {
+      btn.addEventListener('click', function () {
+        rounds = readRoundsFromDom();
+        var i = parseInt(btn.getAttribute('data-remove'), 10);
+        if (rounds.length > 1 && i >= 0 && i < rounds.length) {
+          rounds.splice(i, 1);
+          renderRounds();
+          calc();
+        }
+      });
+    });
+  }
+  function parsePeople(s, people) {
+    var out = [];
+    String(s || '').split(/[\s,]+/).forEach(function (t) {
+      if (!t) return;
+      var n = Number(t);
+      if (Number.isInteger(n) && n >= 1 && n <= people && out.indexOf(n) === -1) out.push(n);
+    });
+    return out;
+  }
+  function floorUnit(x, unit) {
+    if (unit <= 0) return Math.round(x);
+    return Math.floor(x / unit) * unit;
+  }
+  function calc() {
+    var peopleRaw = Math.floor(QQ.val('dp-people'));
+    var people = Math.min(50, Math.max(1, peopleRaw || 1));
+    var drinkWeight = QQ.val('dp-drink-weight');
+    if (drinkWeight < 0) drinkWeight = 0;
+    if (drinkWeight > 1) drinkWeight = 1;
+    var unit = parseInt($('dp-unit').value, 10);
+    if (isNaN(unit)) unit = 100;
+
+    rounds = readRoundsFromDom();
+    var raw = [];
+    for (var p = 0; p < people; p++) raw.push(0);
+    var total = 0;
+    var roundInfo = [];
+    var notes = [];
+    rounds.forEach(function (r, idx) {
+      var amt = Math.max(0, QQ.num(r.amount));
+      total += amt;
+      var absent = parsePeople(r.absent, people);
+      var nodrink = parsePeople(r.nodrink, people);
+      var participants = [];
+      var weights = [];
+      for (var i = 1; i <= people; i++) {
+        if (absent.indexOf(i) !== -1) continue;
+        participants.push(i);
+        weights.push(nodrink.indexOf(i) !== -1 ? drinkWeight : 1);
+      }
+      var sumW = weights.reduce(function (a, b) { return a + b; }, 0);
+      if (participants.length === 0) {
+        notes.push((idx + 1) + '번째 항목은 참여자가 없어 배분되지 않았습니다');
+      } else if (sumW <= 0) {
+        weights = participants.map(function () { return 1; });
+        sumW = participants.length;
+        notes.push((idx + 1) + '번째 항목은 가중치 합이 0이라 참여자에게 동일하게 나눴습니다');
+      }
+      participants.forEach(function (pid, k) {
+        if (sumW > 0) raw[pid - 1] += amt * weights[k] / sumW;
+      });
+      roundInfo.push({ name: r.name, amount: amt, participants: participants, absent: absent, nodrink: nodrink, sumWeights: sumW });
+    });
+    if (peopleRaw !== people) notes.push('인원 수는 1~50명 범위로 보정했습니다');
+
+    var shares = raw.map(function (v) { return floorUnit(v, unit); });
+    var collected = shares.reduce(function (a, b) { return a + b; }, 0);
+    var remaining = total - collected;
+    var minShare = Math.min.apply(null, shares);
+    var maxShare = Math.max.apply(null, shares);
+    var equal = maxShare === minShare;
+    var unitLabel = unit > 0 ? unit.toLocaleString('ko-KR') + '원' : '절사 없음';
+
+    var mainText = equal
+      ? '1인당 ' + QQ.krw(shares[0])
+      : '인원별 상이 (' + QQ.krw(minShare) + ' ~ ' + QQ.krw(maxShare) + ')';
+    QQ.text('res-dp-main', mainText);
+    var verdict = people + '명 · 총 ' + QQ.krw(total) + ' · ' + unitLabel + ' 절사 → 절사 후 합계 ' + QQ.krw(collected)
+      + (remaining > 0 ? ' · 자투리 차액 ' + QQ.krw(remaining) : (remaining < 0 ? ' · ' + QQ.krw(-remaining) + ' 초과' : ' · 차액 없음'));
+    if (notes.length) verdict += ' · ' + notes.join(' / ');
+    QQ.text('res-dp-verdict', verdict);
+    QQ.text('res-dp-total', QQ.krw(total));
+    QQ.text('res-dp-total-sub', rounds.length + '개 항목 합산');
+    QQ.text('res-dp-people', people + '명');
+    QQ.text('res-dp-collected', QQ.krw(collected));
+    QQ.text('res-dp-collected-sub', unitLabel + ' 절사 후 합계');
+    QQ.text('res-dp-remain', QQ.krw(remaining));
+    QQ.text('res-dp-remain-sub', remaining > 0 ? '대표 부담 또는 1인당 추가' : (remaining < 0 ? '초과 — 금액을 확인하세요' : '차액 없음'));
+
+    var rowsHtml = '';
+    for (var j = 0; j < people; j++) {
+      var ratio = total > 0 ? raw[j] / total * 100 : 0;
+      rowsHtml += '<tr><td>' + (j + 1) + '번</td><td class="num"><strong>' + QQ.krw(shares[j]) + '</strong></td><td class="num">' + QQ.krw(Math.round(raw[j])) + '</td><td class="num">' + QQ.fix(ratio, 1) + '%</td></tr>';
+    }
+    $('dp-result-rows').innerHTML = rowsHtml;
+
+    var shareText;
+    if (equal) {
+      shareText = '회식 정산(' + people + '명): 총 ' + QQ.krw(total) + ' → 각 ' + QQ.krw(shares[0]) + ' (' + unitLabel + ' 절사, 차액 ' + QQ.krw(remaining) + ')';
+    } else {
+      var parts = [];
+      for (var k = 0; k < people; k++) parts.push((k + 1) + '번 ' + QQ.krw(shares[k]));
+      shareText = '회식 정산(' + people + '명): 총 ' + QQ.krw(total) + ' → ' + parts.join(', ') + ' (' + unitLabel + ' 절사, 차액 ' + QQ.krw(remaining) + ')';
+    }
+    QQ.text('dp-share-text', shareText);
+
+    window.__DUTCH_RESULT__ = { people: people, total: total, unit: unit, raw: raw, shares: shares,
+      collected: collected, remaining: remaining, equal: equal, minShare: minShare, maxShare: maxShare,
+      shareText: shareText, rounds: roundInfo, drinkWeight: drinkWeight, notes: notes };
+  }
+  function summary() {
+    if (!window.__DUTCH_RESULT__) calc();
+    return window.__DUTCH_RESULT__.shareText;
+  }
+  $('dp-add-round').addEventListener('click', function () {
+    rounds = readRoundsFromDom();
+    if (rounds.length >= 10) return;
+    var n = rounds.length + 1;
+    rounds.push({ name: n + '차', amount: '0', absent: '', nodrink: '' });
+    renderRounds();
+    calc();
+  });
+  QQ.initCopy(summary);
+  QQ.bind(calc);
+  renderRounds();
+  calc();
+  var rb = $('reset-btn');
+  if (rb) rb.addEventListener('click', function () {
+    setTimeout(function () {
+      rounds = DEFAULT_ROUNDS.map(function (r) { return { name: r.name, amount: r.amount, absent: r.absent, nodrink: r.nodrink }; });
+      renderRounds();
+      calc();
+    }, 0);
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+}
+</script>
+</body>
+</html>

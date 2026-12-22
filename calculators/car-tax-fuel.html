@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자동차세·취득세·유류비 통합 계산기 — 배기량·차령 경감·연납 5%·전기차 (2026) | 똑딱계산</title>
+<meta name="description" content="배기량·차령·연납 시기별로 자동차세와 지방교육세 30%를 계산하고, 전기차 정액 10만원·영업용·경차 감면·승용 7% 취득세를 참고로 보여주며, 편도/왕복 거리와 복합연비, 유종별 단가로 1회·월 예상 유류비를 계산합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://calcddok.com/calculators/car-tax-fuel.html">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="자동차세·취득세·유류비 통합 계산기 — 배기량·차령 경감·연납 5%·전기차 (2026) | 똑딱계산">
+<meta property="og:description" content="배기량·차령·연납 시기별로 자동차세와 지방교육세 30%를 계산하고, 전기차 정액 10만원·영업용·경차 감면·승용 7% 취득세를 참고로 보여주며, 편도/왕복 거리와 복합연비, 유종별 단가로 1회·월 예상 유류비를 계산합니다.">
+<meta property="og:url" content="https://calcddok.com/calculators/car-tax-fuel.html">
+<meta property="og:image" content="https://calcddok.com/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="자동차세·취득세·유류비 통합 계산기 — 배기량·차령 경감·연납 5%·전기차 (2026) | 똑딱계산">
+<meta name="twitter:description" content="배기량·차령·연납 시기별로 자동차세와 지방교육세 30%를 계산하고, 전기차 정액 10만원·영업용·경차 감면·승용 7% 취득세를 참고로 보여주며, 편도/왕복 거리와 복합연비, 유종별 단가로 1회·월 예상 유류비를 계산합니다.">
+<meta name="twitter:image" content="https://calcddok.com/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"2026년 자동차세는 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"비영업용 승용차는 1,000cc 이하 cc당 80원, 1,600cc 이하 140원, 1,600cc 초과 200원을 배기량 전체에 곱합니다. 여기에 지방교육세 30%가 붙고, 차령 3년차부터 매년 5%씩(12년차 이상 최대 50%) 자동차세 본세가 경감됩니다. 영업용 승용차는 cc당 18~24원이고 차령 경감과 지방교육세가 없습니다."}},{"@type":"Question","name":"전기차 자동차세는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"전기·수소 승용차는 배기량과 무관하게 비영업용 연 10만원 정액이고 지방교육세 3만원이 붙어 연 13만원입니다. 영업용은 2만원이고 지방교육세가 없습니다. 전기차는 차령 경감이 적용되지 않으며 하이브리드는 엔진 배기량으로 계산합니다."}},{"@type":"Question","name":"자동차세 연납은 얼마나 할인되나요?","acceptedAnswer":{"@type":"Answer","text":"연납 공제 이자율은 연 5%이고, 신고납부 기한 다음 날부터 12월 31일까지 남은 일수만큼 일할 계산합니다. 2026년(365일) 1월 연납은 334/365×5%≈4.58%, 3월은 275/365×5%≈3.77%, 6월은 제2기분의 5%(연 약 2.5%), 9월은 제2기분 중 92/184일분×5%(연 약 1.25%)입니다. 공제 후 자동차세에 지방교육세 30%가 다시 붙습니다."}},{"@type":"Question","name":"자동차 취득세율과 경차·전기차 감면은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"비영업용 승용차는 부가가치세를 뺀 가격의 7%, 경차는 4%, 비영업용 승합·화물차는 5%, 영업용 차량은 4%입니다. 경차는 취득세 75만원 이하 면제·초과 시 75만원 공제(2027년 말까지), 전기차는 140만원 이하 면제·초과 시 140만원 공제(2026년 말 취득분까지)입니다. 하이브리드 감면은 2024년 말 종료됐습니다."}},{"@type":"Question","name":"유류비는 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"이동 거리 ÷ 복합연비 × 유종별 단가로 계산합니다. 복합연비는 내연기관차면 km/L, 전기차면 km/kWh이며, 단가는 2026년 12월 21일 오피넷 전국 평균(휘발유 1,812원/L, 경유 1,805원/L, LPG 1,178원/L)과 공공 전기 충전 기본단가를 프리셋으로 넣었습니다. 실제 연비와 주유 단가는 차량·지역·계절에 따라 다르므로 직접 고쳐 계산하세요."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"자동차세·취득세·유류비 통합 계산기 | 똑딱계산","url":"https://calcddok.com/calculators/car-tax-fuel.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"부동산·자동차","item":"https://calcddok.com/index.html#property"},{"@type":"ListItem","position":3,"name":"자동차세·취득세·유류비 통합 계산기","item":"https://calcddok.com/calculators/car-tax-fuel.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../index.html#accounting">회계·분개</a>
+      <a href="../index.html#finance">금융·대출</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#property">부동산·자동차</a><span aria-hidden="true">›</span><span aria-current="page">자동차세·취득세·유류비 통합 계산기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">부동산·자동차</span>
+    <h1>자동차세·취득세·유류비 통합 계산기</h1>
+    <p class="lead">승용차 자동차세는 배기량×cc당 세율에 차령 3년차부터 매년 5%씩(최대 50%) 경감하고 지방교육세 30%를 더합니다. 전기·수소 승용은 비영업 10만원+지방교육세 3만원 정액입니다. 1월·3월·6월·9월 연납 공제(연 5% 이자율, 남은 일수 비례)와 승용 7% 취득세·경차/전기차 감면, 유종별 유류비까지 한 화면에서 계산합니다.</p>
+    <div class="badges"><span class="pill pill-privacy">입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">부동산·자동차</span></div>
+  </section>
+  <section class="calc-card" id="calculator" aria-label="계산기">
+    <div class="calc-head">
+      <h2>자동차세 · 취득세 · 유류비 계산</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+    <div class="costmode-row" style="margin-top:0">
+      <span class="costmode-label">계산 메뉴</span>
+      <div class="segmented" id="car-tabs" role="group" aria-label="자동차세·유류비 선택">
+        <button type="button" class="seg-btn is-active" data-carmode="tax" aria-pressed="true">자동차세 · 취득세</button>
+        <button type="button" class="seg-btn" data-carmode="fuel" aria-pressed="false">주행거리별 유류비</button>
+      </div>
+      <span class="costmode-hint" id="car-mode-hint">배기량·차령·연납 시기로 자동차세와 지방교육세를, 차량 가격으로 취득세 참고액을 계산합니다</span>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div id="car-tax-panel">
+    <div class="field-grid" style="margin-top:14px">
+      <div class="field">
+        <label for="car-kind">차종 · 용도</label>
+        <select id="car-kind">
+          <option value="nonbiz" selected>비영업용 승용 (내연기관)</option>
+          <option value="biz">영업용 승용 (내연기관)</option>
+          <option value="ev-nonbiz">전기 · 수소 승용 (비영업)</option>
+          <option value="ev-biz">전기 · 수소 승용 (영업)</option>
+        </select>
+      </div>
+      <div class="field" id="field-cc">
+        <label for="car-cc">배기량</label>
+        <div class="input-wrap"><input id="car-cc" type="number" inputmode="numeric" min="0" max="10000" step="1" value="1998"><span class="unit">cc</span></div>
+      </div>
+      <div class="field" id="field-age">
+        <label for="car-age">차령 <span class="hint">(3년차부터 5%씩, 12년 이상 50%)</span></label>
+        <div class="input-wrap"><input id="car-age" type="number" inputmode="numeric" min="0" max="40" step="1" value="5"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label for="car-prepay">연납 시기 (공제)</label>
+        <select id="car-prepay">
+          <option value="none" selected>연납 안 함 (6월 · 12월 정기분)</option>
+          <option value="jan">1월 연납 — 334/365 × 5%</option>
+          <option value="mar">3월 연납 — 275/365 × 5%</option>
+          <option value="jun">6월 연납 — 제2기분 × 5%</option>
+          <option value="sep">9월 연납 — 제2기분 × 92/184 × 5%</option>
+        </select>
+      </div>
+    </div>
+    <p class="table-caption" style="margin-top:8px" id="car-prepay-hint">연납 공제 이자율은 연 5%이고, 2026년(365일) 기준 남은 일수만큼 일할 계산합니다. 공제 후 자동차세에 지방교육세 30%가 붙습니다.</p>
+
+    <h3 style="margin:18px 0 0;font-size:1rem">취득세 참고 (신차 · 중고차 구입 시)</h3>
+    <div class="field-grid" style="margin-top:10px">
+      <div class="field">
+        <label for="car-price">차량 가격 <span class="hint">(실제 지급 금액)</span></label>
+        <div class="input-wrap"><input id="car-price" class="js-krw" type="text" inputmode="numeric" value="33,000,000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="car-acq-type">취득세 구분</label>
+        <select id="car-acq-type">
+          <option value="passenger" selected>비영업용 승용 — 7%</option>
+          <option value="light">경차 — 4% + 75만원 감면 (2027년 말까지)</option>
+          <option value="commercial">비영업용 승합 · 화물 — 5%</option>
+          <option value="biz">영업용 차량 — 4%</option>
+          <option value="ev">전기차 — 7% + 140만원 감면 (2026년 말까지)</option>
+        </select>
+      </div>
+      <div class="field">
+        <span class="field-label">가격 기준</span>
+        <label class="checkbox-row"><input type="checkbox" id="car-price-vat" checked><span>가격에 부가세 10% 포함 (과세표준 = 가격 ÷ 1.1)</span></label>
+      </div>
+    </div>
+    <p class="table-caption" style="margin-top:8px">자동차 취득세는 부가가치세를 뺀 가격에 세율을 곱하며 지방교육세·농어촌특별세는 붙지 않습니다. 중고차는 신고가액이 시가표준액보다 낮으면 시가표준액이 과세표준이 됩니다.</p>
+  </div>
+
+  <div id="car-fuel-panel" hidden>
+    <div class="field-grid" style="margin-top:14px">
+      <div class="field">
+        <label for="fuel-km">이동 거리</label>
+        <div class="input-wrap"><input id="fuel-km" type="number" inputmode="decimal" min="0" step="0.1" value="15"><span class="unit">km</span></div>
+      </div>
+      <div class="field">
+        <span class="field-label">거리 기준</span>
+        <div class="seg" role="radiogroup" aria-label="거리 기준">
+          <label class="seg-item"><input type="radio" name="fuel-trip" value="oneway" checked><span>편도 거리</span></label>
+          <label class="seg-item"><input type="radio" name="fuel-trip" value="round"><span>왕복 거리</span></label>
+        </div>
+      </div>
+      <div class="field">
+        <label for="fuel-eff">복합연비 <span class="hint" id="fuel-eff-hint">(km/L · 전기차는 km/kWh)</span></label>
+        <div class="input-wrap"><input id="fuel-eff" type="number" inputmode="decimal" min="0.1" step="0.1" value="12"><span class="unit">km/L</span></div>
+      </div>
+      <div class="field">
+        <label for="fuel-type">유종 · 단가 프리셋</label>
+        <select id="fuel-type">
+          <option value="gasoline" selected>휘발유 — 1,812원/L (2026.12.21 오피넷 전국 평균)</option>
+          <option value="diesel">경유 — 1,805원/L (2026.12.21 오피넷 전국 평균)</option>
+          <option value="lpg">LPG — 1,178원/L (2026.12.21 전국 평균)</option>
+          <option value="electric">전기 — 307.2원/kWh (공공 30~50kW 기본단가)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="fuel-price">적용 단가</label>
+        <div class="input-wrap"><input id="fuel-price" type="number" inputmode="decimal" min="0" step="0.1" value="1812"><span class="unit" id="fuel-price-unit">원/L</span></div>
+      </div>
+      <div class="field">
+        <label for="fuel-month-count">월 이동 횟수 <span class="hint">(왕복 기준)</span></label>
+        <div class="input-wrap"><input id="fuel-month-count" type="number" inputmode="numeric" min="0" max="200" step="1" value="20"><span class="unit">회 / 월</span></div>
+      </div>
+    </div>
+    <p class="table-caption" style="margin-top:8px">1회 이동 거리와 월 이동 횟수로 편도·왕복 연료비와 월 예상 연료비를 계산합니다. 전기차는 복합연비를 km/kWh로, 단가를 원/kWh로 입력하세요(예: 전비 5km/kWh). 유가는 매일 바뀌므로 오피넷 오늘 평균가로 바꿔 넣어 보세요.</p>
+  </div>
+</form>
+
+<div class="result-panel" id="car-rp-tax" aria-live="polite">
+  <p class="result-label">자동차세 연간 총액 (연납 공제 반영 · 지방교육세 포함)</p>
+  <div class="result-main" id="res-car-total">—</div>
+  <p class="result-note" id="res-car-verdict">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">자동차세 본세 (경감·공제 후)</span><span class="stat-value" id="res-car-base">—</span><span class="stat-sub" id="res-car-reduction">차령 경감 —</span></div>
+    <div class="stat"><span class="stat-label">지방교육세 30%</span><span class="stat-value" id="res-car-edu">—</span><span class="stat-sub" id="res-car-edu-sub">—</span></div>
+    <div class="stat"><span class="stat-label">연납 공제 합계 (본세 + 교육세)</span><span class="stat-value" id="res-car-discount">—</span><span class="stat-sub" id="res-car-discount-sub">연납 안 함</span></div>
+    <div class="stat is-accent"><span class="stat-label">취득세 (참고 · 감면 후)</span><span class="stat-value" id="res-acq-payable">—</span><span class="stat-sub" id="res-acq-sub">과세표준 —</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:420px">
+      <thead><tr><th>항목</th><th class="num">금액 · 값</th></tr></thead>
+      <tbody>
+        <tr><td>차종 · 용도</td><td class="num" id="t-car-kind">—</td></tr>
+        <tr><td>배기량 · 차령</td><td class="num" id="t-car-cc-age">—</td></tr>
+        <tr><td>차령 경감률</td><td class="num" id="t-car-redrate">—</td></tr>
+        <tr><td>자동차세 본세 (경감 후)</td><td class="num" id="t-car-base">—</td></tr>
+        <tr><td>지방교육세 (본세의 30%)</td><td class="num" id="t-car-edu">—</td></tr>
+        <tr><td>연납 공제액 (본세 기준)</td><td class="num" id="t-car-prepay">—</td></tr>
+        <tr class="is-total"><td>자동차세 연간 총액 (공제 반영)</td><td class="num" id="t-car-total">—</td></tr>
+        <tr><td>취득세 과세표준 (부가세 제외)</td><td class="num" id="t-acq-base">—</td></tr>
+        <tr><td>취득세율</td><td class="num" id="t-acq-rate">—</td></tr>
+        <tr><td>취득세 (감면 전)</td><td class="num" id="t-acq-raw">—</td></tr>
+        <tr><td>취득세 감면</td><td class="num" id="t-acq-discount">—</td></tr>
+        <tr class="is-total"><td>납부할 취득세 (감면 후)</td><td class="num" id="t-acq-payable">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note-warn" style="margin-top:14px" id="res-acq-note">취득세 참고. 위 취득세는 차량 가격만으로 계산한 참고액입니다. 자동차 취득세에는 지방교육세·농어촌특별세가 붙지 않으며, 번호판·증지대·등록 대행 수수료는 별도입니다. 전기차 취득세 감면(140만원)은 2026년 12월 31일 취득분까지이며 2027년 이후 연장 여부는 아직 확정되지 않았습니다.</div>
+</div>
+
+<div class="result-panel" id="car-rp-fuel" aria-live="polite" hidden>
+  <p class="result-label">월 예상 연료비 (왕복 × 월 이동 횟수)</p>
+  <div class="result-main" id="res-fuel-month">—</div>
+  <p class="result-note" id="res-fuel-verdict">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">1회 편도 거리</span><span class="stat-value" id="res-fuel-oneway">—</span><span class="stat-sub" id="res-fuel-oneway-sub">—</span></div>
+    <div class="stat"><span class="stat-label">1회 왕복 거리</span><span class="stat-value" id="res-fuel-round">—</span></div>
+    <div class="stat"><span class="stat-label">왕복 필요 연료</span><span class="stat-value" id="res-fuel-need">—</span><span class="stat-sub" id="res-fuel-need-sub">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">1회 왕복 연료비</span><span class="stat-value" id="res-fuel-cost-round">—</span><span class="stat-sub" id="res-fuel-cost-sub">—</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:420px">
+      <thead><tr><th>항목</th><th class="num">값 · 금액</th></tr></thead>
+      <tbody>
+        <tr><td>입력 거리 · 기준</td><td class="num" id="t-fuel-input">—</td></tr>
+        <tr><td>1회 편도 거리</td><td class="num" id="t-fuel-oneway">—</td></tr>
+        <tr><td>1회 왕복 거리</td><td class="num" id="t-fuel-round">—</td></tr>
+        <tr><td>복합연비</td><td class="num" id="t-fuel-eff">—</td></tr>
+        <tr><td>적용 단가</td><td class="num" id="t-fuel-price">—</td></tr>
+        <tr><td>편도 필요 연료</td><td class="num" id="t-fuel-need-one">—</td></tr>
+        <tr><td>편도 연료비</td><td class="num" id="t-fuel-cost-one">—</td></tr>
+        <tr><td>왕복 필요 연료</td><td class="num" id="t-fuel-need-round">—</td></tr>
+        <tr><td>왕복 연료비</td><td class="num" id="t-fuel-cost-round">—</td></tr>
+        <tr><td>월 이동 횟수 (왕복 기준)</td><td class="num" id="t-fuel-count">—</td></tr>
+        <tr class="is-total"><td>월 예상 연료비</td><td class="num" id="t-fuel-month">—</td></tr>
+        <tr><td>연간 예상 연료비 (월 × 12)</td><td class="num" id="t-fuel-year">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">결과 복사</button>
+      <span class="copy-hint">참고용 추정치입니다 · 실제 고지액·유가는 위택스·오피넷 확인 · 기준일 2026-12-22</span>
+    </div>
+  </section>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <details class="panel ref-fold" id="example">
+      <summary><span class="ref-head"><span class="ref-title">계산 예시</span><span class="ref-desc">기본값 기준 계산 흐름과 연납·전기차·취득세 사례</span></span></summary>
+      <div class="ref-body">
+<p><strong>자동차세</strong>: 비영업용 승용 1,998cc, 차령 5년, 연납 안 함 기준입니다.</p>
+<div class="example-box">
+  <div class="example-steps">
+    <span>① 연세액 A = 1,998cc × 200원 = 399,600원</span>
+    <span>② 차령 5년 경감률 = 5% × (5−2) = 15% → 본세 = 399,600 × (1−0.15) = <strong>339,660원</strong></span>
+    <span>③ 지방교육세 30% = 101,898원 → 10원 미만 절사 101,890원 → 합계 <strong>441,550원</strong></span>
+  </div>
+</div>
+<p class="table-caption">같은 차량 차령 1년이면 본세 399,600원 + 지방교육세 119,880원 = <strong>519,480원</strong>. 1월 연납이면 공제 18,280원 → 본세 381,320원 + 지방교육세 114,390원 = <strong>495,710원</strong>.<br>전기 승용 비영업: 자동차세 100,000원 + 지방교육세 30,000원 = <strong>130,000원</strong>.<br>취득세: 부가세 포함 3,300만원 비영업 승용 → 과세표준 3,000만원 × 7% = <strong>2,100,000원</strong>. 경차 1,650만원(부가세 포함) → 1,500만원 × 4% = 60만원 → 75만원 이하 면제로 <strong>0원</strong>.</p>
+<p><strong>유류비</strong>: 편도 15km, 복합연비 12km/L, 휘발유 1,812원/L, 월 20회 왕복 기준입니다.</p>
+<div class="example-box">
+  <div class="example-steps">
+    <span>① 왕복 거리 = 15km × 2 = 30km · 필요 연료 = 30 ÷ 12 = 2.5L</span>
+    <span>② 편도 연료비 = 15 ÷ 12 × 1,812 = 2,265원 · 왕복 연료비 = 2.5 × 1,812 = 4,530원</span>
+    <span>③ 월 예상 = 4,530원 × 20회 = <strong>90,600원</strong></span>
+  </div>
+</div>
+      </div>
+    </details>
+
+    <details class="panel ref-fold" id="criteria">
+      <summary><span class="ref-head"><span class="ref-title">계산식 &amp; 적용 기준</span><span class="ref-desc">2026년 현행 지방세법·지방세특례제한법과 유가 기준</span></span></summary>
+      <div class="ref-body">
+<h3>자동차세 세율 (지방세법 제127조)</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:480px">
+    <thead><tr><th>배기량</th><th>비영업용 승용</th><th>영업용 승용</th></tr></thead>
+    <tbody>
+      <tr><td>1,000cc 이하</td><td>80원/cc</td><td>18원/cc</td></tr>
+      <tr><td>1,000cc 초과 1,600cc 이하</td><td>140원/cc</td><td>18원/cc</td></tr>
+      <tr><td>1,600cc 초과 2,500cc 이하</td><td>200원/cc</td><td>19원/cc</td></tr>
+      <tr><td>2,500cc 초과</td><td>200원/cc</td><td>24원/cc</td></tr>
+      <tr><td>전기 · 수소 승용 (배기량 없음)</td><td>100,000원 정액</td><td>20,000원 정액</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="example-box">
+  <div class="example-steps">
+    <span>차령 경감(비영업 승용 내연기관만): 각 기분 = A/2 − (A/2×5%)×(차령−2) · 3년차 5% 시작, 12년 초과는 12년으로 보아 50%</span>
+    <span>지방교육세: 비영업용 승용(전기·수소 포함) 자동차세의 30% · 영업용은 지방교육세 없음</span>
+    <span>연납 공제: 연 5% 이자율 × (납부기한 다음 날~12월 31일 일수 ÷ 365) → 1월 334/365(약 4.58%) · 3월 275/365(약 3.77%) · 6월 제2기분×5% · 9월 제2기분×92/184×5%</span>
+  </div>
+</div>
+
+<h3>자동차 취득세 (지방세법 제12조 · 지방세특례제한법 제66조·제67조)</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:480px">
+    <thead><tr><th>구분</th><th>세율</th><th>감면 (2026년 12월 기준)</th></tr></thead>
+    <tbody>
+      <tr><td>비영업용 승용</td><td>7%</td><td>없음</td></tr>
+      <tr><td>경차 (비영업 승용)</td><td>4%</td><td>취득세 75만원 이하 면제 · 초과 시 75만원 공제 (2027.12.31까지)</td></tr>
+      <tr><td>비영업용 승합 · 화물</td><td>5%</td><td>경차는 4% · 75만원 감면</td></tr>
+      <tr><td>영업용 차량</td><td>4%</td><td>—</td></tr>
+      <tr><td>전기차</td><td>7%</td><td>취득세 140만원 이하 면제 · 초과 시 140만원 공제 (2026.12.31까지)</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="table-caption">과세표준은 부가가치세를 뺀 가격입니다(부가세 포함 가격 ÷ 1.1). 하이브리드 감면은 2024.12.31에 종료되었습니다. 다자녀(2자녀 50%·최대 70만원, 3자녀 이상 100%·최대 140만원) 감면은 별도 요건 확인이 필요해 반영하지 않았습니다.</p>
+
+<h3>유류비 · 2026년 12월 21일 전국 평균 유가</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:420px">
+    <thead><tr><th>유종</th><th class="num">단가</th><th>비고</th></tr></thead>
+    <tbody>
+      <tr><td>휘발유</td><td class="num">1,812.30원/L</td><td>오피넷 전국 주유소 평균</td></tr>
+      <tr><td>경유</td><td class="num">1,804.52원/L</td><td>오피넷 전국 주유소 평균</td></tr>
+      <tr><td>LPG</td><td class="num">1,178.11원/L</td><td>오피넷 전국 평균</td></tr>
+      <tr><td>전기 (공공 완속·급속)</td><td class="num">295~393.1원/kWh</td><td>출력별 기본단가 (30~50kW 307.2원)</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="note-warn"><strong>꼭 확인하세요.</strong> ① 지자체 조례로 표준세율의 50%까지 가산할 수 있어 실제 자동차세 고지액은 계산보다 높을 수 있습니다. ② 차령기산일이 하반기(7~12월)인 차량은 상·하반기 차령이 달라 고지액이 조금 다릅니다. ③ 신규등록·이전등록 차량은 등록일 기준 일할계산됩니다. ④ 세목별 10원 미만은 버렸습니다(지방세기본법 제59조). ⑤ 전기차 취득세 감면은 2026년 12월 31일 취득분까지이며 2027년 연장 여부는 공포된 법령으로 확인하세요.</div>
+<p class="table-caption">근거: 지방세법 제12조·제127조·제128조·제150조·제151조, 같은 법 시행령 제122조·제125조 제6항, 지방세특례제한법 제66조·제67조, 지방세기본법 제59조, 한국석유공사 오피넷(2026.12.21.), 한국자동차환경협회 공공충전 기본단가(2026.8.1. 적용).</p>
+      </div>
+    </details>
+
+    <details class="panel tips-panel ref-fold" id="tips" aria-labelledby="tips-title">
+      <summary><span class="ref-head"><span class="ref-title" id="tips-title">실전 활용 팁 · 자주 틀리는 포인트</span><span class="ref-desc">실무에서 순서와 경계를 헷갈리기 쉬운 3가지</span></span></summary>
+      <div class="ref-body">
+      <ul class="tip-list">
+<li class="tip-item"><strong class="tip-title">차령 경감은 3년차에 시작해 12년차에 50%로 멈춥니다</strong><span class="tip-body">비영업용 승용차만 대상이고, 공식은 각 기분 세액 = A/2 − (A/2×5%)×(차령−2)입니다. 3년차 5%, 5년차 15%, 12년차 이상 50% 경감입니다. 영업용·전기차·승합·화물에는 차령 경감이 없고, 등록일이 하반기이면 상반기와 하반기 차령이 달라 고지액이 조금 다를 수 있습니다.</span></li>
+<li class="tip-item"><strong class="tip-title">자동차세 연납은 1월이 가장 유리하지만 연세액 전체 5%는 아닙니다</strong><span class="tip-body">법정 공제는 남은 기간 비례라 2026년 1월 연납은 연세액의 약 4.58%, 3월은 약 3.77%입니다. 6월은 제2기분의 5%, 9월은 그 절반(약 2.5%) 수준입니다. 1월에 연납한 차는 다음 해 1월 연세액 납부서가 고지될 수 있고, 이동·매각 시에도 정산이 필요합니다.</span></li>
+<li class="tip-item"><strong class="tip-title">취득세는 부가세 뺀 가격 기준이고, 감면 효과를 꼭 확인하세요</strong><span class="tip-body">신차 구입가격에 부가세 10%가 들어 있으면 과세표준은 가격÷1.1입니다. 부가세 포함 3,300만원 승용차면 과세표준 3,000만원×7% = 210만원입니다. 경차는 75만원, 전기차는 140만원까지 감면되며 전기차 감면은 2026년 12월 31일 취득분까지라 2027년 이후 연장 여부는 아직 확정되지 않았습니다. 자동차 취득세에는 지방교육세·농어촌특별세가 없고, 국민주택채권도 매입하지 않습니다.</span></li>
+      </ul>
+      </div>
+    </details>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item" open><summary>Q. 2026년 자동차세는 어떻게 계산하나요?</summary><div class="faq-a"><p>비영업용 승용차는 1,000cc 이하 cc당 80원, 1,600cc 이하 140원, 1,600cc 초과 200원을 배기량 전체에 곱합니다. 여기에 지방교육세 30%가 붙고, 차령 3년차부터 매년 5%씩(12년차 이상 최대 50%) 자동차세 본세가 경감됩니다. 영업용 승용차는 cc당 18~24원이고 차령 경감과 지방교육세가 없습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 전기차 자동차세는 얼마인가요?</summary><div class="faq-a"><p>전기·수소 승용차는 배기량과 무관하게 비영업용 연 10만원 정액이고 지방교육세 3만원이 붙어 연 13만원입니다. 영업용은 2만원이고 지방교육세가 없습니다. 전기차는 차령 경감이 적용되지 않으며 하이브리드는 엔진 배기량으로 계산합니다.</p></div></details>
+<details class="faq-item"><summary>Q. 자동차세 연납은 얼마나 할인되나요?</summary><div class="faq-a"><p>연납 공제 이자율은 연 5%이고, 신고납부 기한 다음 날부터 12월 31일까지 남은 일수만큼 일할 계산합니다. 2026년(365일) 1월 연납은 334/365×5%≈4.58%, 3월은 275/365×5%≈3.77%, 6월은 제2기분의 5%(연 약 2.5%), 9월은 제2기분 중 92/184일분×5%(연 약 1.25%)입니다. 공제 후 자동차세에 지방교육세 30%가 다시 붙습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 자동차 취득세율과 경차·전기차 감면은 어떻게 되나요?</summary><div class="faq-a"><p>비영업용 승용차는 부가가치세를 뺀 가격의 7%, 경차는 4%, 비영업용 승합·화물차는 5%, 영업용 차량은 4%입니다. 경차는 취득세 75만원 이하 면제·초과 시 75만원 공제(2027년 말까지), 전기차는 140만원 이하 면제·초과 시 140만원 공제(2026년 말 취득분까지)입니다. 하이브리드 감면은 2024년 말 종료됐습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 유류비는 어떻게 계산하나요?</summary><div class="faq-a"><p>이동 거리 ÷ 복합연비 × 유종별 단가로 계산합니다. 복합연비는 내연기관차면 km/L, 전기차면 km/kWh이며, 단가는 2026년 12월 21일 오피넷 전국 평균(휘발유 1,812원/L, 경유 1,805원/L, LPG 1,178원/L)과 공공 전기 충전 기본단가를 프리셋으로 넣었습니다. 실제 연비와 주유 단가는 차량·지역·계절에 따라 다르므로 직접 고쳐 계산하세요.</p></div></details>
+      </div>
+      <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 부과·정산·지급 금액은 개별 계약, 고시 시점, 신고 내용에 따라 달라질 수 있습니다. 세금·법률 판단이 필요할 때는 세무사·노무사·해당 기관에 확인하세요.</p>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 계산기</h2>
+<div class="related-grid">
+<a class="related-card" href="../calculators/acquisition-tax.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">주택 취득세·등기비용 계산기</span><span class="r-sub">부동산·자동차</span></span></a>
+<a class="related-card" href="../calculators/unit-percent.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">퍼센트·평수·단위 변환기</span><span class="r-sub">생활·재미</span></span></a>
+<a class="related-card" href="../calculators/dutch-pay.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">회식 N빵·더치페이 계산기</span><span class="r-sub">생활·재미</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+    <p class="footer-app">홈 화면에 앱처럼 추가하기 — 브라우저 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script src="/assets/mini-calc.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+  var MODE = 'tax';
+  var HINTS = {
+    tax: '배기량·차령·연납 시기로 자동차세와 지방교육세를, 차량 가격으로 취득세 참고액을 계산합니다',
+    fuel: '편도·왕복 거리와 복합연비, 유종별 단가로 1회·월 예상 연료비를 계산합니다'
+  };
+  var TYPE_NAMES = { nonbiz: '비영업용 승용 (내연기관)', biz: '영업용 승용 (내연기관)', 'ev-nonbiz': '전기·수소 승용 (비영업)', 'ev-biz': '전기·수소 승용 (영업)' };
+  var ACQ_NAMES = { passenger: '비영업용 승용', light: '경차', commercial: '비영업용 승합·화물', biz: '영업용 차량', ev: '전기차' };
+  var PREPAY_LABEL = { none: '연납 안 함', jan: '1월 연납 (334/365×5%)', mar: '3월 연납 (275/365×5%)', jun: '6월 연납 (제2기분×5%)', sep: '9월 연납 (제2기분×92/184×5%)' };
+  function floor10(n) { return Math.floor(n / 10) * 10; }
+  function syncKind() {
+    var k = $('car-kind').value;
+    var isEv = k === 'ev-nonbiz' || k === 'ev-biz';
+    $('field-cc').hidden = isEv;
+    $('field-age').hidden = isEv;
+  }
+  var FUEL_PRESET = {
+    gasoline: { price: 1812, unit: '원/L', effUnit: 'km/L', label: '휘발유' },
+    diesel: { price: 1805, unit: '원/L', effUnit: 'km/L', label: '경유' },
+    lpg: { price: 1178, unit: '원/L', effUnit: 'km/L', label: 'LPG' },
+    electric: { price: 307.2, unit: '원/kWh', effUnit: 'km/kWh', label: '전기' }
+  };
+  function applyFuelPreset() {
+    var f = FUEL_PRESET[$('fuel-type').value] || FUEL_PRESET.gasoline;
+    $('fuel-price').value = f.price;
+    $('fuel-price-unit').textContent = f.unit;
+    $('fuel-eff-hint').textContent = '(' + f.effUnit + (f.label === '전기' ? ' · 전기차는 km/kWh' : ' · 전기차는 km/kWh') + ')';
+  }
+
+  function calcTax() {
+    var kind = $('car-kind').value;
+    var cc = Math.max(0, QQ.val('car-cc'));
+    var ageRaw = QQ.val('car-age');
+    var age = Math.max(0, Math.floor(ageRaw));
+    var prepay = $('car-prepay').value;
+
+    var baseBefore = 0;
+    var aRaw = 0;
+    var eduRate = 0;
+    var redPct = 0;
+    var kindLabel = TYPE_NAMES[kind];
+    if (kind === 'ev-nonbiz') {
+      baseBefore = 100000; eduRate = 0.30;
+    } else if (kind === 'ev-biz') {
+      baseBefore = 20000; eduRate = 0;
+    } else if (kind === 'biz') {
+      var bizRate = cc <= 1600 ? 18 : (cc <= 2500 ? 19 : 24);
+      baseBefore = cc * bizRate; eduRate = 0;
+    } else {
+      var ccRate = cc <= 1000 ? 80 : (cc <= 1600 ? 140 : 200);
+      var A = cc * ccRate;
+      aRaw = A;
+      var n = Math.min(12, Math.max(2, age));
+      if (age >= 3) {
+        redPct = Math.min(50, (n - 2) * 5);
+        var half = Math.floor(A / 2);
+        var redHalf = Math.floor(half - (half * 0.05 * (n - 2)));
+        baseBefore = redHalf * 2;
+      } else {
+        baseBefore = A;
+      }
+      eduRate = 0.30;
+    }
+    var eduBefore = floor10(baseBefore * eduRate);
+    var totalBefore = baseBefore + eduBefore;
+
+    var discBase = 0;
+    if (prepay === 'jan') discBase = floor10(baseBefore * 334 / 365 * 0.05);
+    else if (prepay === 'mar') discBase = floor10(baseBefore * 275 / 365 * 0.05);
+    else if (prepay === 'jun') discBase = floor10((baseBefore / 2) * 0.05);
+    else if (prepay === 'sep') discBase = floor10((baseBefore / 2) * 92 / 184 * 0.05);
+
+    var baseAfter = baseBefore - discBase;
+    var eduAfter = floor10(baseAfter * eduRate);
+    var totalAfter = baseAfter + eduAfter;
+    var discTotal = totalBefore - totalAfter;
+
+    // 취득세 참고
+    var price = Math.max(0, QQ.val('car-price'));
+    var vatIncluded = QQ.checked('car-price-vat');
+    var acqType = $('car-acq-type').value;
+    var acqBase = vatIncluded ? Math.floor(price * 10 / 11 + 1e-6) : price;
+    var acqRatePct = acqType === 'passenger' || acqType === 'ev' ? 7 : (acqType === 'light' || acqType === 'biz' ? 4 : 5);
+    var acqRaw = Math.floor(acqBase * acqRatePct / 100);
+    var cap = acqType === 'light' ? 750000 : (acqType === 'ev' ? 1400000 : 0);
+    var acqDiscount = cap > 0 ? Math.min(acqRaw, cap) : 0;
+    var acqPayable = acqRaw - acqDiscount;
+    var acqNote = cap > 0
+      ? (acqType === 'light'
+        ? '경차 취득세 감면: 75만원 이하 면제·초과 시 75만원 공제 (2027.12.31까지)'
+        : '전기차 취득세 감면: 140만원 이하 면제·초과 시 140만원 공제 (2026.12.31 취득분까지 · 2027년 연장 미확정)')
+      : (acqType === 'biz' ? '영업용 차량 취득세 4% — 지방교육세·농특세 없음' : '자동차 취득세에는 지방교육세·농어촌특별세가 없습니다');
+
+    QQ.text('res-car-total', QQ.krw(totalAfter));
+    var verdict = kindLabel;
+    if (kind === 'nonbiz' || kind === 'biz') verdict += ' · ' + cc.toLocaleString('ko-KR') + 'cc · 차령 ' + age + '년 (경감 ' + redPct + '%)';
+    else verdict += ' · 배기량 없음(정액) · 차령 경감 없음';
+    verdict += ' · ' + PREPAY_LABEL[prepay] + ' → 연간 ' + QQ.krw(totalAfter);
+    if (prepay !== 'none') verdict += ' (공제 ' + QQ.krw(discTotal) + ')';
+    QQ.text('res-car-verdict', verdict);
+    QQ.text('res-car-base', QQ.krw(baseAfter));
+    QQ.text('res-car-reduction', (kind === 'nonbiz') ? '차령 경감 ' + redPct + '% · 경감 전 ' + QQ.krw(aRaw) : (kind === 'ev-nonbiz' || kind === 'ev-biz' ? '정액 · 차령 경감 없음' : '영업용 · 경감 없음'));
+    QQ.text('res-car-edu', QQ.krw(eduAfter));
+    QQ.text('res-car-edu-sub', eduRate > 0 ? '공제 후 본세의 30%' : '영업용은 지방교육세 없음');
+    QQ.text('res-car-discount', QQ.krw(discTotal));
+    QQ.text('res-car-discount-sub', prepay === 'none' ? '연납 안 함' : PREPAY_LABEL[prepay] + ' · 본세 공제 ' + QQ.krw(discBase));
+    QQ.text('res-acq-payable', QQ.krw(acqPayable));
+    QQ.text('res-acq-sub', '과세표준 ' + QQ.krw(acqBase) + ' · ' + acqRatePct + '%' + (acqDiscount > 0 ? ' · 감면 ' + QQ.krw(acqDiscount) : ''));
+    QQ.text('res-acq-note', '취득세 참고. ' + acqNote + ' 차량 등록 시 번호판·증지대·대행 수수료는 별도이며, 자동차 취득세에는 지방교육세·농어촌특별세가 붙지 않습니다.');
+
+    QQ.text('t-car-kind', kindLabel);
+    QQ.text('t-car-cc-age', (kind === 'ev-nonbiz' || kind === 'ev-biz') ? '배기량 없음 · 차령 ' + age + '년' : cc.toLocaleString('ko-KR') + 'cc · 차령 ' + age + '년');
+    QQ.text('t-car-redrate', redPct + '%');
+    QQ.text('t-car-base', QQ.krw(baseBefore));
+    QQ.text('t-car-edu', QQ.krw(eduBefore));
+    QQ.text('t-car-prepay', prepay === 'none' ? '0원' : '− ' + QQ.krw(discBase) + ' (본세 기준, 교육세 포함 효과 ' + QQ.krw(discTotal) + ')');
+    QQ.text('t-car-total', QQ.krw(totalAfter));
+    QQ.text('t-acq-base', QQ.krw(acqBase) + (vatIncluded ? ' (부가세 포함가 ÷ 1.1)' : ''));
+    QQ.text('t-acq-rate', acqRatePct + '% (' + ACQ_NAMES[acqType] + ')');
+    QQ.text('t-acq-raw', QQ.krw(acqRaw));
+    QQ.text('t-acq-discount', acqDiscount > 0 ? '− ' + QQ.krw(acqDiscount) : '없음');
+    QQ.text('t-acq-payable', QQ.krw(acqPayable));
+
+    return {
+      kind: kind, cc: cc, age: age, prepay: prepay, redPct: redPct,
+      baseBefore: baseBefore, eduBefore: eduBefore, baseAfter: baseAfter,
+      eduAfter: eduAfter, discBase: discBase, discTotal: discTotal, totalBefore: totalBefore, totalAfter: totalAfter,
+      acqType: acqType, price: price, vatIncluded: vatIncluded, acqBase: acqBase,
+      acqRatePct: acqRatePct, acqRaw: acqRaw, acqDiscount: acqDiscount, acqPayable: acqPayable
+    };
+  }
+
+  function calcFuel() {
+    var kmIn = Math.max(0, QQ.val('fuel-km'));
+    var trip = QQ.radio('fuel-trip') === 'round' ? 'round' : 'oneway';
+    var eff = QQ.val('fuel-eff'); if (eff <= 0) eff = 0.0001;
+    var price = QQ.val('fuel-price');
+    var count = Math.max(0, QQ.val('fuel-month-count'));
+    var ft = $('fuel-type').value;
+    var fp = FUEL_PRESET[ft] || FUEL_PRESET.gasoline;
+    var oneway = trip === 'round' ? kmIn / 2 : kmIn;
+    var roundKm = oneway * 2;
+    var needOne = oneway / eff;
+    var needRound = roundKm / eff;
+    var costOne = Math.round(needOne * price);
+    var costRound = Math.round(needRound * price);
+    var month = Math.round(costRound * count);
+    var year = month * 12;
+
+    QQ.text('res-fuel-month', QQ.krw(month));
+    QQ.text('res-fuel-verdict', '편도 ' + QQ.fix(oneway, 1) + 'km · 왕복 ' + QQ.fix(roundKm, 1) + 'km · ' + fp.label + ' ' + QQ.fix(price, 2).replace(/\.?0+$/, '') + '원/' + (ft === 'electric' ? 'kWh' : 'L') + ' · 연비 ' + QQ.fix(eff, 1) + 'km/' + (ft === 'electric' ? 'kWh' : 'L') + ' · 월 ' + QQ.fmt(count) + '회 → ' + QQ.krw(month));
+    QQ.text('res-fuel-oneway', QQ.fix(oneway, 1) + ' km');
+    QQ.text('res-fuel-oneway-sub', trip === 'round' ? '입력 거리(왕복) ÷ 2' : '입력 거리 그대로');
+    QQ.text('res-fuel-round', QQ.fix(roundKm, 1) + ' km');
+    QQ.text('res-fuel-need', QQ.fix(needRound, 2) + (ft === 'electric' ? ' kWh' : ' L'));
+    QQ.text('res-fuel-need-sub', '왕복 거리 ÷ 복합연비');
+    QQ.text('res-fuel-cost-round', QQ.krw(costRound));
+    QQ.text('res-fuel-cost-sub', '편도 ' + QQ.krw(costOne) + ' · 월 ' + QQ.fmt(count) + '회 기준');
+
+    QQ.text('t-fuel-input', QQ.fix(kmIn, 1) + 'km · ' + (trip === 'round' ? '왕복 거리 기준' : '편도 거리 기준'));
+    QQ.text('t-fuel-oneway', QQ.fix(oneway, 2) + ' km');
+    QQ.text('t-fuel-round', QQ.fix(roundKm, 2) + ' km');
+    QQ.text('t-fuel-eff', QQ.fix(eff, 1) + ' ' + fp.effUnit);
+    QQ.text('t-fuel-price', QQ.fix(price, 2).replace(/\.?0+$/, '') + ' ' + fp.unit + ' (' + fp.label + ')');
+    QQ.text('t-fuel-need-one', QQ.fix(needOne, 2) + (ft === 'electric' ? ' kWh' : ' L'));
+    QQ.text('t-fuel-cost-one', QQ.krw(costOne));
+    QQ.text('t-fuel-need-round', QQ.fix(needRound, 2) + (ft === 'electric' ? ' kWh' : ' L'));
+    QQ.text('t-fuel-cost-round', QQ.krw(costRound));
+    QQ.text('t-fuel-count', QQ.fmt(count) + '회');
+    QQ.text('t-fuel-month', QQ.krw(month));
+    QQ.text('t-fuel-year', QQ.krw(year));
+
+    return {
+      kmIn: kmIn, trip: trip, eff: eff, price: price, count: count, fuelType: ft,
+      oneway: oneway, roundKm: roundKm, needOne: needOne, needRound: needRound,
+      costOne: costOne, costRound: costRound, month: month, year: year
+    };
+  }
+
+  function applyMode() {
+    var onTax = MODE === 'tax';
+    $('car-tax-panel').hidden = !onTax;
+    $('car-fuel-panel').hidden = onTax;
+    $('car-rp-tax').hidden = !onTax;
+    $('car-rp-fuel').hidden = onTax;
+    QQ.text('car-mode-hint', HINTS[MODE]);
+    Array.prototype.forEach.call(document.querySelectorAll('#car-tabs .seg-btn'), function (b) {
+      var on = b.getAttribute('data-carmode') === MODE;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    window.__CAR_MODE__ = MODE;
+  }
+
+  function calc() {
+    var tax = calcTax();
+    var fuel = calcFuel();
+    window.__CARTAX_RESULT__ = tax;
+    window.__CARFUEL_RESULT__ = fuel;
+    window.__CAR_RESULT__ = { tax: tax, fuel: fuel };
+  }
+
+  function summary() {
+    if (!window.__CAR_RESULT__) calc();
+    var x = window.__CAR_RESULT__;
+    if (MODE === 'fuel') {
+      var f = x.fuel;
+      return [
+        '[똑딱계산] 주행거리별 유류비',
+        '편도 ' + QQ.fix(f.oneway, 1) + 'km · 왕복 ' + QQ.fix(f.roundKm, 1) + 'km · 복합연비 ' + QQ.fix(f.eff, 1) + ' · 단가 ' + f.price + '원',
+        '편도 연료비 ' + QQ.krw(f.costOne) + ' · 왕복 연료비 ' + QQ.krw(f.costRound) + ' · 월 ' + f.count + '회 예상 ' + QQ.krw(f.month) + ' (연 ' + QQ.krw(f.year) + ')',
+        '※ 참고용 추정치 · 실제 유가는 오피넷 확인 · 기준일 2026-12-22'
+      ].join('\n');
+    }
+    var t = x.tax;
+    return [
+      '[똑딱계산] 자동차세 · 취득세',
+      TYPE_NAMES[t.kind] + ' · ' + t.cc.toLocaleString('ko-KR') + 'cc · 차령 ' + t.age + '년(경감 ' + t.redPct + '%) · ' + PREPAY_LABEL[t.prepay],
+      '자동차세 본세 ' + QQ.krw(t.baseAfter) + ' + 지방교육세 ' + QQ.krw(t.eduAfter) + ' = 연간 ' + QQ.krw(t.totalAfter) + (t.discBase > 0 ? ' (연납 공제 ' + QQ.krw(t.discTotal) + ')' : ''),
+      '취득세 참고: 과세표준 ' + QQ.krw(t.acqBase) + ' × ' + t.acqRatePct + '% − 감면 ' + QQ.krw(t.acqDiscount) + ' = ' + QQ.krw(t.acqPayable),
+      '※ 참고용 추정치 · 실제 고지액은 위택스 확인 · 기준일 2026-12-22'
+    ].join('\n');
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('#car-tabs .seg-btn'), function (b) {
+    b.addEventListener('click', function () {
+      MODE = b.getAttribute('data-carmode') === 'fuel' ? 'fuel' : 'tax';
+      applyMode();
+      calc();
+    });
+  });
+  $('car-kind').addEventListener('change', function () { syncKind(); calc(); });
+  $('fuel-type').addEventListener('change', function () { applyFuelPreset(); calc(); });
+  QQ.initKrwInputs();
+  syncKind();
+  applyMode();
+  QQ.initCopy(summary);
+  QQ.bind(calc);
+  var rb = $('reset-btn');
+  if (rb) rb.addEventListener('click', function () { setTimeout(function () { applyFuelPreset(); syncKind(); applyMode(); calc(); }, 0); });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+}
+</script>
+</body>
+</html>
