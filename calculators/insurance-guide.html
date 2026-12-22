@@ -3,29 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>적정 보험료·갱신형 비갱신형 비교 계산기 (소득 대비 5~10% 점검) | 똑딱계산</title>
-<meta name="description" content="월 소득 대비 보험료 비중이 적정 참고 범위(5~10%)인지 점검하고, 갱신형과 비갱신형의 10·20·30·40년 누적 보험료와 역전 시점(손익분기 연차)을 비교합니다. 실제 견적이 아닌 참고용 계산기입니다.">
+<title>보험료 점검·종신보험 해지환급금·해지시점 손익 계산기 | 똑딱계산</title>
+<meta name="description" content="월 소득 대비 적정 보험료(5~10%)와 갱신형·비갱신형 누적 보험료, 종신보험 사망보험금 배수·예상 해지환급금·예적금 대비 기회비용, 지금 해지와 계속 유지·재가입의 손익분기 개월 수를 비교합니다. 실제 견적·해지환급금이 아닌 참고용 계산기입니다.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://calcddok.com/calculators/insurance-guide.html">
 <meta name="theme-color" content="#1d4ed8">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="똑딱계산">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="적정 보험료·갱신형 비갱신형 비교 계산기 (소득 대비 5~10% 점검) | 똑딱계산">
-<meta property="og:description" content="월 소득 대비 보험료 비중이 적정 참고 범위(5~10%)인지 점검하고, 갱신형과 비갱신형의 10·20·30·40년 누적 보험료와 역전 시점(손익분기 연차)을 비교합니다. 실제 견적이 아닌 참고용 계산기입니다.">
+<meta property="og:title" content="보험료 점검·종신보험 해지환급금·해지시점 손익 계산기 | 똑딱계산">
+<meta property="og:description" content="월 소득 대비 적정 보험료(5~10%)와 갱신형·비갱신형 누적 보험료, 종신보험 사망보험금 배수·예상 해지환급금·예적금 대비 기회비용, 지금 해지와 계속 유지·재가입의 손익분기 개월 수를 비교합니다. 실제 견적·해지환급금이 아닌 참고용 계산기입니다.">
 <meta property="og:url" content="https://calcddok.com/calculators/insurance-guide.html">
 <meta property="og:image" content="https://calcddok.com/assets/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="적정 보험료·갱신형 비갱신형 비교 계산기 (소득 대비 5~10% 점검) | 똑딱계산">
-<meta name="twitter:description" content="월 소득 대비 보험료 비중이 적정 참고 범위(5~10%)인지 점검하고, 갱신형과 비갱신형의 10·20·30·40년 누적 보험료와 역전 시점(손익분기 연차)을 비교합니다. 실제 견적이 아닌 참고용 계산기입니다.">
+<meta name="twitter:title" content="보험료 점검·종신보험 해지환급금·해지시점 손익 계산기 | 똑딱계산">
+<meta name="twitter:description" content="월 소득 대비 적정 보험료(5~10%)와 갱신형·비갱신형 누적 보험료, 종신보험 사망보험금 배수·예상 해지환급금·예적금 대비 기회비용, 지금 해지와 계속 유지·재가입의 손익분기 개월 수를 비교합니다. 실제 견적·해지환급금이 아닌 참고용 계산기입니다.">
 <meta name="twitter:image" content="https://calcddok.com/assets/og-cover.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/styles.css">
+<style>
+#ins-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:4px;padding:4px}
+#ins-tabs .seg-btn{padding:8px 6px;text-align:center;line-height:1.35;white-space:normal}
+@media (max-width:720px){#ins-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"소득 대비 적정 보험료 비율은 정해져 있나요?","acceptedAnswer":{"@type":"Answer","text":"금융당국이 법으로 정한 기준은 없습니다. 보험사와 전문가들이 통상 참고선으로 쓰는 범위는 월 소득의 5~10%입니다. 소득이 낮거나 저축 목표가 있으면 5%부터, 부양가족이 많고 소득을 책임지는 사람이면 보장을 우선해 7~10% 안에서 점검하는 정도로 보세요."}},{"@type":"Question","name":"갱신형과 비갱신형은 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"갱신형은 가입 때 보험료가 낮은 대신 3~10년 주기로 갱신할 때 나이와 위험률이 반영되어 보험료가 오르고, 보장을 유지하는 동안 계속 냅니다. 비갱신형은 가입 때 정한 보험료를 10년·20년 같은 납입기간 동안 내고 납입기간이 끝나면 추가 납입 없이 만기(예: 80~100세)까지 보장받습니다."}},{"@type":"Question","name":"손익분기(역전) 시점은 무엇을 의미하나요?","acceptedAnswer":{"@type":"Answer","text":"가입 후 경과한 달까지 갱신형과 비갱신형이 낸 보험료 누적액이 같아졌다가 갱신형이 처음 더 커지는 시점입니다. 이 시점 전에는 갱신형 누적 납입액이 적고, 이후에는 갱신형이 계속 보험료를 내므로 장기 유지에서는 비갱신형이 유리해질 수 있습니다."}},{"@type":"Question","name":"이 계산 결과로 보험을 해지하거나 갈아타도 되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 기존 계약을 해지하고 새 계약으로 옮기는 승환은 금전적 손실과 보장 공백이 생길 수 있고, 계산기는 해지환급금·보장 내용·납입면제·물가 등을 반영하지 않습니다. 해지나 감액 전에는 보험사와 약관을 확인하고 비교해 보세요."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"적정 보험료·갱신형 비교 계산기 | 똑딱계산","url":"https://calcddok.com/calculators/insurance-guide.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"금융·대출","item":"https://calcddok.com/index.html#finance"},{"@type":"ListItem","position":3,"name":"적정 보험료·갱신형 비교 계산기","item":"https://calcddok.com/calculators/insurance-guide.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"소득 대비 적정 보험료 비율은 정해져 있나요?","acceptedAnswer":{"@type":"Answer","text":"금융당국이 법으로 정한 기준은 없습니다. 보험사와 전문가들이 통상 참고선으로 쓰는 범위는 월 소득의 5~10%입니다. 소득이 낮거나 저축 목표가 있으면 5%부터, 부양가족이 많고 소득을 책임지는 사람이면 보장을 우선해 7~10% 안에서 점검하는 정도로 보세요."}},{"@type":"Question","name":"갱신형과 비갱신형은 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"갱신형은 가입 때 보험료가 낮은 대신 3~10년 주기로 갱신할 때 나이와 위험률이 반영되어 보험료가 오르고, 보장을 유지하는 동안 계속 냅니다. 비갱신형은 가입 때 정한 보험료를 10년·20년 같은 납입기간 동안 내고 납입기간이 끝나면 추가 납입 없이 만기(예: 80~100세)까지 보장받습니다."}},{"@type":"Question","name":"손익분기(역전) 시점은 무엇을 의미하나요?","acceptedAnswer":{"@type":"Answer","text":"가입 후 경과한 달까지 갱신형과 비갱신형이 낸 보험료 누적액이 같아졌다가 갱신형이 처음 더 커지는 시점입니다. 이 시점 전에는 갱신형 누적 납입액이 적고, 이후에는 갱신형이 계속 보험료를 내므로 장기 유지에서는 비갱신형이 유리해질 수 있습니다."}},{"@type":"Question","name":"이 계산 결과로 보험을 해지하거나 갈아타도 되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 기존 계약을 해지하고 새 계약으로 옮기는 승환은 금전적 손실과 보장 공백이 생길 수 있고, 갱신형·비갱신형 비교 계산은 해지환급금·보장 내용·납입면제·물가 등을 반영하지 않습니다. 해지나 감액 전에는 보험사와 약관을 확인하고 비교해 보세요."}},{"@type":"Question","name":"종신보험의 사망보험금 배수와 기회비용은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"사망보험금 배수는 사망보험금 ÷ 총 납입 보험료입니다. 기회비용은 같은 월 보험료를 납입 기간 동안 연 복리 수익률로 적립했다고 가정한 예적금 만기 금액(선택 시 일반과세 15.4% 반영)에서 예상 해지환급금을 뺀 차이로, 보장을 위해 포기한 금액을 뜻합니다."}},{"@type":"Question","name":"종신보험 해지환급률은 어떻게 확인하나요?","acceptedAnswer":{"@type":"Answer","text":"실제 해지환급률(해약환급률)은 상품·가입 연령·성별·납입 기간·특약·가입 시점에 따라 달라 보험사 앱이나 보험증권의 해지환급금 표에서 확인해야 합니다. 계산기의 일반형·저해지환급형 프리셋은 구조를 이해하기 위한 예시값이며 실제 환급률이 아닙니다."}},{"@type":"Question","name":"보험을 지금 해지할지 유지할지 계산기로 판단할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"계산기는 입력한 해지환급금·목표 시점 환급금·재가입 예상 보험료·재투자 수익률이 그대로 유지된다고 가정한 단순 비교입니다. 보장 공백, 갱신 조건, 건강 상태에 따른 재가입 거절 가능성, 약관의 감액완납·연장정기 같은 대안은 반영하지 않으므로 해지 전에는 보험사와 약관을 확인하는 참고 자료로만 쓰세요."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"보험료 점검·종신보험·해지시점 계산기 | 똑딱계산","url":"https://calcddok.com/calculators/insurance-guide.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"금융·대출","item":"https://calcddok.com/index.html#finance"},{"@type":"ListItem","position":3,"name":"보험료·종신보험·해지시점 계산기","item":"https://calcddok.com/calculators/insurance-guide.html"}]}</script>
 </head><body>
 <a class="skip-link" href="#main">본문 바로가기</a>
 <header class="site-header">
@@ -43,26 +48,28 @@
     </nav>
   </div>
 </header>
-<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#finance">금융·대출</a><span aria-hidden="true">›</span><span aria-current="page">적정 보험료·갱신형 비교 계산기</span></nav></div>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#finance">금융·대출</a><span aria-hidden="true">›</span><span aria-current="page">보험료·종신보험·해지시점 계산기</span></nav></div>
 <main id="main" class="container">
   <section class="page-head">
     <span class="eyebrow">금융·대출</span>
-    <h1>적정 보험료·갱신형 비교 계산기</h1>
-    <p class="lead">매달 내는 보험료가 실수령액의 몇 %인지 점검하고, 갱신형과 비갱신형의 누적 납입액이 언제 역전되는지 비교합니다. 실제 가입 보험료는 나이·성별·병력·약관마다 달라 이 계산기는 정확한 견적이 아닌 지출 점검·비교용 참고 계산기입니다.</p>
+    <h1>보험료 점검·종신보험·해지시점 계산기</h1>
+    <p class="lead">매달 내는 보험료가 실수령액의 몇 %인지 점검하고, 갱신형과 비갱신형의 누적 납입액이 언제 역전되는지, 종신보험의 사망보험금 배수·예상 해지환급금·예적금 대비 기회비용, 지금 해지와 계속 유지·재가입의 손익분기를 비교합니다. 실제 가입 보험료·해지환급금은 나이·성별·병력·약관마다 달라 이 계산기는 정확한 견적이 아닌 지출 점검·비교용 참고 계산기입니다.</p>
     <div class="badges"><span class="pill pill-privacy">입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">금융·대출</span></div>
   </section>
-  <div class="note-warn" id="ins-disclaim" style="margin:0 0 16px"><strong>정직한 안내.</strong> 실제 가입 보험료는 나이·성별·병력·직업·보장 내용·약관마다 달라 이 계산기는 정확한 견적이 아닙니다. 보험료 지출 점검과 갱신형·비갱신형 누적 비용 비교를 위한 <strong>참고용 계산기</strong>입니다.</div>
+  <div class="note-warn" id="ins-disclaim" style="margin:0 0 16px"><strong>정직한 안내.</strong> 실제 가입 보험료와 해지환급금은 나이·성별·병력·직업·보장 내용·약관·가입 시점마다 달라 이 계산기는 정확한 견적이 아닙니다. 보험료 지출 점검, 갱신형·비갱신형 누적 비용, 종신보험의 예상 해지환급금·기회비용, 해지·유지 손익 비교를 위한 <strong>참고용 계산기</strong>이며 실제 해지환급률은 보험사 앱·보험증권에서 확인하세요.</div>
 
   <section class="calc-card" id="calculator" aria-label="계산기">
     <div class="calc-head">
-      <h2>보험료 점검 · 비교</h2>
+      <h2>보험료 점검 · 종신 · 해지 비교</h2>
       <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
     </div>
     <div class="costmode-row" style="margin-top:0">
       <span class="costmode-label">계산 메뉴</span>
-      <div class="segmented" id="ins-tabs" role="group" aria-label="보험료 계산 메뉴">
-        <button type="button" class="seg-btn is-active" data-insmode="ratio" aria-pressed="true">소득 대비 적정 보험료 점검</button>
-        <button type="button" class="seg-btn" data-insmode="renew" aria-pressed="false">갱신형 vs 비갱신형 비교</button>
+      <div class="segmented" id="ins-tabs" role="group" aria-label="보험 계산 메뉴">
+        <button type="button" class="seg-btn is-active" data-insmode="ratio" aria-pressed="true">적정 보험료</button>
+        <button type="button" class="seg-btn" data-insmode="renew" aria-pressed="false">갱신 vs 비갱신</button>
+        <button type="button" class="seg-btn" data-insmode="whole" aria-pressed="false">종신보험 분석</button>
+        <button type="button" class="seg-btn" data-insmode="surrender" aria-pressed="false">해지·유지 비교</button>
       </div>
       <span class="costmode-hint" id="ins-mode-hint">이번 달 보험료가 월 소득의 5~10% 참고 범위 안인지 점검합니다</span>
     </div>
@@ -125,6 +132,98 @@
     </div>
     <p class="table-caption" style="margin-top:8px">보장기간은 가입 나이부터 보장 만기 나이까지로 계산합니다(예: 30세 가입·80세 만기=50년, 100세 만기=70년). 인상률은 갱신 1회마다 이전 보험료에 곱해지는 가정값입니다.</p>
   </div>
+  <div id="ins-whole-panel" hidden>
+    <div class="field-grid" style="margin-top:14px">
+      <div class="field">
+        <label for="ins-wl-premium">월 보험료</label>
+        <div class="input-wrap"><input id="ins-wl-premium" class="js-krw" type="text" inputmode="numeric" value="100,000"><span class="unit">원 / 월</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-wl-pay">납입 기간 <span class="hint">(5·10·15·20·30년 또는 직접 입력)</span></label>
+        <div class="input-wrap"><input id="ins-wl-pay" type="number" step="1" min="1" max="60" value="20" list="ins-wl-pay-list"><span class="unit">년</span></div>
+        <datalist id="ins-wl-pay-list"><option value="5"></option><option value="10"></option><option value="15"></option><option value="20"></option><option value="30"></option></datalist>
+      </div>
+      <div class="field">
+        <label for="ins-wl-death">사망보험금</label>
+        <div class="input-wrap"><input id="ins-wl-death" class="js-krw" type="text" inputmode="numeric" value="50,000,000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-wl-return">비교 예적금 복리 연 수익률</label>
+        <div class="input-wrap"><input id="ins-wl-return" type="number" inputmode="decimal" step="0.1" min="0" max="30" value="3.5"><span class="unit">%</span></div>
+      </div>
+    </div>
+    <div style="margin-top:12px">
+      <label class="checkbox-row" for="ins-wl-tax"><input type="checkbox" id="ins-wl-tax" checked><span>예적금 이자에 일반과세 15.4% 반영 <span class="hint">(해제하면 세전 기준)</span></span></label>
+    </div>
+    <div class="field-grid" style="margin-top:14px">
+      <div class="field">
+        <label for="ins-wl-preset">해지환급률 예시 프리셋</label>
+        <select id="ins-wl-preset">
+          <option value="general" selected>일반형 예시</option>
+          <option value="low">저해지환급형 예시</option>
+          <option value="custom">직접 입력</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="ins-wl-rate-5">5년차 예상 해지환급률</label>
+        <div class="input-wrap"><input id="ins-wl-rate-5" class="js-wl-rate" type="number" inputmode="decimal" step="0.1" min="0" max="300" value="40"><span class="unit">%</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-wl-rate-10">10년차 예상 해지환급률</label>
+        <div class="input-wrap"><input id="ins-wl-rate-10" class="js-wl-rate" type="number" inputmode="decimal" step="0.1" min="0" max="300" value="65"><span class="unit">%</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-wl-rate-paid">납입완료 시점 예상 해지환급률</label>
+        <div class="input-wrap"><input id="ins-wl-rate-paid" class="js-wl-rate" type="number" inputmode="decimal" step="0.1" min="0" max="300" value="90"><span class="unit">%</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-wl-rate-plus10">납입완료+10년 시점 예상 해지환급률</label>
+        <div class="input-wrap"><input id="ins-wl-rate-plus10" class="js-wl-rate" type="number" inputmode="decimal" step="0.1" min="0" max="300" value="108"><span class="unit">%</span></div>
+      </div>
+    </div>
+    <p class="table-caption" style="margin-top:8px">해지환급률은 각 시점까지 누적 납입한 보험료 대비 해지환급금의 비율입니다. 일반형·저해지환급형 프리셋은 구조 이해를 위한 예시값이며 <strong>상품별 실제 환급률은 보험사 앱·보험증권의 해지환급금 표에서 확인해 직접 입력</strong>하세요. 5년차·10년차가 납입완료 시점과 겹치는 경우(예: 10년납)에는 각 줄에 입력한 환급률이 그대로 적용됩니다.</p>
+    <div class="note-warn" style="margin:12px 0 0"><strong>상품별 실제 환급률은 증권 확인 필수.</strong> 무·저해지환급형은 초기 해지환급금이 일반형보다 크게 낮은 대신 보험료가 낮은 구조입니다. 납입 기간·가입 연령·특약에 따라 달라지므로 이 화면의 숫자는 추정 예시입니다.</div>
+  </div>
+  <div id="ins-surrender-panel" hidden>
+    <div class="field-grid" style="margin-top:14px">
+      <div class="field">
+        <label for="ins-sr-premium">월 보험료</label>
+        <div class="input-wrap"><input id="ins-sr-premium" class="js-krw" type="text" inputmode="numeric" value="100,000"><span class="unit">원 / 월</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-sr-paid-months">이미 납입한 기간</label>
+        <div class="input-wrap"><input id="ins-sr-paid-months" type="number" step="1" min="0" max="1200" value="36"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-sr-remain-months">남은 납입 기간</label>
+        <div class="input-wrap"><input id="ins-sr-remain-months" type="number" step="1" min="0" max="1200" value="204"><span class="unit">개월</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-sr-refund">현재 해지환급금 <span class="hint">(보험증권·앱 기준)</span></label>
+        <div class="input-wrap"><input id="ins-sr-refund" class="js-krw" type="text" inputmode="numeric" value="2,160,000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-sr-rate">현재 환급률 <span class="hint">(해지환급금 ÷ 기납입 · 자동 연동)</span></label>
+        <div class="input-wrap"><input id="ins-sr-rate" type="number" inputmode="decimal" step="0.1" min="0" max="500" value="60"><span class="unit">%</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-sr-target">목표 시점 예상 환급금 <span class="hint">(선택 · 남은 납입기간 끝 기준)</span></label>
+        <div class="input-wrap"><input id="ins-sr-target" class="js-krw" type="text" inputmode="numeric" value="21,600,000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-sr-new-premium">해지 후 재가입 시 예상 월 보험료 <span class="hint">(선택 · 0이면 단순 해지 vs 유지)</span></label>
+        <div class="input-wrap"><input id="ins-sr-new-premium" class="js-krw" type="text" inputmode="numeric" value="0"><span class="unit">원 / 월</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-sr-return">환급금 재투자 연 수익률</label>
+        <div class="input-wrap"><input id="ins-sr-return" type="number" inputmode="decimal" step="0.1" min="0" max="30" value="3.5"><span class="unit">%</span></div>
+      </div>
+    </div>
+    <div style="margin-top:12px">
+      <label class="checkbox-row" for="ins-sr-tax"><input type="checkbox" id="ins-sr-tax" checked><span>재투자 이자에 일반과세 15.4% 반영 <span class="hint">(해제하면 세전 기준)</span></span></label>
+    </div>
+    <p class="table-caption" style="margin-top:8px">과거 납입기간의 월 보험료도 지금과 같다고 가정합니다. 현재 해지환급금과 환급률 중 하나를 바꾸면 나머지가 자동으로 다시 계산됩니다. 목표 시점은 이미 납입한 기간 + 남은 납입 기간이 끝나는 시점입니다.</p>
+  </div>
 </form>
 
 <div class="result-panel" id="ins-rp-ratio" aria-live="polite">
@@ -181,6 +280,65 @@
   </div>
   <p class="table-caption">보장기간(가입 나이~만기 나이) 안의 10·20·30·40년 시점 비교입니다. 차이가 음수면 그 시점까지는 갱신형 누적 납입액이 더 적고, 양수면 더 많습니다.</p>
 </div>
+
+<div class="result-panel" id="ins-rp-whole" aria-live="polite" hidden>
+  <p class="result-label">사망보험금 배수 (사망보험금 ÷ 총 납입 보험료)</p>
+  <div class="result-main" id="res-ins-wl-multiple">—</div>
+  <p class="result-note" id="res-ins-wl-verdict">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">총 납입 보험료</span><span class="stat-value" id="res-ins-wl-total">—</span><span class="stat-sub" id="res-ins-wl-total-sub">—</span></div>
+    <div class="stat"><span class="stat-label">예상 해지환급금 (납입완료)</span><span class="stat-value" id="res-ins-wl-refund">—</span><span class="stat-sub" id="res-ins-wl-refund-sub">—</span></div>
+    <div class="stat"><span class="stat-label">예적금 세후 만기</span><span class="stat-value" id="res-ins-wl-savings">—</span><span class="stat-sub" id="res-ins-wl-savings-sub">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">기회비용 차이</span><span class="stat-value" id="res-ins-wl-gap">—</span><span class="stat-sub" id="res-ins-wl-gap-sub">—</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:560px">
+      <thead><tr><th>시점</th><th class="num">누적 납입</th><th class="num">예상 환급률</th><th class="num">예상 해지환급금</th><th class="num">예적금(세후)</th><th class="num">차이 (예적금 − 환급금)</th></tr></thead>
+      <tbody>
+        <tr><td>5년차</td><td class="num" id="t-ins-wl-5-paid">—</td><td class="num" id="t-ins-wl-5-rate">—</td><td class="num" id="t-ins-wl-5-refund">—</td><td class="num" id="t-ins-wl-5-save">—</td><td class="num" id="t-ins-wl-5-diff">—</td></tr>
+        <tr><td>10년차</td><td class="num" id="t-ins-wl-10-paid">—</td><td class="num" id="t-ins-wl-10-rate">—</td><td class="num" id="t-ins-wl-10-refund">—</td><td class="num" id="t-ins-wl-10-save">—</td><td class="num" id="t-ins-wl-10-diff">—</td></tr>
+        <tr><td>납입완료</td><td class="num" id="t-ins-wl-paid-paid">—</td><td class="num" id="t-ins-wl-paid-rate">—</td><td class="num" id="t-ins-wl-paid-refund">—</td><td class="num" id="t-ins-wl-paid-save">—</td><td class="num" id="t-ins-wl-paid-diff">—</td></tr>
+        <tr><td>납입완료+10년</td><td class="num" id="t-ins-wl-plus10-paid">—</td><td class="num" id="t-ins-wl-plus10-rate">—</td><td class="num" id="t-ins-wl-plus10-refund">—</td><td class="num" id="t-ins-wl-plus10-save">—</td><td class="num" id="t-ins-wl-plus10-diff">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-caption">원금 대비 손익 = 해당 시점 환급률 − 100%. 차이가 양수면 같은 돈을 예적금에 굴렸을 때 해지환급금보다 그만큼 많이 남는다는 뜻으로, 보장을 위해 치르는 기회비용을 나타냅니다. 예적금은 매월 같은 금액을 납입 기간 동안 적립하고 납입완료 이후에는 추가 납입 없이 이자를 붙인 가정입니다.</p>
+</div>
+
+<div class="result-panel" id="ins-rp-surrender" aria-live="polite" hidden>
+  <p class="result-label">즉시 해지 시 확정 손익 (해지환급금 − 기납입)</p>
+  <div class="result-main" id="res-ins-sr-loss">—</div>
+  <p class="result-note" id="res-ins-sr-verdict">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">기납입 총액</span><span class="stat-value" id="res-ins-sr-paid">—</span><span class="stat-sub" id="res-ins-sr-paid-sub">—</span></div>
+    <div class="stat"><span class="stat-label">현재 해지환급금</span><span class="stat-value" id="res-ins-sr-refund">—</span><span class="stat-sub" id="res-ins-sr-rate-sub">—</span></div>
+    <div class="stat"><span class="stat-label">남은 추가 납입액</span><span class="stat-value" id="res-ins-sr-add">—</span><span class="stat-sub" id="res-ins-sr-add-sub">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">계속 유지 시 총 납입액</span><span class="stat-value" id="res-ins-sr-total">—</span><span class="stat-sub" id="res-ins-sr-total-sub">—</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:440px">
+      <thead><tr><th>해지 vs 유지 (재가입 없음)</th><th class="num">금액</th></tr></thead>
+      <tbody>
+        <tr><td>지금 해지 후 재투자 · 목표 시점 <span class="hint">(환급금 + 남은 보험료 적립)</span></td><td class="num" id="t-ins-sr-quit-fv">—</td></tr>
+        <tr><td>계속 유지 · 목표 시점 예상 환급금</td><td class="num" id="t-ins-sr-keep">—</td></tr>
+        <tr class="is-total"><td>차이 (유지 − 해지·재투자)</td><td class="num" id="t-ins-sr-diff">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-caption" id="res-ins-sr-compare-note">—</p>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:440px">
+      <thead><tr><th>재가입 비교 (새 월 보험료 입력 시)</th><th class="num">값</th></tr></thead>
+      <tbody>
+        <tr><td>월 보험료 차액 (새 − 기존)</td><td class="num" id="t-ins-sr-newdiff">—</td></tr>
+        <tr><td>해지·재가입 총부담 <span class="hint">(확정 손실 + 새 보험료 × 남은 기간)</span></td><td class="num" id="t-ins-sr-ree-total">—</td></tr>
+        <tr><td>기존 유지 총부담 (남은 기간)</td><td class="num" id="t-ins-sr-keep-add">—</td></tr>
+        <tr class="is-total"><td>손익분기 개월 수</td><td class="num" id="t-ins-sr-breakeven">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-caption" id="res-ins-sr-reenroll-note">새 월 보험료를 입력하면 해지·재가입의 손익분기 개월 수를 계산합니다.</p>
+</div>
     <div class="calc-foot">
       <button type="button" id="copy-btn" class="btn-primary">결과 복사</button>
       <span class="copy-hint">참고용 추정치입니다 · 복사한 내용에는 기준일이 함께 담깁니다</span>
@@ -205,6 +363,8 @@
   </div>
 </div>
 <p class="table-caption">기본 화면의 비갱신형 보장기간은 30세 가입·100세 만기 기준 70년입니다. 위 10·20·30·40년 누적액은 보장기간과 관계없이 비교 시점 기준입니다.</p>
+<p><strong>③ 종신보험 분석:</strong> 월 100,000원·20년납(총 납입 24,000,000원), 사망보험금 50,000,000원이면 사망보험금 배수는 50,000,000 ÷ 24,000,000 = <strong>2.08배</strong>입니다. 납입완료 시점 예상 해지환급률 90%면 해지환급금 21,600,000원(원금 대비 −10.0%)이고, 같은 월 보험료를 연 3.5% 복리로 적립하면 일반과세 15.4% 반영 후 약 33,041,000원으로 차이 약 11,441,000원이 보장을 위해 치르는 기회비용입니다.</p>
+<p><strong>④ 해지·유지 비교:</strong> 월 100,000원·36개월 납입·남은 204개월, 현재 해지환급금 2,160,000원(환급률 60.0%)이면 즉시 해지 시 확정 손익은 −1,440,000원입니다. 새 월 보험료가 70,000원이면 월 30,000원씩 줄어 확정 손실 1,440,000원을 48개월에 회수합니다.</p>
       </div>
     </details>
 
@@ -232,7 +392,39 @@
   </div>
 </div>
 <div class="note-warn"><strong>꼭 확인하세요.</strong> ① 갱신형 인상률은 미래에 확정된 값이 아니라 입력한 가정입니다. 실제 갱신 보험료는 갱신 시점의 나이·위험률·손해율에 따라 다시 산정되며, 2026년 실손의료보험 조정률 전체 평균이 7.8% 수준이라는 자료도 있으나 상품·세대별로 차이가 큽니다. 반드시 가입설계서의 갱신 구간별 예시 보험료로 확인하세요. ② 이 비교는 해지환급금, 보장 내용·한도의 차이, 납입면제, 물가상승률, 감액·감액완납, 계약 유지 가능 나이(갱신 종료 연령)를 반영하지 않은 단순 누적 납입액 비교입니다. ③ 같은 보장 조건끼리 비교해야 의미가 있으며, 이 계산기는 특정 상품을 추천하지 않습니다.</div>
-<p class="table-caption">참고 자료: 금융감독원 보험 가입 전 주요 체크사항(갱신형·비갱신형 구조), 보험사·은행 적정보험료 안내(수입의 5~10% 참고선), 2026년 실손보험료 조정률 보도(전체 평균 7.8%, 최근 5년 연평균 9.0%). 2026.12.22 기준 확인.</p>
+<h3>종신보험 분석</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>총 납입 보험료 = 월 보험료 × 납입 기간 × 12 · 사망보험금 배수 = 사망보험금 ÷ 총 납입 보험료</span>
+    <span>예상 해지환급금 = 해당 시점 누적 납입 보험료 × 예상 해지환급률 · 원금 대비 손익(%) = 환급률 − 100</span>
+    <span>예적금 만기(세전) = 월 납입액 × ((1 + 연수익률 ÷ 12)^납입 개월 − 1) ÷ (연수익률 ÷ 12) · 일반과세 15.4%는 이자에만 적용</span>
+    <span>기회비용 차이 = 예적금 세후 만기 − 예상 해지환급금 (양수면 보장을 위해 포기한 금액)</span>
+  </div>
+</div>
+<h3>해지·유지 비교</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>기납입 총액 = 월 보험료 × 이미 납입한 개월 · 현재 환급률(%) = 해지환급금 ÷ 기납입 총액 × 100</span>
+    <span>즉시 해지 확정 손익 = 해지환급금 − 기납입 총액 (음수면 손실) · 계속 유지 시 총 납입액 = 기납입 + 월 보험료 × 남은 개월</span>
+    <span>해지·재투자 목표 시점 금액 = 환급금 재투자 금액 + 남은 보험료 적립 금액 (같은 수익률, 세후 옵션)</span>
+    <span>재가입 손익분기 개월 수 = 확정 손실 ÷ (기존 월 보험료 − 새 월 보험료), 새 월 보험료가 더 쌀 때만 계산</span>
+  </div>
+</div>
+<div class="note-warn"><strong>꼭 확인하세요.</strong> ① 해지환급률·해지환급금은 상품, 가입 연령·성별, 납입 기간, 특약, 가입 시점에 따라 달라 보험사 앱·보험증권의 해지환급금 표가 기준입니다. ② 예적금 비교는 입력한 수익률이 만기까지 유지된다고 가정한 세전·세후 단순 비교이며, 예금자보호 한도·중도해지 이율·물가상승률은 반영하지 않습니다. ③ 해지·재가입 비교는 새 계약이 같은 보장을 받는다는 가정이며, 건강 상태에 따라 재가입이 거절되거나 조건이 달라질 수 있습니다. ④ 이 계산기는 특정 상품을 추천하지 않고 해지를 권하지도 않습니다.</div>
+<p class="table-caption">참고 자료: 금융감독원 보험 가입 전 주요 체크사항(갱신형·비갱신형 구조, 해지환급금·해약환급률 안내), 보험사·은행 적정보험료 안내(수입의 5~10% 참고선), 2026년 실손보험료 조정률 보도(전체 평균 7.8%, 최근 5년 연평균 9.0%). 2026.12.22 기준 확인.</p>
+      </div>
+    </details>
+
+    <details class="panel ref-fold" id="surrender-alternatives">
+      <summary><span class="ref-head"><span class="ref-title">해지 전 체크할 대안</span><span class="ref-desc">감액완납 · 납입중지/유예 · 연장정기 · 약관대출/중도인출</span></span></summary>
+      <div class="ref-body">
+        <ul class="tip-list">
+<li class="tip-item"><strong class="tip-title">감액완납</strong><span class="tip-body">보장을 줄이고 남은 보험료를 내지 않는 방식입니다. 해지보다 보장 공백이 작고 납입 부담을 덜 수 있으며, 감액 후에는 사망보험금·해지환급금도 줄어듭니다.</span></li>
+<li class="tip-item"><strong class="tip-title">납입중지 / 납입유예</strong><span class="tip-body">약관에서 정한 조건(일정 기간 이상 납입·유지 등)을 채우면 일정 기간 보험료 납입을 멈추거나 미뤄 보장을 유지할 수 있는 제도입니다. 상품·약관마다 조건과 기간이 다릅니다.</span></li>
+<li class="tip-item"><strong class="tip-title">연장정기(보험료 자동대체)</strong><span class="tip-body">해지환급금을 활용해 납입 없이 일정 기간 사망보장만 유지하는 방식입니다. 보장 기간은 해지환급금과 나이에 따라 정해지며, 기간이 끝나면 보장이 종료됩니다.</span></li>
+<li class="tip-item"><strong class="tip-title">약관대출 / 중도인출</strong><span class="tip-body">해지하지 않고 해지환급금 범위에서 돈을 빌리거나 일부를 꺼내 쓰는 제도입니다. 이자가 붙고 원금을 갚지 못하면 보장·해지환급금이 줄거나 계약이 해지될 수 있습니다.</span></li>
+        </ul>
+        <p class="table-caption">대안별 조건은 상품 약관과 보험사 안내에 따라 다릅니다. 해지·감액·대출 전에는 반드시 보험사 상담과 약관 확인으로 본인의 해지환급금·납입 일정을 확인하세요.</p>
       </div>
     </details>
 
@@ -253,7 +445,10 @@
 <details class="faq-item" open><summary>Q. 소득 대비 적정 보험료 비율은 정해져 있나요?</summary><div class="faq-a"><p>금융당국이 법으로 정한 기준은 없습니다. 보험사와 전문가들이 통상 참고선으로 쓰는 범위는 월 소득의 5~10%입니다. 소득이 낮거나 저축 목표가 있으면 5%부터, 부양가족이 많고 소득을 책임지는 사람이면 보장을 우선해 7~10% 안에서 점검하는 정도로 보세요.</p></div></details>
 <details class="faq-item"><summary>Q. 갱신형과 비갱신형은 무엇이 다른가요?</summary><div class="faq-a"><p>갱신형은 가입 때 보험료가 낮은 대신 3~10년 주기로 갱신할 때 나이와 위험률이 반영되어 보험료가 오르고, 보장을 유지하는 동안 계속 냅니다. 비갱신형은 가입 때 정한 보험료를 10년·20년 같은 납입기간 동안 내고 납입기간이 끝나면 추가 납입 없이 만기(예: 80~100세)까지 보장받습니다.</p></div></details>
 <details class="faq-item"><summary>Q. 손익분기(역전) 시점은 무엇을 의미하나요?</summary><div class="faq-a"><p>가입 후 경과한 달까지 갱신형과 비갱신형이 낸 보험료 누적액이 같아졌다가 갱신형이 처음 더 커지는 시점입니다. 이 시점 전에는 갱신형 누적 납입액이 적고, 이후에는 갱신형이 계속 보험료를 내므로 장기 유지에서는 비갱신형이 유리해질 수 있습니다.</p></div></details>
-<details class="faq-item"><summary>Q. 이 계산 결과로 보험을 해지하거나 갈아타도 되나요?</summary><div class="faq-a"><p>아니요. 기존 계약을 해지하고 새 계약으로 옮기는 승환은 금전적 손실과 보장 공백이 생길 수 있고, 계산기는 해지환급금·보장 내용·납입면제·물가 등을 반영하지 않습니다. 해지나 감액 전에는 보험사와 약관을 확인하고 비교해 보세요.</p></div></details>
+<details class="faq-item"><summary>Q. 이 계산 결과로 보험을 해지하거나 갈아타도 되나요?</summary><div class="faq-a"><p>아니요. 기존 계약을 해지하고 새 계약으로 옮기는 승환은 금전적 손실과 보장 공백이 생길 수 있고, 갱신형·비갱신형 비교 계산은 해지환급금·보장 내용·납입면제·물가 등을 반영하지 않습니다. 해지나 감액 전에는 보험사와 약관을 확인하고 비교해 보세요.</p></div></details>
+<details class="faq-item"><summary>Q. 종신보험의 사망보험금 배수와 기회비용은 어떻게 계산하나요?</summary><div class="faq-a"><p>사망보험금 배수는 사망보험금 ÷ 총 납입 보험료입니다. 기회비용은 같은 월 보험료를 납입 기간 동안 연 복리 수익률로 적립했다고 가정한 예적금 만기 금액(선택 시 일반과세 15.4% 반영)에서 예상 해지환급금을 뺀 차이로, 보장을 위해 포기한 금액을 뜻합니다.</p></div></details>
+<details class="faq-item"><summary>Q. 종신보험 해지환급률은 어떻게 확인하나요?</summary><div class="faq-a"><p>실제 해지환급률(해약환급률)은 상품·가입 연령·성별·납입 기간·특약·가입 시점에 따라 달라 보험사 앱이나 보험증권의 해지환급금 표에서 확인해야 합니다. 계산기의 일반형·저해지환급형 프리셋은 구조를 이해하기 위한 예시값이며 실제 환급률이 아닙니다.</p></div></details>
+<details class="faq-item"><summary>Q. 보험을 지금 해지할지 유지할지 계산기로 판단할 수 있나요?</summary><div class="faq-a"><p>계산기는 입력한 해지환급금·목표 시점 환급금·재가입 예상 보험료·재투자 수익률이 그대로 유지된다고 가정한 단순 비교입니다. 보장 공백, 갱신 조건, 건강 상태에 따른 재가입 거절 가능성, 약관의 감액완납·연장정기 같은 대안은 반영하지 않으므로 해지 전에는 보험사와 약관을 확인하는 참고 자료로만 쓰세요.</p></div></details>
       </div>
       <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 금융상품 약정·세무·보험 조건에 따라 금액이 달라질 수 있습니다. 가입·대출·해지 전에는 금융기관·보험사·세무 전문가에게 확인하세요.</p>
     </section>
@@ -299,8 +494,56 @@
   var MODE = 'ratio';
   var HINTS = {
     ratio: '이번 달 보험료가 월 소득의 5~10% 참고 범위 안인지 점검합니다',
-    renew: '갱신형과 비갱신형의 10·20·30·40년 누적 보험료와 역전 시점을 비교합니다'
+    renew: '갱신형과 비갱신형의 10·20·30·40년 누적 보험료와 역전 시점을 비교합니다',
+    whole: '종신보험의 사망보험금 배수, 예상 해지환급금, 예적금 대비 기회비용을 비교합니다',
+    surrender: '지금 해지할 때의 손익과 계속 유지·재가입의 손익분기를 비교합니다'
   };
+  var WL_PRESETS = {
+    general: { r5: 40, r10: 65, rPaid: 90, rPlus10: 108 },
+    low: { r5: 5, r10: 20, rPaid: 45, rPlus10: 65 }
+  };
+  var srSync = 'refund';
+
+  function numStr(x) {
+    return String(Math.round(x * 100) / 100);
+  }
+  function signedPct(p) {
+    var v = Math.round(p * 10) / 10;
+    if (Math.abs(v) < 0.05) v = 0;
+    return (v > 0 ? '+' : v < 0 ? '-' : '') + Math.abs(v).toFixed(1) + '%';
+  }
+  function signedKrw(n) {
+    var r = Math.round(n);
+    if (r === 0) return '0원';
+    return (r > 0 ? '+' : '-') + QQ.krw(Math.abs(r));
+  }
+  function depositAnnuity(monthly, months, annualPct, applyTax) {
+    var i = Math.max(0, annualPct) / 100 / 12;
+    var fv = i > 0 ? monthly * ((Math.pow(1 + i, months) - 1) / i) : monthly * months;
+    var principal = monthly * months;
+    var interest = Math.max(0, fv - principal);
+    var tax = applyTax ? interest * 0.154 : 0;
+    return { principal: Math.round(principal), preTax: Math.round(fv), tax: Math.round(tax), afterTax: Math.round(fv - tax) };
+  }
+  function depositLump(amount, months, annualPct, applyTax) {
+    var i = Math.max(0, annualPct) / 100 / 12;
+    var fv = amount * Math.pow(1 + i, months);
+    var interest = Math.max(0, fv - amount);
+    var tax = applyTax ? interest * 0.154 : 0;
+    return { preTax: Math.round(fv), tax: Math.round(tax), afterTax: Math.round(fv - tax) };
+  }
+  function depositAtElapsed(monthly, elapsedYears, payYears, annualPct, applyTax) {
+    var contribYears = Math.min(elapsedYears, payYears);
+    var contribMonths = contribYears * 12;
+    var extraMonths = (elapsedYears - contribYears) * 12;
+    var i = Math.max(0, annualPct) / 100 / 12;
+    var fvEnd = i > 0 ? monthly * ((Math.pow(1 + i, contribMonths) - 1) / i) : monthly * contribMonths;
+    var principal = monthly * contribMonths;
+    var fv = fvEnd * Math.pow(1 + i, extraMonths);
+    var interest = Math.max(0, fv - principal);
+    var tax = applyTax ? interest * 0.154 : 0;
+    return { principal: Math.round(principal), preTax: Math.round(fv), tax: Math.round(tax), afterTax: Math.round(fv - tax) };
+  }
 
   function calcRatio() {
     var incomeRaw = Math.max(0, QQ.val('ins-income'));
@@ -427,12 +670,198 @@
     };
   }
 
+  function calcWhole() {
+    var premium = Math.max(0, QQ.val('ins-wl-premium'));
+    var payYears = Math.floor(QQ.val('ins-wl-pay'));
+    if (!(payYears >= 1)) payYears = 1;
+    if (payYears > 60) payYears = 60;
+    var death = Math.max(0, QQ.val('ins-wl-death'));
+    var annualReturn = Math.max(0, QQ.val('ins-wl-return'));
+    if (annualReturn > 30) annualReturn = 30;
+    var taxApplied = QQ.checked('ins-wl-tax');
+    var rate5 = Math.max(0, QQ.val('ins-wl-rate-5'));
+    var rate10 = Math.max(0, QQ.val('ins-wl-rate-10'));
+    var ratePaid = Math.max(0, QQ.val('ins-wl-rate-paid'));
+    var ratePlus10 = Math.max(0, QQ.val('ins-wl-rate-plus10'));
+    var totalPaid = premium * payYears * 12;
+    var deathMultiple = totalPaid > 0 ? death / totalPaid : 0;
+
+    function row(key, label, elapsedYears, ratePct) {
+      var paid = Math.round(premium * 12 * Math.min(elapsedYears, payYears));
+      var refund = Math.round(paid * ratePct / 100);
+      var profitPct = Math.round((ratePct - 100) * 10) / 10;
+      var sav = depositAtElapsed(premium, elapsedYears, payYears, annualReturn, taxApplied);
+      return {
+        key: key, label: label, elapsedYears: elapsedYears, paid: paid, ratePct: ratePct, refund: refund,
+        profitPct: profitPct, savingsPreTax: sav.preTax, savingsTax: sav.tax, savingsAfterTax: sav.afterTax,
+        diff: sav.afterTax - refund
+      };
+    }
+    var r5 = row('y5', '5년차', 5, rate5);
+    var r10 = row('y10', '10년차', 10, rate10);
+    var rPaid = row('paid', '납입완료', payYears, ratePaid);
+    var rPlus = row('plus10', '납입완료+10년', payYears + 10, ratePlus10);
+    var rows = [r5, r10, rPaid, rPlus];
+
+    QQ.text('res-ins-wl-multiple', totalPaid > 0 ? deathMultiple.toFixed(2) + '배' : '—');
+    QQ.text('res-ins-wl-verdict', totalPaid <= 0
+      ? '월 보험료·납입 기간·사망보험금을 입력하면 사망보험금 배수와 예상 해지환급금을 계산합니다.'
+      : '총 납입 ' + QQ.krw(totalPaid) + '으로 사망보험금 ' + QQ.krw(death) + '을 보장받는 구조 (배수 ' + deathMultiple.toFixed(2) + '배) · 납입완료 시 예상 해지환급률 ' + numStr(ratePaid) + '% (' + signedPct(rPaid.profitPct) + ')');
+    QQ.text('res-ins-wl-total', QQ.krw(totalPaid));
+    QQ.text('res-ins-wl-total-sub', '월 ' + QQ.krw(premium) + ' × ' + payYears + '년');
+    QQ.text('res-ins-wl-refund', QQ.krw(rPaid.refund));
+    QQ.text('res-ins-wl-refund-sub', '환급률 ' + numStr(ratePaid) + '% · 원금 대비 ' + signedPct(rPaid.profitPct));
+    QQ.text('res-ins-wl-savings', QQ.krw(rPaid.savingsAfterTax));
+    QQ.text('res-ins-wl-savings-sub', (taxApplied ? '세후 · 일반과세 15.4% 반영' : '세전 기준') + ' · 세전 ' + QQ.krw(rPaid.savingsPreTax));
+    QQ.text('res-ins-wl-gap', rPaid.diff >= 0 ? QQ.krw(rPaid.diff) : '-' + QQ.krw(-rPaid.diff));
+    QQ.text('res-ins-wl-gap-sub', rPaid.diff >= 0 ? '예적금 세후 − 해지환급금 · 보장을 위해 포기한 금액' : '해지환급금이 예적금 세후보다 많음');
+
+    var keys = ['5', '10', 'paid', 'plus10'];
+    rows.forEach(function (rw, idx) {
+      var k = keys[idx];
+      QQ.text('t-ins-wl-' + k + '-paid', QQ.krw(rw.paid));
+      QQ.text('t-ins-wl-' + k + '-rate', numStr(rw.ratePct) + '%');
+      QQ.text('t-ins-wl-' + k + '-refund', QQ.krw(rw.refund));
+      QQ.text('t-ins-wl-' + k + '-save', QQ.krw(rw.savingsAfterTax));
+      QQ.text('t-ins-wl-' + k + '-diff', signedKrw(rw.diff));
+    });
+
+    return {
+      monthlyPremium: premium, payYears: payYears, deathBenefit: death, totalPaid: totalPaid,
+      deathMultiple: Math.round(deathMultiple * 100) / 100,
+      rate5: rate5, rate10: rate10, ratePaid: ratePaid, ratePlus10: ratePlus10,
+      annualReturn: annualReturn, taxApplied: taxApplied,
+      refund5: r5.refund, refund10: r10.refund, refundPaid: rPaid.refund, refundPlus10: rPlus.refund,
+      profit5: r5.profitPct, profit10: r10.profitPct, profitPaid: rPaid.profitPct, profitPlus10: rPlus.profitPct,
+      savingsPreTax: rPaid.savingsPreTax, savingsTax: rPaid.savingsTax, savingsAfterTax: rPaid.savingsAfterTax,
+      opportunityCost: rPaid.diff,
+      rows: rows
+    };
+  }
+
+  function calcSurrender() {
+    var premium = Math.max(0, QQ.val('ins-sr-premium'));
+    var paidMonths = Math.floor(QQ.val('ins-sr-paid-months'));
+    if (!(paidMonths >= 0)) paidMonths = 0;
+    if (paidMonths > 1200) paidMonths = 1200;
+    var remainMonths = Math.floor(QQ.val('ins-sr-remain-months'));
+    if (!(remainMonths >= 0)) remainMonths = 0;
+    if (remainMonths > 1200) remainMonths = 1200;
+    var targetRefund = Math.max(0, QQ.val('ins-sr-target'));
+    var newPremium = Math.max(0, QQ.val('ins-sr-new-premium'));
+    var annualReturn = Math.max(0, QQ.val('ins-sr-return'));
+    if (annualReturn > 30) annualReturn = 30;
+    var taxApplied = QQ.checked('ins-sr-tax');
+    var paidTotal = premium * paidMonths;
+    var refund, ratePct;
+    if (srSync === 'rate') {
+      ratePct = Math.max(0, QQ.val('ins-sr-rate'));
+      refund = Math.round(paidTotal * ratePct / 100);
+      $('ins-sr-refund').value = QQ.fmt(refund);
+    } else {
+      refund = Math.max(0, QQ.val('ins-sr-refund'));
+      ratePct = paidTotal > 0 ? refund / paidTotal * 100 : 0;
+      $('ins-sr-rate').value = ratePct.toFixed(1);
+    }
+    var rateRounded = Math.round(ratePct * 10) / 10;
+    var net = refund - paidTotal;
+    var loss = -net;
+    var additional = premium * remainMonths;
+    var maintainTotal = paidTotal + additional;
+
+    var headline, verdict;
+    if (paidTotal <= 0) {
+      headline = '—';
+      verdict = '이미 납입한 기간과 월 보험료를 입력하면 현재 환급률과 즉시 해지 손익을 계산합니다.';
+    } else {
+      headline = signedKrw(net);
+      if (loss > 0) {
+        verdict = '기납입 ' + QQ.krw(paidTotal) + ' 중 ' + QQ.krw(refund) + ' 회수 (환급률 ' + ratePct.toFixed(1) + '%) · 지금 해지하면 ' + QQ.krw(loss) + ' 손실이 확정됩니다';
+      } else if (loss < 0) {
+        verdict = '기납입 ' + QQ.krw(paidTotal) + ' · 해지환급금 ' + QQ.krw(refund) + ' (환급률 ' + ratePct.toFixed(1) + '%) · 지금 해지해도 ' + QQ.krw(-loss) + ' 이익입니다';
+      } else {
+        verdict = '기납입과 해지환급금이 같습니다 (환급률 ' + ratePct.toFixed(1) + '%) · 현재 시점 손익 0원';
+      }
+    }
+    QQ.text('res-ins-sr-loss', headline);
+    QQ.text('res-ins-sr-verdict', verdict);
+    QQ.text('res-ins-sr-paid', QQ.krw(paidTotal));
+    QQ.text('res-ins-sr-paid-sub', '월 ' + QQ.krw(premium) + ' × ' + paidMonths + '개월');
+    QQ.text('res-ins-sr-refund', QQ.krw(refund));
+    QQ.text('res-ins-sr-rate-sub', '환급률 ' + ratePct.toFixed(1) + '%');
+    QQ.text('res-ins-sr-add', QQ.krw(additional));
+    QQ.text('res-ins-sr-add-sub', '월 ' + QQ.krw(premium) + ' × ' + remainMonths + '개월');
+    QQ.text('res-ins-sr-total', QQ.krw(maintainTotal));
+    QQ.text('res-ins-sr-total-sub', '기납입 ' + QQ.krw(paidTotal) + ' + 추가 납입 ' + QQ.krw(additional));
+
+    var quitRefundFV = depositLump(refund, remainMonths, annualReturn, taxApplied);
+    var quitSavedFV = depositAnnuity(premium, remainMonths, annualReturn, taxApplied);
+    var quitPath = quitRefundFV.afterTax + quitSavedFV.afterTax;
+    var hasTarget = targetRefund > 0;
+    var keepDiff = hasTarget ? targetRefund - quitPath : null;
+    QQ.text('t-ins-sr-quit-fv', QQ.krw(quitPath));
+    QQ.text('t-ins-sr-keep', hasTarget ? QQ.krw(targetRefund) : '—');
+    QQ.text('t-ins-sr-diff', hasTarget ? signedKrw(keepDiff) : '—');
+    var compareNote;
+    if (!hasTarget) {
+      compareNote = (taxApplied ? '일반과세 15.4% 반영(세후) 기준' : '세전 기준') + ' · 목표 시점 예상 환급금을 입력하면 계속 유지와의 차이를 비교합니다. 지금 해지·재투자 시 목표 시점 금액은 ' + QQ.krw(quitPath) + '입니다.';
+    } else {
+      compareNote = (taxApplied ? '일반과세 15.4% 반영(세후) 기준' : '세전 기준') + ' · 환급금 재투자 ' + QQ.krw(quitRefundFV.afterTax) + ' + 남은 보험료 적립 ' + QQ.krw(quitSavedFV.afterTax) + ' = ' + QQ.krw(quitPath) + ' → ' + (keepDiff >= 0 ? '계속 유지가 ' + QQ.krw(keepDiff) + ' 더 많습니다' : '지금 해지·재투자가 ' + QQ.krw(-keepDiff) + ' 더 많습니다') + ' (차이 양수면 유지 유리)';
+    }
+    QQ.text('res-ins-sr-compare-note', compareNote);
+
+    var hasReenroll = newPremium > 0;
+    var monthlyDiff = newPremium - premium;
+    var lossAmt = paidTotal - refund;
+    var reenrollTotal = lossAmt + newPremium * remainMonths;
+    var keepRemainTotal = premium * remainMonths;
+    var breakeven = null;
+    var monthlySaving = premium - newPremium;
+    if (hasReenroll && monthlySaving > 0) {
+      breakeven = lossAmt <= 0 ? 0 : Math.ceil(lossAmt / monthlySaving);
+    }
+    var diffText = '—';
+    if (hasReenroll) {
+      if (monthlyDiff === 0) diffText = '0원';
+      else diffText = signedKrw(monthlyDiff) + ' (' + (monthlyDiff < 0 ? '월 ' + QQ.krw(-monthlyDiff) + ' 절감' : '월 ' + QQ.krw(monthlyDiff) + ' 증가') + ')';
+    }
+    var beText = '—';
+    if (hasReenroll) beText = monthlySaving > 0 ? breakeven + '개월' : '손익분기 없음';
+    QQ.text('t-ins-sr-newdiff', diffText);
+    QQ.text('t-ins-sr-ree-total', hasReenroll ? QQ.krw(reenrollTotal) : '—');
+    QQ.text('t-ins-sr-keep-add', QQ.krw(keepRemainTotal));
+    QQ.text('t-ins-sr-breakeven', beText);
+    var reenrollNote;
+    if (!hasReenroll) {
+      reenrollNote = '새 월 보험료를 입력하면 해지·재가입의 손익분기 개월 수를 계산합니다 (0이면 단순 해지 vs 유지).';
+    } else if (monthlySaving <= 0) {
+      reenrollNote = '새 월 보험료가 기존과 같거나 비싸 남은 기간에 확정 손실을 보험료 차액으로 회수할 수 없습니다 · 남은 기간 총부담: 재가입 ' + QQ.krw(reenrollTotal) + ' vs 유지 ' + QQ.krw(keepRemainTotal);
+    } else {
+      reenrollNote = (lossAmt <= 0 ? '현재 해지 손실이 없어 즉시(0개월) 회수됩니다' : '확정 손실 ' + QQ.krw(lossAmt) + '을 월 보험료 차액 ' + QQ.krw(monthlySaving) + '로 회수하는 데 ' + breakeven + '개월') + ' · ' + (breakeven <= remainMonths ? '남은 납입기간(' + remainMonths + '개월) 안에 회수 가능' : '남은 납입기간(' + remainMonths + '개월)을 넘어 회수 어려움') + ' · 남은 기간 총부담: 재가입 ' + QQ.krw(reenrollTotal) + ' vs 유지 ' + QQ.krw(keepRemainTotal);
+    }
+    QQ.text('res-ins-sr-reenroll-note', reenrollNote);
+
+    return {
+      monthlyPremium: premium, paidMonths: paidMonths, remainMonths: remainMonths,
+      refund: refund, ratePct: rateRounded, paidTotal: paidTotal, additional: additional, maintainTotal: maintainTotal,
+      net: net, targetRefund: targetRefund, newPremium: newPremium, annualReturn: annualReturn, taxApplied: taxApplied,
+      quitRefundFV: quitRefundFV.afterTax, quitSavedFV: quitSavedFV.afterTax, quitPath: quitPath,
+      keepPath: hasTarget ? targetRefund : null, keepDiff: keepDiff, hasTarget: hasTarget,
+      hasReenroll: hasReenroll, monthlyDiff: monthlyDiff, monthlySaving: monthlySaving,
+      lossForReenroll: lossAmt, reenrollTotal: reenrollTotal, keepRemainTotal: keepRemainTotal,
+      breakevenMonths: breakeven
+    };
+  }
+
   function applyMode() {
-    var isRenew = MODE === 'renew';
-    $('ins-ratio-panel').hidden = isRenew;
-    $('ins-renew-panel').hidden = !isRenew;
-    $('ins-rp-ratio').hidden = isRenew;
-    $('ins-rp-renew').hidden = !isRenew;
+    [['ratio', 'ins-ratio-panel', 'ins-rp-ratio'],
+     ['renew', 'ins-renew-panel', 'ins-rp-renew'],
+     ['whole', 'ins-whole-panel', 'ins-rp-whole'],
+     ['surrender', 'ins-surrender-panel', 'ins-rp-surrender']].forEach(function (row) {
+      var on = row[0] === MODE;
+      $(row[1]).hidden = !on;
+      $(row[2]).hidden = !on;
+    });
     QQ.text('ins-mode-hint', HINTS[MODE]);
     Array.prototype.forEach.call(document.querySelectorAll('#ins-tabs .seg-btn'), function (b) {
       var on = b.getAttribute('data-insmode') === MODE;
@@ -445,12 +874,35 @@
   function calc() {
     var ratio = calcRatio();
     var renew = calcRenew();
-    window.__INS_RESULT__ = { ratio: ratio, renew: renew };
+    var whole = calcWhole();
+    var surrender = calcSurrender();
+    window.__INS_RESULT__ = { ratio: ratio, renew: renew, whole: whole, surrender: surrender };
   }
 
   function summary() {
     if (!window.__INS_RESULT__) calc();
     var x = window.__INS_RESULT__;
+    if (window.__INS_MODE__ === 'whole') {
+      var w = x.whole;
+      return [
+        '[똑딱계산] 종신보험 분석',
+        '월 ' + QQ.krw(w.monthlyPremium) + ' × ' + w.payYears + '년납 · 총 납입 ' + QQ.krw(w.totalPaid) + ' · 사망보험금 ' + QQ.krw(w.deathBenefit) + ' → 배수 ' + w.deathMultiple.toFixed(2) + '배',
+        '납입완료 예상 해지환급금 ' + QQ.krw(w.refundPaid) + ' (환급률 ' + numStr(w.ratePaid) + '% · 원금 대비 ' + signedPct(w.profitPaid) + ') · 예적금 세후 ' + QQ.krw(w.savingsAfterTax) + ' · 기회비용 차이 ' + signedKrw(w.opportunityCost),
+        '※ 참고용 추정치 · 실제 해지환급률은 증권 확인 · 기준일 2026-12-22'
+      ].join('\n');
+    }
+    if (window.__INS_MODE__ === 'surrender') {
+      var s = x.surrender;
+      var lines = [
+        '[똑딱계산] 해지·유지 비교',
+        '기납입 ' + QQ.krw(s.paidTotal) + ' · 현재 환급금 ' + QQ.krw(s.refund) + ' (환급률 ' + s.ratePct.toFixed(1) + '%) · 즉시 해지 손익 ' + signedKrw(s.refund - s.paidTotal),
+        '계속 유지 시 총 납입 ' + QQ.krw(s.maintainTotal)
+      ];
+      if (s.hasTarget) lines.push('유지 ' + QQ.krw(s.targetRefund) + ' vs 해지·재투자(세후) ' + QQ.krw(s.quitPath) + ' · 차이 ' + signedKrw(s.keepDiff));
+      if (s.hasReenroll) lines.push('재가입 월 보험료 차액 ' + signedKrw(s.monthlyDiff) + ' · 손익분기 ' + (s.breakevenMonths === null ? '없음' : s.breakevenMonths + '개월'));
+      lines.push('※ 참고용 추정치 · 실제 해지환급금은 증권 확인 · 기준일 2026-12-22');
+      return lines.join('\n');
+    }
     if (window.__INS_MODE__ === 'renew') {
       var r = x.renew;
       return [
@@ -469,13 +921,40 @@
     ].join('\n');
   }
 
+  var wlPresetEl = $('ins-wl-preset');
+  function applyWlPreset(key) {
+    var p = WL_PRESETS[key];
+    if (!p) return;
+    $('ins-wl-rate-5').value = p.r5;
+    $('ins-wl-rate-10').value = p.r10;
+    $('ins-wl-rate-paid').value = p.rPaid;
+    $('ins-wl-rate-plus10').value = p.rPlus10;
+  }
+  if (wlPresetEl) {
+    wlPresetEl.addEventListener('change', function () {
+      if (WL_PRESETS[wlPresetEl.value]) {
+        applyWlPreset(wlPresetEl.value);
+        calc();
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.js-wl-rate'), function (el) {
+    el.addEventListener('input', function () {
+      if (wlPresetEl) wlPresetEl.value = 'custom';
+    });
+  });
   Array.prototype.forEach.call(document.querySelectorAll('#ins-tabs .seg-btn'), function (b) {
     b.addEventListener('click', function () {
-      MODE = b.getAttribute('data-insmode') === 'renew' ? 'renew' : 'ratio';
+      var m = b.getAttribute('data-insmode');
+      MODE = (m === 'renew' || m === 'whole' || m === 'surrender') ? m : 'ratio';
       applyMode();
       calc();
     });
   });
+  var srRefundEl = $('ins-sr-refund');
+  var srRateEl = $('ins-sr-rate');
+  if (srRefundEl) srRefundEl.addEventListener('input', function () { srSync = 'refund'; });
+  if (srRateEl) srRateEl.addEventListener('input', function () { srSync = 'rate'; });
   QQ.initKrwInputs();
   applyMode();
   QQ.initCopy(summary);
