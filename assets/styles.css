@@ -239,7 +239,7 @@ p {
 .lead {
   color: var(--muted);
   font-size: clamp(0.98rem, 2.4vw, 1.06rem);
-  max-width: 760px;
+  max-width: 100%;
 }
 
 .badges {
@@ -312,7 +312,7 @@ p {
 
 .hero .lead {
   font-size: clamp(1.02rem, 2.6vw, 1.18rem);
-  max-width: 700px;
+  max-width: 900px;
 }
 
 .hero-meta {
@@ -346,6 +346,26 @@ p {
 .hero-stat span {
   font-size: 0.84rem;
   color: var(--muted);
+}
+
+/* PC 홈 히어로: 중앙 정렬로 좌측 쏠림 해소 */
+@media (min-width: 768px) {
+  .hero {
+    text-align: center;
+  }
+  .hero .lead {
+    max-width: min(920px, 100%);
+    margin-inline: auto;
+  }
+  .hero-meta {
+    justify-content: center;
+  }
+  .hero-stat {
+    text-align: center;
+  }
+  .finder .filter-pills {
+    justify-content: center;
+  }
 }
 
 /* ───────── Sections ───────── */
