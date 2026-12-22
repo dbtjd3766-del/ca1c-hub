@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>똑딱계산 — 배달앱 마진·부가세·최저시급·4대보험 10종 계산기</title>
+<meta name="description" content="자영업·셀러 마진(배달앱 정산, 스마트스토어 순수익, 간이과세 부가세, 카드수수료, 손익분기점)과 2027 급여·세금(최저시급, 주휴수당, 프리랜서 3.3%, 4대보험, 퇴직금)을 브라우저에서 바로 계산합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://dbtjd3766-del.github.io/ca1c-hub/">
+<meta name="theme-color" content="#1d5bd6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="똑딱계산 — 배달앱 마진·부가세·최저시급·4대보험 10종 계산기">
+<meta property="og:description" content="자영업·셀러 마진(배달앱 정산, 스마트스토어 순수익, 간이과세 부가세, 카드수수료, 손익분기점)과 2027 급여·세금(최저시급, 주휴수당, 프리랜서 3.3%, 4대보험, 퇴직금)을 브라우저에서 바로 계산합니다.">
+<meta property="og:url" content="https://dbtjd3766-del.github.io/ca1c-hub/">
+<meta property="og:image" content="https://dbtjd3766-del.github.io/ca1c-hub/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="똑딱계산 — 배달앱 마진·부가세·최저시급·4대보험 10종 계산기">
+<meta name="twitter:description" content="자영업·셀러 마진(배달앱 정산, 스마트스토어 순수익, 간이과세 부가세, 카드수수료, 손익분기점)과 2027 급여·세금(최저시급, 주휴수당, 프리랜서 3.3%, 4대보험, 퇴직금)을 브라우저에서 바로 계산합니다.">
+<meta name="twitter:image" content="https://dbtjd3766-del.github.io/ca1c-hub/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d5bd6'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"똑딱계산","url":"https://dbtjd3766-del.github.io/ca1c-hub/","inLanguage":"ko","description":"자영업·셀러 마진(배달앱 정산, 스마트스토어 순수익, 간이과세 부가세, 카드수수료, 손익분기점)과 2027 급여·세금(최저시급, 주휴수당, 프리랜서 3.3%, 4대보험, 퇴직금)을 브라우저에서 바로 계산합니다."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"계산 결과가 실제 금액과 다른 이유는 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"계산기는 공개된 요율과 일반적인 계산식으로 만든 참고용 추정치입니다. 실제 금액은 개별 계약 조건(배달앱 구간·프로모션, 카드사 요율), 보수월액 산정 시점, 신고 내용에 따라 달라질 수 있습니다. 각 계산기 페이지의 적용 기준과 주의사항을 함께 확인하세요."}},{"@type":"Question","name":"입력한 금액이나 급여 정보가 서버로 전송되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 모든 계산은 사용자의 브라우저(기기) 안에서만 실행되며 입력값은 서버로 전송되거나 저장되지 않습니다. 페이지를 닫으면 입력값은 모두 사라집니다."}},{"@type":"Question","name":"요율과 기준일은 언제 갱신되나요?","acceptedAnswer":{"@type":"Answer","text":"최저임금·4대보험·카드수수료·부가가치세 등 공식 요율이 바뀌면 반영합니다. 각 페이지와 결과 복사 내용에 적용 기준일을 표시하고, 수수료율처럼 계약마다 다른 값은 직접 수정할 수 있게 열어 두었습니다."}},{"@type":"Question","name":"광고가 표시되면 계산 결과에 영향이 있나요?","acceptedAnswer":{"@type":"Answer","text":"광고는 계산 결과 아래와 설명 아래의 지정된 자리에만 배치되며, 입력칸이나 계산 결과를 가리지 않습니다. 광고가 계산 로직이나 결과에 영향을 주지 않습니다."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="index.html#margin">자영업·셀러</a>
+      <a href="index.html#payroll">급여·세금</a>
+      <a href="about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="container">
+    <section class="hero">
+      <span class="eyebrow">무료 계산기 10종 · 설치 없음</span>
+      <h1>복잡한 숫자,<br><span class="hl">똑딱 세 번</span>이면 끝.</h1>
+      <p class="lead">배달앱 마진부터 2027 최저시급·4대보험·퇴직금까지 — 자영업자와 직장인에게 꼭 필요한 계산기를 한곳에 모았습니다. 입력 즉시 결과가 나오고, 입력값은 서버로 전송되지 않습니다.</p>
+      <div class="hero-meta">
+        <span class="pill pill-privacy">🔒 입력값은 서버로 전송되지 않습니다</span>
+        <span class="pill">기준일 2026.12.22</span>
+        <span class="pill">무료 · 회원가입 없음</span>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>10개</strong><span>자영업·급여·세금 계산기</span></div>
+        <div class="hero-stat"><strong>2027 최저시급 10,700원</strong><span>2026년과 나란히 비교</span></div>
+        <div class="hero-stat"><strong>4대보험 2027 요율</strong><span>국민연금 5.0% · 장기요양 13.90%</span></div>
+        <div class="hero-stat"><strong>0건</strong><span>서버로 보내는 입력값</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="margin" aria-labelledby="margin-title">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="margin-title">🛵 자영업 · 셀러 마진</h2>
+          <p class="section-sub">수수료와 원가를 빼고 실제로 남는 돈을 계산합니다.</p>
+        </div>
+      </div>
+      <div class="calc-grid">
+<a class="calc-tile" href="calculators/delivery-margin.html"><div class="tile-top"><span class="tile-icon" aria-hidden="true">🛵</span><span class="tile-arrow" aria-hidden="true">→</span></div><h3>배달앱 정산·마진 비교</h3><p>배민·쿠팡이츠·땡겨요 수수료·배달비·결제수수료를 반영한 실정산액과 마진율 비교.</p><div class="tile-tags"><span class="tile-tag">배민</span><span class="tile-tag">쿠팡이츠</span><span class="tile-tag">땡겨요</span></div></a>
+<a class="calc-tile" href="calculators/seller-profit.html"><div class="tile-top"><span class="tile-icon" aria-hidden="true">🛒</span><span class="tile-arrow" aria-hidden="true">→</span></div><h3>스마트스토어·쿠팡 순수익·BEP ROAS</h3><p>건당 공헌이익, 손익분기 ROAS, 광고 후 순이익과 월 순이익 계산.</p><div class="tile-tags"><span class="tile-tag">스마트스토어</span><span class="tile-tag">쿠팡</span><span class="tile-tag">ROAS</span></div></a>
+<a class="calc-tile" href="calculators/vat-simplified.html"><div class="tile-top"><span class="tile-icon" aria-hidden="true">🧾</span><span class="tile-arrow" aria-hidden="true">→</span></div><h3>간이과세자 부가가치세</h3><p>업종별 부가가치율·매입세액 공제·납부면제 기준으로 예상 납부세액 계산.</p><div class="tile-tags"><span class="tile-tag">부가가치세</span><span class="tile-tag">간이과세</span><span class="tile-tag">부가가치율</span></div></a>
+<a class="calc-tile" href="calculators/card-fee.html"><div class="tile-top"><span class="tile-icon" aria-hidden="true">💳</span><span class="tile-arrow" aria-hidden="true">→</span></div><h3>카드수수료 실입금액</h3><p>영세·중소 우대수수료율 프리셋으로 카드 수수료와 실입금액 계산.</p><div class="tile-tags"><span class="tile-tag">카드수수료</span><span class="tile-tag">영세</span><span class="tile-tag">중소</span></div></a>
+<a class="calc-tile" href="calculators/break-even.html"><div class="tile-top"><span class="tile-icon" aria-hidden="true">☕</span><span class="tile-arrow" aria-hidden="true">→</span></div><h3>매장·카페 손익분기점</h3><p>월 고정비·객단가·변동비율로 월·일 BEP 매출과 건수 계산.</p><div class="tile-tags"><span class="tile-tag">카페</span><span class="tile-tag">매장</span><span class="tile-tag">BEP</span></div></a>
+      </div>
+    </section>
+
+    <section class="section" id="payroll" aria-labelledby="payroll-title">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="payroll-title">💰 2027 급여 · 세금</h2>
+          <p class="section-sub">2026년과 2027년 요율을 나란히 비교하고 실수령액을 확인하세요.</p>
+        </div>
+      </div>
+      <div class="calc-grid">
+<a class="calc-tile" href="calculators/min-wage-2027.html"><div class="tile-top"><span class="tile-icon" aria-hidden="true">💰</span><span class="tile-arrow" aria-hidden="true">→</span></div><h3>2027 최저시급 월급·연봉</h3><p>2026년(10,320원) vs 2027년(10,700원) 월급·연봉과 주휴 포함·제외 비교.</p><div class="tile-tags"><span class="tile-tag is-teal">2027 최저시급</span><span class="tile-tag is-teal">10,700원</span><span class="tile-tag is-teal">주휴수당</span></div></a>
+<a class="calc-tile" href="calculators/weekly-holiday-pay.html"><div class="tile-top"><span class="tile-icon" aria-hidden="true">📅</span><span class="tile-arrow" aria-hidden="true">→</span></div><h3>주휴수당 계산기</h3><p>주 15시간 조건 판정과 주휴수당·주급·월 환산·실질 시급 계산.</p><div class="tile-tags"><span class="tile-tag is-teal">주휴수당</span><span class="tile-tag is-teal">알바</span><span class="tile-tag is-teal">15시간</span></div></a>
+<a class="calc-tile" href="calculators/freelancer-tax.html"><div class="tile-top"><span class="tile-icon" aria-hidden="true">🧑‍💻</span><span class="tile-arrow" aria-hidden="true">→</span></div><h3>프리랜서 3.3% 실수령액</h3><p>3.3% 원천징수 실수령액 계산과 실수령→세전 금액 역산.</p><div class="tile-tags"><span class="tile-tag is-teal">3.3%</span><span class="tile-tag is-teal">프리랜서</span><span class="tile-tag is-teal">역산</span></div></a>
+<a class="calc-tile" href="calculators/four-insurance.html"><div class="tile-top"><span class="tile-icon" aria-hidden="true">🛡️</span><span class="tile-arrow" aria-hidden="true">→</span></div><h3>4대보험 2026 vs 2027</h3><p>국민연금 5.0%·장기요양 13.90% 등 2027 요율과 근로자·사업주 부담 비교.</p><div class="tile-tags"><span class="tile-tag is-teal">4대보험</span><span class="tile-tag is-teal">2027</span><span class="tile-tag is-teal">국민연금</span></div></a>
+<a class="calc-tile" href="calculators/severance-pay.html"><div class="tile-top"><span class="tile-icon" aria-hidden="true">🏦</span><span class="tile-arrow" aria-hidden="true">→</span></div><h3>퇴직금 계산기</h3><p>근속일수 자동 계산, 상여금·연차수당 반영 평균임금으로 퇴직금 계산.</p><div class="tile-tags"><span class="tile-tag is-teal">퇴직금</span><span class="tile-tag is-teal">평균임금</span><span class="tile-tag is-teal">14일</span></div></a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="why-title">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="why-title">왜 똑딱계산인가요?</h2>
+          <p class="section-sub">숫자를 믿을 수 있도록 기준과 계산 과정을 그대로 보여드립니다.</p>
+        </div>
+      </div>
+      <div class="calc-grid">
+        <div class="calc-tile" style="cursor:default">
+          <div class="tile-top"><span class="tile-icon" aria-hidden="true">🔒</span></div>
+          <h3>브라우저에서만 계산</h3>
+          <p>모든 계산은 내 기기 안에서 실행됩니다. 급여·매출 같은 민감한 숫자를 입력해도 서버로 전송되거나 저장되지 않습니다.</p>
+        </div>
+        <div class="calc-tile" style="cursor:default">
+          <div class="tile-top"><span class="tile-icon" aria-hidden="true">📅</span></div>
+          <h3>기준일과 근거를 표시</h3>
+          <p>공식 고시·법령·공개 요금표를 확인한 기준일을 모든 페이지에 적고, 계산식과 적용 기준표를 함께 공개합니다.</p>
+        </div>
+        <div class="calc-tile" style="cursor:default">
+          <div class="tile-top"><span class="tile-icon" aria-hidden="true">✏️</span></div>
+          <h3>요율은 직접 수정 가능</h3>
+          <p>배달앱 구간, 카드 수수료, 업종 부가가치율처럼 계약·업종마다 다른 값은 프리셋을 불러온 뒤 자유롭게 고칠 수 있습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="home-faq-title">
+      <div class="panel">
+        <h2 id="home-faq-title">자주 묻는 질문</h2>
+        <div class="faq-list">
+<details class="faq-item" open><summary>Q. 계산 결과가 실제 금액과 다른 이유는 무엇인가요?</summary><div class="faq-a"><p>계산기는 공개된 요율과 일반적인 계산식으로 만든 참고용 추정치입니다. 실제 금액은 개별 계약 조건(배달앱 구간·프로모션, 카드사 요율), 보수월액 산정 시점, 신고 내용에 따라 달라질 수 있습니다. 각 계산기 페이지의 적용 기준과 주의사항을 함께 확인하세요.</p></div></details>
+<details class="faq-item"><summary>Q. 입력한 금액이나 급여 정보가 서버로 전송되나요?</summary><div class="faq-a"><p>아니요. 모든 계산은 사용자의 브라우저(기기) 안에서만 실행되며 입력값은 서버로 전송되거나 저장되지 않습니다. 페이지를 닫으면 입력값은 모두 사라집니다.</p></div></details>
+<details class="faq-item"><summary>Q. 요율과 기준일은 언제 갱신되나요?</summary><div class="faq-a"><p>최저임금·4대보험·카드수수료·부가가치세 등 공식 요율이 바뀌면 반영합니다. 각 페이지와 결과 복사 내용에 적용 기준일을 표시하고, 수수료율처럼 계약마다 다른 값은 직접 수정할 수 있게 열어 두었습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 광고가 표시되면 계산 결과에 영향이 있나요?</summary><div class="faq-a"><p>광고는 계산 결과 아래와 설명 아래의 지정된 자리에만 배치되며, 입력칸이나 계산 결과를 가리지 않습니다. 광고가 계산 로직이나 결과에 영향을 주지 않습니다.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 (홈 하단) · AdSense 슬롯 (승인 후 삽입)</span></div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="index.html">계산기 홈</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+  </div>
+</footer>
+</body>
+</html>

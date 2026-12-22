@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스마트스토어·쿠팡 순수익·BEP ROAS 계산기 | 똑딱계산</title>
+<meta name="description" content="판매가·원가·배송비·플랫폼 수수료를 넣고 건당 순이익과 손익분기 ROAS(BEP ROAS), 월 순이익을 바로 계산합니다. 스마트스토어·쿠팡 수수료 프리셋 제공.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://dbtjd3766-del.github.io/ca1c-hub/calculators/seller-profit.html">
+<meta name="theme-color" content="#1d5bd6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="스마트스토어·쿠팡 순수익·BEP ROAS 계산기 | 똑딱계산">
+<meta property="og:description" content="판매가·원가·배송비·플랫폼 수수료를 넣고 건당 순이익과 손익분기 ROAS(BEP ROAS), 월 순이익을 바로 계산합니다. 스마트스토어·쿠팡 수수료 프리셋 제공.">
+<meta property="og:url" content="https://dbtjd3766-del.github.io/ca1c-hub/calculators/seller-profit.html">
+<meta property="og:image" content="https://dbtjd3766-del.github.io/ca1c-hub/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="스마트스토어·쿠팡 순수익·BEP ROAS 계산기 | 똑딱계산">
+<meta name="twitter:description" content="판매가·원가·배송비·플랫폼 수수료를 넣고 건당 순이익과 손익분기 ROAS(BEP ROAS), 월 순이익을 바로 계산합니다. 스마트스토어·쿠팡 수수료 프리셋 제공.">
+<meta name="twitter:image" content="https://dbtjd3766-del.github.io/ca1c-hub/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d5bd6'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"손익분기 ROAS(BEP ROAS)는 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"판매가 ÷ 건당 공헌이익 × 100입니다. 예를 들어 판매가 29,900원, 공헌이익 12,918원이면 231.5%입니다. 광고 ROAS가 231.5%보다 낮으면 광고비가 공헌이익을 넘어 손해이고, 높으면 이익이 남습니다."}},{"@type":"Question","name":"스마트스토어와 쿠팡 수수료를 같은 칸에 넣어도 되나요?","acceptedAnswer":{"@type":"Answer","text":"스마트스토어의 Npay·판매수수료는 이미 VAT가 포함된 요율이고, 쿠팡 판매수수료는 VAT 별도 공지라 1.1배로 바꿔 넣어야 합니다. 프리셋을 고르면 자동으로 반영되고, 내 등급·카테고리 요율이 다르면 직접 수정하세요."}},{"@type":"Question","name":"쿠팡 월 서비스 이용료는 어디에 넣나요?","acceptedAnswer":{"@type":"Answer","text":"배송비를 뺀 월 매출이 100만원 이상이면 월 55,000원(VAT 포함)이 과금됩니다. '월 고정비' 칸에 55,000을 넣으면 월 순수익과 고정비 회수 판매량에 반영됩니다."}},{"@type":"Question","name":"광고비에는 무엇을 포함하나요?","acceptedAnswer":{"@type":"Answer","text":"쿠팡 판매자 광고비, 스마트스토어 쇼핑검색광고비 등 판매를 위해 집행한 광고비 전체입니다. ROAS = 광고 매출 ÷ 광고비 × 100으로 계산한 뒤 입력하세요."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"스마트스토어·쿠팡 순수익·BEP ROAS 계산기 | 똑딱계산","url":"https://dbtjd3766-del.github.io/ca1c-hub/calculators/seller-profit.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dbtjd3766-del.github.io/ca1c-hub/"},{"@type":"ListItem","position":2,"name":"자영업·셀러 마진","item":"https://dbtjd3766-del.github.io/ca1c-hub/index.html#margin"},{"@type":"ListItem","position":3,"name":"스마트스토어·쿠팡 순수익·BEP ROAS 계산기","item":"https://dbtjd3766-del.github.io/ca1c-hub/calculators/seller-profit.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#margin">자영업·셀러 마진</a><span aria-hidden="true">›</span><span aria-current="page">스마트스토어·쿠팡 순수익·BEP ROAS 계산기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">🛒 자영업·셀러 마진</span>
+    <h1>스마트스토어·쿠팡 순수익·BEP ROAS 계산기</h1>
+    <p class="lead">판매가에서 원가·배송비·플랫폼 수수료를 빼고, 광고비를 얼마까지 쓸 수 있는지(손익분기 ROAS)와 광고 후 순수익을 계산합니다. 스마트스토어·쿠팡 수수료 프리셋을 제공합니다.</p>
+    <div class="badges"><span class="pill pill-privacy">🔒 입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">자영업·셀러 마진</span></div>
+  </section>
+
+  <section class="calc-card" id="calculator" aria-label="계산기">
+    <div class="calc-head">
+      <h2>조건 입력 · 결과</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div class="field-grid">
+    <div class="field">
+      <label for="price">판매가 (고객 결제금액)</label>
+      <div class="input-wrap"><input id="price" class="js-krw" type="text" inputmode="numeric" value="29,900"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="cost">상품 원가 (포장 포함)</label>
+      <div class="input-wrap"><input id="cost" class="js-krw" type="text" inputmode="numeric" value="12,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="ship">판매자 부담 배송비</label>
+      <div class="input-wrap"><input id="ship" class="js-krw" type="text" inputmode="numeric" value="3,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="channel-preset">채널 수수료 프리셋</label>
+      <select id="channel-preset">
+        <option value="6.63" selected>스마트스토어 · 일반 등급 · 일반 유입 (6.63%)</option>
+        <option value="4.947">스마트스토어 · 영세 등급 · 일반 유입 (4.947%)</option>
+        <option value="4.63">스마트스토어 · 일반 등급 · 마케팅 유입 (4.63%)</option>
+        <option value="11.88">쿠팡 · 카테고리 10.8% (VAT 포함 11.88%)</option>
+        <option value="8.58">쿠팡 · 카테고리 7.8% (VAT 포함 8.58%)</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="fee-rate">채널 수수료율 <span class="hint">(직접 수정 가능)</span></label>
+      <div class="input-wrap"><input id="fee-rate" type="text" inputmode="decimal" value="6.63"><span class="unit">%</span></div>
+    </div>
+    <div class="field">
+      <label for="roas">광고 ROAS <span class="hint">(매출 ÷ 광고비 × 100)</span></label>
+      <div class="input-wrap"><input id="roas" type="text" inputmode="decimal" value="300"><span class="unit">%</span></div>
+    </div>
+    <div class="field">
+      <label for="qty">월 판매수량</label>
+      <div class="input-wrap"><input id="qty" class="js-krw" type="text" inputmode="numeric" value="300"><span class="unit">건</span></div>
+    </div>
+    <div class="field">
+      <label for="fixed">월 고정비 <span class="hint">(쿠팡 서비스이용료 등)</span></label>
+      <div class="input-wrap"><input id="fixed" class="js-krw" type="text" inputmode="numeric" value="0"><span class="unit">원</span></div>
+    </div>
+  </div>
+</form>
+
+<div class="result-panel" aria-live="polite">
+  <p class="result-label">건당 순수익 (광고비 반영 후)</p>
+  <div class="result-main" id="res-unit-profit">—</div>
+  <p class="result-note" id="res-status">—</p>
+  <div class="stat-grid">
+    <div class="stat is-accent">
+      <span class="stat-label">손익분기 ROAS (BEP ROAS)</span>
+      <span class="stat-value" id="res-bep-roas">—</span>
+      <span class="stat-sub" id="res-bep-roas-mult">—</span>
+    </div>
+    <div class="stat"><span class="stat-label">건당 공헌이익 (광고비 전)</span><span class="stat-value" id="res-contribution">—</span></div>
+    <div class="stat"><span class="stat-label">건당 광고비 (현재 ROAS)</span><span class="stat-value" id="res-adspend">—</span></div>
+    <div class="stat"><span class="stat-label">월 순수익 (고정비 후)</span><span class="stat-value" id="res-monthly">—</span><span class="stat-sub" id="res-bep-qty">—</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:420px">
+      <thead><tr><th>건당 손익 계산</th><th class="num">금액</th></tr></thead>
+      <tbody>
+        <tr><td>판매가</td><td class="num" id="r-price">—</td></tr>
+        <tr><td>− 상품 원가</td><td class="num" id="r-cost">—</td></tr>
+        <tr><td>− 판매자 부담 배송비</td><td class="num" id="r-ship">—</td></tr>
+        <tr><td>− 채널 수수료 <span id="fee-rate-label"></span></td><td class="num" id="r-fee">—</td></tr>
+        <tr class="is-total"><td>= 건당 공헌이익 (광고비 전)</td><td class="num" id="r-contribution">—</td></tr>
+        <tr><td>− 광고비 (ROAS 기준)</td><td class="num" id="r-adspend">—</td></tr>
+        <tr class="is-total"><td>= 건당 순수익</td><td class="num" id="r-unit">—</td></tr>
+        <tr><td>× 월 판매수량</td><td class="num" id="r-qty">—</td></tr>
+        <tr><td>− 월 고정비</td><td class="num" id="r-fixed">—</td></tr>
+        <tr class="is-total"><td>= 월 순수익</td><td class="num" id="r-monthly">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">📋 결과 복사</button>
+      <span class="copy-hint">참고용 추정치입니다 · 복사한 내용에는 기준일이 함께 담깁니다</span>
+    </div>
+  </section>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <section class="panel" id="example">
+      <h2>계산 예시</h2>
+<p>판매가 <strong>29,900원</strong>, 상품 원가 <strong>12,000원</strong>, 판매자 부담 배송비 <strong>3,000원</strong>, 스마트스토어 일반 등급·일반 유입(수수료율 6.63%), 광고 ROAS <strong>300%</strong>, 월 300건 판매 기준입니다.</p>
+<div class="example-box">
+  <div class="example-steps">
+    <span>① 채널 수수료 29,900 × 6.63% = <strong>1,982원</strong></span>
+    <span>② 건당 공헌이익 29,900 − 12,000 − 3,000 − 1,982 = <strong>12,918원</strong></span>
+    <span>③ 손익분기 ROAS 29,900 ÷ 12,918 × 100 = <strong>231.5%</strong> (약 2.31배)</span>
+    <span>④ 광고비 29,900 ÷ 3.00 = 9,967원 → 건당 순수익 12,918 − 9,967 = <strong>2,951원</strong></span>
+    <span>⑤ 월 300건: 2,951 × 300 = <strong>885,300원</strong></span>
+  </div>
+</div>
+<p class="table-caption">ROAS가 231.5% 아래로 내려가면 광고비가 공헌이익을 넘어설 때 적자로 바뀝니다. 예를 들어 ROAS 200%라면 광고비가 14,950원이 되어 건당 −2,032원이 됩니다.</p>
+    </section>
+
+    <section class="panel" id="criteria">
+      <h2>계산식 &amp; 적용 기준</h2>
+<h3>스마트스토어 수수료 (VAT 포함 요율)</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:520px">
+    <thead><tr><th>매출 등급</th><th class="num">Npay(주문관리) 수수료</th><th class="num">판매수수료 (일반 유입)</th><th class="num">판매수수료 (마케팅 유입)</th><th class="num">합계 (일반 유입)</th></tr></thead>
+    <tbody>
+      <tr><td>영세 (3억원 이하)</td><td class="num">1.947%</td><td class="num">3.0%</td><td class="num">1.0%</td><td class="num">4.947%</td></tr>
+      <tr><td>중소① (3~5억원)</td><td class="num">2.563%</td><td class="num">3.0%</td><td class="num">1.0%</td><td class="num">5.563%</td></tr>
+      <tr><td>중소② (5~10억원)</td><td class="num">2.728%</td><td class="num">3.0%</td><td class="num">1.0%</td><td class="num">5.728%</td></tr>
+      <tr><td>중소③ (10~30억원)</td><td class="num">3.003%</td><td class="num">3.0%</td><td class="num">1.0%</td><td class="num">6.003%</td></tr>
+      <tr><td>일반 (30억원 초과)</td><td class="num">3.630%</td><td class="num">3.0%</td><td class="num">1.0%</td><td class="num">6.630%</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="table-caption">Npay 수수료는 상품금액과 배송비에, 판매수수료는 상품금액에만 부과됩니다. 이 계산기는 두 수수료를 합산한 단일 요율로 단순화했습니다. 정산 때의 판매수수료는 VAT 포함 3%(마케팅 유입 1%)로 계산됩니다.</p>
+
+<h3>쿠팡 판매수수료 (VAT 별도 → 계산기에는 1.1배)</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:420px">
+    <thead><tr><th>카테고리 (대분류 예시)</th><th class="num">VAT 별도 요율</th><th class="num">VAT 포함 (입력값)</th></tr></thead>
+    <tbody>
+      <tr><td>가전디지털 · 생활용품</td><td class="num">7.8%</td><td class="num">8.58%</td></tr>
+      <tr><td>뷰티</td><td class="num">9.6%</td><td class="num">10.56%</td></tr>
+      <tr><td>출산·유아</td><td class="num">10.0%</td><td class="num">11.00%</td></tr>
+      <tr><td>패션</td><td class="num">10.5%</td><td class="num">11.55%</td></tr>
+      <tr><td>식품</td><td class="num">10.6%</td><td class="num">11.66%</td></tr>
+      <tr><td>주방용품 · 가구 · 반려동물</td><td class="num">10.8%</td><td class="num">11.88%</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="table-caption">카테고리 요율은 쿠팡 공개표(2019.11 기준) 예시이므로 쿠팡 WING의 '카테고리별 판매 수수료'에서 내 상품 요율을 확인해 입력하세요. 배송비를 뺀 월 매출이 100만원 이상이면 월 서비스 이용료 55,000원(VAT 포함)이 별도로 과금됩니다(가전·디지털 카테고리는 기준이 다를 수 있음).</p>
+
+<h3>계산식</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>건당 공헌이익 = 판매가 − 상품 원가 − 판매자 부담 배송비 − 채널 수수료(판매가 × 수수료율)</span>
+    <span>손익분기 ROAS(%) = 판매가 ÷ 건당 공헌이익 × 100</span>
+    <span>건당 광고비 = 판매가 × 100 ÷ ROAS · 건당 순수익 = 건당 공헌이익 − 건당 광고비</span>
+    <span>월 순수익 = 건당 순수익 × 월 판매수량 − 월 고정비</span>
+  </div>
+</div>
+<div class="note-warn"><strong>꼭 확인하세요.</strong> 쿠폰·즉시할인 반영 후 고객이 실제로 결제한 금액을 판매가로 입력하세요. 반품·교환 비용은 포함되지 않았으니 반품률을 고려해 원가나 배송비에 가산하는 것이 안전합니다. 스마트스토어 판매수수료는 유입 경로(일반 3% / 마케팅 링크 1%)에 따라 크게 달라지므로 스마트스토어센터의 정산 내역을 확인하세요.</div>
+      <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 부과·정산·지급 금액은 개별 계약, 고시 시점, 신고 내용에 따라 달라질 수 있습니다. 세금·법률 판단이 필요할 때는 세무사·노무사·해당 기관에 확인하세요.</p>
+    </section>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item" open><summary>Q. 손익분기 ROAS(BEP ROAS)는 어떻게 계산하나요?</summary><div class="faq-a"><p>판매가 ÷ 건당 공헌이익 × 100입니다. 예를 들어 판매가 29,900원, 공헌이익 12,918원이면 231.5%입니다. 광고 ROAS가 231.5%보다 낮으면 광고비가 공헌이익을 넘어 손해이고, 높으면 이익이 남습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 스마트스토어와 쿠팡 수수료를 같은 칸에 넣어도 되나요?</summary><div class="faq-a"><p>스마트스토어의 Npay·판매수수료는 이미 VAT가 포함된 요율이고, 쿠팡 판매수수료는 VAT 별도 공지라 1.1배로 바꿔 넣어야 합니다. 프리셋을 고르면 자동으로 반영되고, 내 등급·카테고리 요율이 다르면 직접 수정하세요.</p></div></details>
+<details class="faq-item"><summary>Q. 쿠팡 월 서비스 이용료는 어디에 넣나요?</summary><div class="faq-a"><p>배송비를 뺀 월 매출이 100만원 이상이면 월 55,000원(VAT 포함)이 과금됩니다. &#x27;월 고정비&#x27; 칸에 55,000을 넣으면 월 순수익과 고정비 회수 판매량에 반영됩니다.</p></div></details>
+<details class="faq-item"><summary>Q. 광고비에는 무엇을 포함하나요?</summary><div class="faq-a"><p>쿠팡 판매자 광고비, 스마트스토어 쇼핑검색광고비 등 판매를 위해 집행한 광고비 전체입니다. ROAS = 광고 매출 ÷ 광고비 × 100으로 계산한 뒤 입력하세요.</p></div></details>
+      </div>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 계산기</h2>
+<div class="related-grid">
+<a class="related-card" href="../calculators/delivery-margin.html"><span class="r-icon" aria-hidden="true">🛵</span><span><span class="r-title">배달앱 정산·마진 비교</span><span class="r-sub">자영업·셀러 마진</span></span></a>
+<a class="related-card" href="../calculators/card-fee.html"><span class="r-icon" aria-hidden="true">💳</span><span><span class="r-title">카드수수료 실입금액</span><span class="r-sub">자영업·셀러 마진</span></span></a>
+<a class="related-card" href="../calculators/vat-simplified.html"><span class="r-icon" aria-hidden="true">🧾</span><span><span class="r-title">간이과세자 부가가치세</span><span class="r-sub">자영업·셀러 마진</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+function calc() {
+    var price = QQ.val('price');
+    var cost = QQ.val('cost');
+    var ship = QQ.val('ship');
+    var rate = QQ.val('fee-rate');
+    var roas = QQ.val('roas');
+    var qty = QQ.val('qty');
+    var fixed = QQ.val('fixed');
+
+    var fee = Math.round(price * rate / 100);
+    var contribution = price - cost - ship - fee;
+    var bepRoas = contribution > 0 ? price / contribution * 100 : 0;
+    var adSpend = roas > 0 ? Math.round(price * 100 / roas) : 0;
+    var unitProfit = contribution - adSpend;
+    var monthly = unitProfit * qty - fixed;
+
+    var bepQtyText;
+    if (fixed <= 0) bepQtyText = '월 고정비 없음';
+    else if (unitProfit > 0) bepQtyText = '고정비 회수 판매량 ' + QQ.fmt(Math.ceil(fixed / unitProfit)) + '건/월';
+    else bepQtyText = '고정비 회수 불가 (건당 순수익 0 이하)';
+
+    QQ.text('res-unit-profit', QQ.krw(unitProfit));
+    QQ.toggleClass('res-unit-profit', 'is-bad', unitProfit < 0);
+    QQ.toggleClass('res-unit-profit', 'is-good', unitProfit >= 0);
+    QQ.text('res-bep-roas', contribution > 0 ? QQ.fix(bepRoas, 1) + '%' : '—');
+    QQ.text('res-bep-roas-mult', contribution > 0 ? '약 ' + QQ.fix(bepRoas / 100, 2) + '배 · 매출 1원당 광고비 한도' : '공헌이익이 0 이하');
+    QQ.text('res-contribution', QQ.krw(contribution));
+    QQ.text('res-adspend', QQ.krw(adSpend));
+    QQ.text('res-monthly', QQ.krw(monthly));
+    QQ.text('res-bep-qty', bepQtyText);
+
+    var status;
+    if (contribution <= 0) {
+      status = '수수료·원가·배송비가 판매가를 넘어 흑자 전환이 어렵습니다.';
+    } else if (unitProfit > 0) {
+      status = '✓ 현재 ROAS ' + QQ.fix(roas, 0) + '%가 손익분기 ROAS ' + QQ.fix(bepRoas, 1) + '%보다 높아 건당 흑자입니다.';
+    } else if (unitProfit === 0) {
+      status = '현재 ROAS가 손익분기 ROAS와 같아 건당 수익이 0원입니다.';
+    } else {
+      status = '✕ 현재 ROAS ' + QQ.fix(roas, 0) + '%가 손익분기 ROAS ' + QQ.fix(bepRoas, 1) + '%보다 낮아 건당 적자입니다.';
+    }
+    QQ.text('res-status', status);
+
+    QQ.text('r-price', QQ.krw(price));
+    QQ.text('r-cost', QQ.krw(cost));
+    QQ.text('r-ship', QQ.krw(ship));
+    QQ.text('fee-rate-label', '(' + QQ.fix(rate, 2) + '%)');
+    QQ.text('r-fee', QQ.krw(fee));
+    QQ.text('r-contribution', QQ.krw(contribution));
+    QQ.text('r-adspend', QQ.krw(adSpend));
+    QQ.text('r-unit', QQ.krw(unitProfit));
+    QQ.text('r-qty', QQ.fmt(qty) + '건');
+    QQ.text('r-fixed', QQ.krw(fixed));
+    QQ.text('r-monthly', QQ.krw(monthly));
+
+    window.__SELLER_RESULT__ = {
+      price: price, cost: cost, ship: ship, rate: rate, fee: fee, contribution: contribution,
+      bepRoas: bepRoas, roas: roas, adSpend: adSpend, unitProfit: unitProfit, qty: qty, fixed: fixed, monthly: monthly
+    };
+  }
+
+  function summary() {
+    if (!window.__SELLER_RESULT__) calc();
+    var r = window.__SELLER_RESULT__;
+    return [
+      '[똑딱계산] 스마트스토어·쿠팡 순수익·BEP ROAS',
+      '판매가 ' + QQ.krw(r.price) + ' / 원가 ' + QQ.krw(r.cost) + ' / 배송비 ' + QQ.krw(r.ship) + ' / 수수료율 ' + QQ.fix(r.rate, 2) + '%',
+      '건당 공헌이익 ' + QQ.krw(r.contribution) + ' → 손익분기 ROAS ' + QQ.fix(r.bepRoas, 1) + '%',
+      '광고 ROAS ' + QQ.fix(r.roas, 0) + '% → 건당 광고비 ' + QQ.krw(r.adSpend) + ' → 건당 순수익 ' + QQ.krw(r.unitProfit),
+      '월 ' + QQ.fmt(r.qty) + '건 · 월 고정비 ' + QQ.krw(r.fixed) + ' → 월 순수익 ' + QQ.krw(r.monthly),
+      '※ 참고용 추정치 · 기준일 2026-12-22'
+    ].join('\n');
+  }
+
+$('channel-preset').addEventListener('change', function () {
+    QQ.set('fee-rate', $('channel-preset').value);
+  });
+  QQ.initKrwInputs();
+  QQ.initCopy(summary);
+  QQ.bind(calc);
+})();
+</script>
+</body>
+</html>

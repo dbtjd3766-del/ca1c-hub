@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주휴수당 계산기 (주 15시간 조건·월급 환산) | 똑딱계산</title>
+<meta name="description" content="시급과 주 소정근로시간을 입력하면 주 15시간 조건을 판정하고 주휴수당, 주급, 월 환산 급여, 실질 시급을 바로 계산합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://dbtjd3766-del.github.io/ca1c-hub/calculators/weekly-holiday-pay.html">
+<meta name="theme-color" content="#1d5bd6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="주휴수당 계산기 (주 15시간 조건·월급 환산) | 똑딱계산">
+<meta property="og:description" content="시급과 주 소정근로시간을 입력하면 주 15시간 조건을 판정하고 주휴수당, 주급, 월 환산 급여, 실질 시급을 바로 계산합니다.">
+<meta property="og:url" content="https://dbtjd3766-del.github.io/ca1c-hub/calculators/weekly-holiday-pay.html">
+<meta property="og:image" content="https://dbtjd3766-del.github.io/ca1c-hub/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="주휴수당 계산기 (주 15시간 조건·월급 환산) | 똑딱계산">
+<meta name="twitter:description" content="시급과 주 소정근로시간을 입력하면 주 15시간 조건을 판정하고 주휴수당, 주급, 월 환산 급여, 실질 시급을 바로 계산합니다.">
+<meta name="twitter:image" content="https://dbtjd3766-del.github.io/ca1c-hub/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d5bd6'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"주휴수당을 받을 수 있는 조건은 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"1주 소정근로시간이 15시간 이상이고 소정근로일에 모두 출근(개근)해야 합니다. 5인 미만 사업장에도 적용됩니다."}},{"@type":"Question","name":"주 15시간 미만이면 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"주휴수당은 지급되지 않습니다. 다만 시급 자체는 최저임금(2027년 10,700원) 이상이어야 합니다."}},{"@type":"Question","name":"알바 마지막 주에도 주휴수당을 받나요?","acceptedAnswer":{"@type":"Answer","text":"마지막 주에 주 15시간 이상 근무하고 개근했다면 다음 주 근무가 없어도 주휴수당이 발생합니다."}},{"@type":"Question","name":"실질 시급은 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"주휴수당을 포함해 1주에 받는 돈을 실제 근로시간으로 나눈 값입니다. 주 40시간 이하라면 시급의 약 1.2배(120%)가 됩니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"주휴수당 계산기 | 똑딱계산","url":"https://dbtjd3766-del.github.io/ca1c-hub/calculators/weekly-holiday-pay.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dbtjd3766-del.github.io/ca1c-hub/"},{"@type":"ListItem","position":2,"name":"2027 급여·세금","item":"https://dbtjd3766-del.github.io/ca1c-hub/index.html#payroll"},{"@type":"ListItem","position":3,"name":"주휴수당 계산기","item":"https://dbtjd3766-del.github.io/ca1c-hub/calculators/weekly-holiday-pay.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#payroll">2027 급여·세금</a><span aria-hidden="true">›</span><span aria-current="page">주휴수당 계산기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">📅 2027 급여·세금</span>
+    <h1>주휴수당 계산기</h1>
+    <p class="lead">시급과 1주 소정근로시간을 입력하면 주 15시간 조건을 판정하고 주휴수당, 주급, 월 환산 급여, 실질 시급을 계산합니다. 소정근로일 개근 여부도 반영합니다.</p>
+    <div class="badges"><span class="pill pill-privacy">🔒 입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">2027 급여·세금</span></div>
+  </section>
+
+  <section class="calc-card" id="calculator" aria-label="계산기">
+    <div class="calc-head">
+      <h2>조건 입력 · 결과</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div class="field-grid">
+    <div class="field">
+      <label for="wage">시급 <span class="hint">(2027년 최저시급 10,700원)</span></label>
+      <div class="input-wrap"><input id="wage" class="js-krw" type="text" inputmode="numeric" value="10,700"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="hours">1주 소정근로시간</label>
+      <div class="input-wrap"><input id="hours" type="number" inputmode="numeric" min="0" max="40" step="1" value="20"><span class="unit">시간</span></div>
+    </div>
+    <div class="field">
+      <span class="field-label">소정근로일 출근</span>
+      <div class="seg" role="radiogroup" aria-label="출근 여부 선택">
+        <label class="seg-item"><input type="radio" name="attend" value="yes" checked><span>개근</span></label>
+        <label class="seg-item"><input type="radio" name="attend" value="no"><span>결근 있음</span></label>
+      </div>
+    </div>
+  </div>
+</form>
+
+<div class="result-panel" aria-live="polite">
+  <p class="result-label">주휴수당 (주당)</p>
+  <div class="result-main" id="res-holiday">—</div>
+  <p class="result-note" id="res-verdict">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">주휴시간</span><span class="stat-value" id="res-holiday-hours">—</span></div>
+    <div class="stat"><span class="stat-label">주급 (근로 + 주휴)</span><span class="stat-value" id="res-weekly">—</span></div>
+    <div class="stat"><span class="stat-label">월 환산 급여</span><span class="stat-value" id="res-monthly">—</span><span class="stat-sub" id="res-monthly-hours">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">실질 시급</span><span class="stat-value" id="res-real-hourly">—</span><span class="stat-sub">주급 ÷ 주 근로시간</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:400px">
+      <thead><tr><th>계산 항목</th><th class="num">금액 · 시간</th></tr></thead>
+      <tbody>
+        <tr><td>시급</td><td class="num" id="t-wage">—</td></tr>
+        <tr><td>1주 소정근로시간</td><td class="num" id="t-hours">—</td></tr>
+        <tr><td>주휴시간 = min(8, 주 근로 ÷ 40 × 8)</td><td class="num" id="t-holhours">—</td></tr>
+        <tr class="is-total"><td>= 주휴수당 (주휴시간 × 시급)</td><td class="num" id="t-holiday">—</td></tr>
+        <tr><td>주급 = 시급 × 주 근로 + 주휴수당</td><td class="num" id="t-weekly">—</td></tr>
+        <tr><td>월 환산 기준시간 = (주 근로 + 주휴) × 4.345주</td><td class="num" id="t-monthly-hours">—</td></tr>
+        <tr class="is-total"><td>= 월 환산 급여 (시급 × 월 환산 기준시간)</td><td class="num" id="t-monthly">—</td></tr>
+        <tr><td>실질 시급 = 주급 ÷ 주 근로시간</td><td class="num" id="t-real">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">📋 결과 복사</button>
+      <span class="copy-hint">참고용 추정치입니다 · 복사한 내용에는 기준일이 함께 담깁니다</span>
+    </div>
+  </section>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <section class="panel" id="example">
+      <h2>계산 예시</h2>
+<p>시급 <strong>10,700원</strong>(2027년 최저시급), 1주 소정근로 <strong>20시간</strong>, 소정근로일 개근 기준입니다.</p>
+<div class="example-box">
+  <div class="example-steps">
+    <span>① 주 15시간 이상 · 개근 → <strong>주휴수당 대상</strong></span>
+    <span>② 주휴시간 20 ÷ 40 × 8 = <strong>4시간</strong></span>
+    <span>③ 주휴수당 4 × 10,700 = <strong>42,800원</strong></span>
+    <span>④ 주급 20 × 10,700 + 42,800 = <strong>256,800원</strong></span>
+    <span>⑤ 월 환산 24시간 × 4.345주 = 104시간 → <strong>1,112,800원</strong> · 실질 시급 256,800 ÷ 20 = <strong>12,840원</strong></span>
+  </div>
+</div>
+<p class="table-caption">주 14시간이면 주휴수당 없이 주급 149,800원(월 61시간·652,700원)이 되고, 주 15시간부터 주휴 3시간(32,100원)이 붙습니다.</p>
+    </section>
+
+    <section class="panel" id="criteria">
+      <h2>계산식 &amp; 적용 기준</h2>
+<h3>주 근무시간별 주휴시간 · 주휴수당 (시급 10,700원 기준)</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:420px">
+    <thead><tr><th>1주 소정근로시간</th><th class="num">주휴시간</th><th class="num">주휴수당</th><th class="num">실질 시급</th></tr></thead>
+    <tbody>
+      <tr><td>15시간</td><td class="num">3시간</td><td class="num">32,100원</td><td class="num">12,840원</td></tr>
+      <tr><td>20시간</td><td class="num">4시간</td><td class="num">42,800원</td><td class="num">12,840원</td></tr>
+      <tr><td>25시간</td><td class="num">5시간</td><td class="num">53,500원</td><td class="num">12,840원</td></tr>
+      <tr><td>30시간</td><td class="num">6시간</td><td class="num">64,200원</td><td class="num">12,840원</td></tr>
+      <tr><td>35시간</td><td class="num">7시간</td><td class="num">74,900원</td><td class="num">12,840원</td></tr>
+      <tr><td>40시간</td><td class="num">8시간</td><td class="num">85,600원</td><td class="num">12,840원</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="table-caption">주 15시간 미만은 주휴수당이 없습니다. 주 40시간을 초과해도 주휴시간은 최대 8시간입니다.</p>
+
+<h3>계산식</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>조건: 1주 소정근로시간 15시간 이상 + 소정근로일 개근</span>
+    <span>주휴시간 = min(8시간, 주 소정근로시간 ÷ 40 × 8) · 주휴수당 = 주휴시간 × 시급</span>
+    <span>주급 = 시급 × 주 소정근로시간 + 주휴수당 · 실질 시급 = 주급 ÷ 주 소정근로시간</span>
+    <span>월 환산 = 시급 × (주 소정근로시간 + 주휴시간) × 4.345주 (시간은 반올림)</span>
+  </div>
+</div>
+<div class="note-warn"><strong>꼭 확인하세요.</strong> 주휴수당은 1주 15시간 이상 근무하고 소정근로일을 개근하면 사업장 규모(5인 미만 포함)와 관계없이 지급됩니다. '주 소정근로시간'은 근로계약서에 정한 시간이므로 실제 초과근무가 있어도 계약 시간을 기준으로 계산합니다. 월 환산 금액은 월 평균 주 수(4.345주)를 적용한 참고값이며, 실제 월급은 회사의 급여 계산 방식에 따라 달라질 수 있습니다.</div>
+      <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 부과·정산·지급 금액은 개별 계약, 고시 시점, 신고 내용에 따라 달라질 수 있습니다. 세금·법률 판단이 필요할 때는 세무사·노무사·해당 기관에 확인하세요.</p>
+    </section>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item" open><summary>Q. 주휴수당을 받을 수 있는 조건은 무엇인가요?</summary><div class="faq-a"><p>1주 소정근로시간이 15시간 이상이고 소정근로일에 모두 출근(개근)해야 합니다. 5인 미만 사업장에도 적용됩니다.</p></div></details>
+<details class="faq-item"><summary>Q. 주 15시간 미만이면 어떻게 되나요?</summary><div class="faq-a"><p>주휴수당은 지급되지 않습니다. 다만 시급 자체는 최저임금(2027년 10,700원) 이상이어야 합니다.</p></div></details>
+<details class="faq-item"><summary>Q. 알바 마지막 주에도 주휴수당을 받나요?</summary><div class="faq-a"><p>마지막 주에 주 15시간 이상 근무하고 개근했다면 다음 주 근무가 없어도 주휴수당이 발생합니다.</p></div></details>
+<details class="faq-item"><summary>Q. 실질 시급은 무엇인가요?</summary><div class="faq-a"><p>주휴수당을 포함해 1주에 받는 돈을 실제 근로시간으로 나눈 값입니다. 주 40시간 이하라면 시급의 약 1.2배(120%)가 됩니다.</p></div></details>
+      </div>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 계산기</h2>
+<div class="related-grid">
+<a class="related-card" href="../calculators/min-wage-2027.html"><span class="r-icon" aria-hidden="true">💰</span><span><span class="r-title">2027 최저시급 월급·연봉</span><span class="r-sub">2027 급여·세금</span></span></a>
+<a class="related-card" href="../calculators/four-insurance.html"><span class="r-icon" aria-hidden="true">🛡️</span><span><span class="r-title">4대보험 2026 vs 2027</span><span class="r-sub">2027 급여·세금</span></span></a>
+<a class="related-card" href="../calculators/severance-pay.html"><span class="r-icon" aria-hidden="true">🏦</span><span><span class="r-title">퇴직금 계산기</span><span class="r-sub">2027 급여·세금</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+function calc() {
+    var wage = QQ.val('wage');
+    var h = QQ.val('hours');
+    if (h < 0) h = 0;
+    if (h > 40) h = 40;
+    var attend = QQ.radio('attend') !== 'no';
+    var eligible = h >= 15 && attend;
+    var holidayHours = eligible ? Math.min(8, h / 40 * 8) : 0;
+    var holidayPay = Math.round(wage * holidayHours);
+    var workPay = Math.round(wage * h);
+    var weekly = workPay + holidayPay;
+    var paidWeeklyHours = h + holidayHours;
+    var monthlyHours = Math.round(paidWeeklyHours * 365 / 12 / 7);
+    var monthly = wage * monthlyHours;
+    var realHourly = h > 0 ? weekly / h : 0;
+
+    QQ.text('res-holiday', QQ.krw(holidayPay));
+    QQ.text('res-holiday-hours', QQ.fix(holidayHours, 1) + '시간');
+    QQ.text('res-weekly', QQ.krw(weekly));
+    QQ.text('res-monthly', QQ.krw(monthly));
+    QQ.text('res-monthly-hours', '월 ' + QQ.fmt(monthlyHours) + '시간 기준');
+    QQ.text('res-real-hourly', h > 0 ? QQ.krw(realHourly) : '—');
+
+    var verdict;
+    if (h < 15) {
+      verdict = '✕ 주 ' + QQ.fmt(h) + '시간 — 15시간 미만이라 주휴수당 대상이 아닙니다.';
+    } else if (!attend) {
+      verdict = '✕ 결근이 있어 주휴수당이 지급되지 않습니다. (소정근로일 개근 필요)';
+    } else {
+      verdict = '✓ 주 15시간 이상 · 개근 — 주휴수당 대상입니다.';
+    }
+    QQ.text('res-verdict', verdict);
+
+    QQ.text('t-wage', QQ.krw(wage));
+    QQ.text('t-hours', QQ.fmt(h) + '시간');
+    QQ.text('t-holhours', QQ.fix(holidayHours, 1) + '시간');
+    QQ.text('t-holiday', QQ.krw(holidayPay));
+    QQ.text('t-weekly', QQ.krw(weekly));
+    QQ.text('t-monthly-hours', QQ.fmt(monthlyHours) + '시간');
+    QQ.text('t-monthly', QQ.krw(monthly));
+    QQ.text('t-real', h > 0 ? QQ.krw(realHourly) : '—');
+
+    window.__WEEKLY_RESULT__ = {
+      wage: wage, h: h, attend: attend, eligible: eligible, holidayHours: holidayHours,
+      holidayPay: holidayPay, weekly: weekly, monthlyHours: monthlyHours, monthly: monthly, realHourly: realHourly
+    };
+  }
+
+  function summary() {
+    if (!window.__WEEKLY_RESULT__) calc();
+    var r = window.__WEEKLY_RESULT__;
+    return [
+      '[똑딱계산] 주휴수당 계산',
+      '시급 ' + QQ.krw(r.wage) + ' · 주 ' + QQ.fmt(r.h) + '시간 · ' + (r.eligible ? '주휴수당 대상' : '주휴수당 미대상'),
+      '주휴시간 ' + QQ.fix(r.holidayHours, 1) + '시간 · 주휴수당 ' + QQ.krw(r.holidayPay) + ' · 주급 ' + QQ.krw(r.weekly),
+      '월 환산 ' + QQ.fmt(r.monthlyHours) + '시간 → ' + QQ.krw(r.monthly) + ' · 실질 시급 ' + (r.h > 0 ? QQ.krw(r.realHourly) : '—'),
+      '※ 참고용 추정치 · 기준일 2026-12-22'
+    ].join('\n');
+  }
+
+
+  QQ.initKrwInputs();
+  QQ.initCopy(summary);
+  QQ.bind(calc);
+})();
+</script>
+</body>
+</html>

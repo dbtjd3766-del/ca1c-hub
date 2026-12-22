@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>간이과세자 부가가치세 계산기 (업종별 부가가치율) | 똑딱계산</title>
+<meta name="description" content="연간 공급대가와 업종별 부가가치율(15~40%), 매입세액 공제, 카드 발행세액공제를 반영해 간이과세자 부가가치세 예상 납부세액을 계산합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://dbtjd3766-del.github.io/ca1c-hub/calculators/vat-simplified.html">
+<meta name="theme-color" content="#1d5bd6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="간이과세자 부가가치세 계산기 (업종별 부가가치율) | 똑딱계산">
+<meta property="og:description" content="연간 공급대가와 업종별 부가가치율(15~40%), 매입세액 공제, 카드 발행세액공제를 반영해 간이과세자 부가가치세 예상 납부세액을 계산합니다.">
+<meta property="og:url" content="https://dbtjd3766-del.github.io/ca1c-hub/calculators/vat-simplified.html">
+<meta property="og:image" content="https://dbtjd3766-del.github.io/ca1c-hub/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="간이과세자 부가가치세 계산기 (업종별 부가가치율) | 똑딱계산">
+<meta name="twitter:description" content="연간 공급대가와 업종별 부가가치율(15~40%), 매입세액 공제, 카드 발행세액공제를 반영해 간이과세자 부가가치세 예상 납부세액을 계산합니다.">
+<meta name="twitter:image" content="https://dbtjd3766-del.github.io/ca1c-hub/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d5bd6'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"간이과세자는 부가세를 얼마나 내나요?","acceptedAnswer":{"@type":"Answer","text":"납부세액 = 공급대가 × 업종별 부가가치율 × 10% − 공제세액입니다. 음식점업(부가가치율 15%)이라면 매출의 1.5%에서 공제를 뺀 금액이 됩니다."}},{"@type":"Question","name":"매입세액 공제는 얼마나 되나요?","acceptedAnswer":{"@type":"Answer","text":"일반과세자에게서 세금계산서를 받은 매입액(공급대가)의 0.5%를 공제합니다. 카드·현금영수증 매출은 별도로 발행세액공제(2026년 1.3%, 연 1,000만원 한도)를 받을 수 있습니다."}},{"@type":"Question","name":"매출이 4,800만원 미만이면 신고를 안 해도 되나요?","acceptedAnswer":{"@type":"Answer","text":"납부의무만 면제될 뿐 확정신고는 매년 1월 25일까지 해야 합니다. 무신고 시 가산세가 붙을 수 있습니다."}},{"@type":"Question","name":"연 매출이 1억 400만원을 넘으면 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"간이과세 기준(직전 연도 공급대가 1억 400만원)을 넘으면 다음 해 7월 1일부터 일반과세자로 전환됩니다. 이때 1~6월분은 7월 25일까지 별도로 신고·납부합니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"간이과세자 부가가치세 계산기 | 똑딱계산","url":"https://dbtjd3766-del.github.io/ca1c-hub/calculators/vat-simplified.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://dbtjd3766-del.github.io/ca1c-hub/"},{"@type":"ListItem","position":2,"name":"자영업·셀러 마진","item":"https://dbtjd3766-del.github.io/ca1c-hub/index.html#margin"},{"@type":"ListItem","position":3,"name":"간이과세자 부가가치세 계산기","item":"https://dbtjd3766-del.github.io/ca1c-hub/calculators/vat-simplified.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#margin">자영업·셀러 마진</a><span aria-hidden="true">›</span><span aria-current="page">간이과세자 부가가치세 계산기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">🧾 자영업·셀러 마진</span>
+    <h1>간이과세자 부가가치세 계산기</h1>
+    <p class="lead">연간 공급대가와 업종별 부가가치율(15~40%)을 선택하면 공제 전 세액, 매입세액 공제, 카드 발행세액공제를 반영한 간이과세자 부가가치세 예상 납부세액을 계산합니다.</p>
+    <div class="badges"><span class="pill pill-privacy">🔒 입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">자영업·셀러 마진</span></div>
+  </section>
+
+  <section class="calc-card" id="calculator" aria-label="계산기">
+    <div class="calc-head">
+      <h2>조건 입력 · 결과</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div class="field-grid">
+    <div class="field">
+      <label for="supply">연간 공급대가 <span class="hint">(부가세 포함 매출)</span></label>
+      <div class="input-wrap"><input id="supply" class="js-krw" type="text" inputmode="numeric" value="70,000,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="industry">업종별 부가가치율</label>
+      <select id="industry">
+        <option value="15" selected>소매업·음식점업 등 — 15%</option>
+        <option value="20">제조업·농림어업·소화물 운송 — 20%</option>
+        <option value="25">숙박업 — 25%</option>
+        <option value="30">건설·운수창고·정보통신·기타 서비스 — 30%</option>
+        <option value="40">금융·보험·전문·임대·부동산 관련 — 40%</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="purchase">세금계산서 수취 매입액 <span class="hint">(공급대가 기준)</span></label>
+      <div class="input-wrap"><input id="purchase" class="js-krw" type="text" inputmode="numeric" value="30,000,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="card-sales">신용카드·현금영수증 매출액 <span class="hint">(선택)</span></label>
+      <div class="input-wrap"><input id="card-sales" class="js-krw" type="text" inputmode="numeric" value="0"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="card-rate">카드 발행세액공제율 <span class="hint">(2026년 1.3% · 직접 수정)</span></label>
+      <div class="input-wrap"><input id="card-rate" type="text" inputmode="decimal" value="1.3"><span class="unit">%</span></div>
+    </div>
+  </div>
+</form>
+
+<div class="result-panel" aria-live="polite">
+  <p class="result-label">예상 납부세액</p>
+  <div class="result-main" id="res-payable">—</div>
+  <p class="result-note" id="res-status">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">공제 전 납부세액</span><span class="stat-value" id="res-before">—</span><span class="stat-sub" id="res-va-rate">—</span></div>
+    <div class="stat"><span class="stat-label">매입세액 공제 (0.5%)</span><span class="stat-value" id="res-input">—</span></div>
+    <div class="stat"><span class="stat-label">카드 발행세액공제</span><span class="stat-value" id="res-card">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">공제 합계</span><span class="stat-value" id="res-credit">—</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:420px">
+      <thead><tr><th>계산 항목</th><th class="num">금액</th></tr></thead>
+      <tbody>
+        <tr><td>연간 공급대가</td><td class="num" id="r-supply">—</td></tr>
+        <tr><td>업종별 부가가치율</td><td class="num" id="r-va">—</td></tr>
+        <tr><td>공제 전 납부세액 = 공급대가 × 부가가치율 × 10%</td><td class="num" id="r-before">—</td></tr>
+        <tr><td>− 매입세액 공제 = 매입액 × 0.5%</td><td class="num" id="r-input">—</td></tr>
+        <tr><td>− 카드 발행세액공제 (연 1,000만원 한도)</td><td class="num" id="r-card">—</td></tr>
+        <tr class="is-total"><td>= 납부할 세액</td><td class="num" id="r-payable">—</td></tr>
+        <tr><td>실효 납부율 (납부세액 ÷ 공급대가)</td><td class="num" id="r-eff">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">📋 결과 복사</button>
+      <span class="copy-hint">참고용 추정치입니다 · 복사한 내용에는 기준일이 함께 담깁니다</span>
+    </div>
+  </section>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <section class="panel" id="example">
+      <h2>계산 예시</h2>
+<p>연간 공급대가 <strong>7,000만원</strong>, 음식점업(부가가치율 15%), 세금계산서 수취 매입액 <strong>3,000만원</strong>인 경우입니다.</p>
+<div class="example-box">
+  <div class="example-steps">
+    <span>① 공제 전 납부세액 70,000,000 × 15% × 10% = <strong>1,050,000원</strong></span>
+    <span>② 매입세액 공제 30,000,000 × 0.5% = <strong>150,000원</strong></span>
+    <span>③ 납부할 세액 1,050,000 − 150,000 = <strong>900,000원</strong></span>
+    <span>④ 실효 납부율 900,000 ÷ 70,000,000 = <strong>1.29%</strong></span>
+  </div>
+</div>
+<p class="table-caption">신용카드·현금영수증 매출 3,000만원이 있다면 3,000만원 × 1.3% = 390,000원이 추가로 공제되어 납부세액이 510,000원으로 줄어듭니다.</p>
+    </section>
+
+    <section class="panel" id="criteria">
+      <h2>계산식 &amp; 적용 기준</h2>
+<h3>업종별 부가가치율 (부가가치세법 시행령 제111조)</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:520px">
+    <thead><tr><th>구분</th><th class="num">부가가치율</th><th class="num">실질세율 (×10%)</th></tr></thead>
+    <tbody>
+      <tr><td class="wrap">소매업, 재생용 재료수집 및 판매업, 음식점업</td><td class="num">15%</td><td class="num">1.5%</td></tr>
+      <tr><td class="wrap">제조업, 농업·임업·어업, 소화물 전문 운송업</td><td class="num">20%</td><td class="num">2.0%</td></tr>
+      <tr><td>숙박업</td><td class="num">25%</td><td class="num">2.5%</td></tr>
+      <tr><td class="wrap">건설업, 운수·창고업(소화물 제외), 정보통신업, 그 밖의 서비스업</td><td class="num">30%</td><td class="num">3.0%</td></tr>
+      <tr><td class="wrap">금융·보험, 전문·과학·기술서비스업(인물사진·행사영상 촬영업 제외), 사업시설관리·임대, 부동산 관련 서비스업·임대업</td><td class="num">40%</td><td class="num">4.0%</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>공제·면제 기준</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:520px">
+    <thead><tr><th>항목</th><th>기준</th></tr></thead>
+    <tbody>
+      <tr><td>간이과세 대상</td><td class="wrap">직전 연도 공급대가 1억 400만원 미만 (부동산임대업·과세유흥장소는 4,800만원 미만)</td></tr>
+      <tr><td>납부의무 면제</td><td class="wrap">연 공급대가 4,800만원 미만 — 납부만 면제, 확정신고는 필수</td></tr>
+      <tr><td>매입세액 공제</td><td class="wrap">세금계산서를 받은 매입액(공급대가) × 0.5% (2021.7.1 이후)</td></tr>
+      <tr><td>신용카드매출전표 등 발행세액공제</td><td class="wrap">카드·현금영수증 매출 × 1.3% (2026.12.31까지, 연 1,000만원 한도) · 2027년부터 1.0%·연 500만원 한도로 변경 예정</td></tr>
+      <tr><td>신고·납부</td><td class="wrap">매년 1월 1~25일 (폐업 시 폐업일이 속한 달의 다음 달 25일) · 7월 예정부과 고지</td></tr>
+      <tr><td>환급</td><td class="wrap">없음 (공제 후 0원 미만이어도 돌려받지 못함)</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>계산식</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>납부세액 = (공급대가 × 업종별 부가가치율 × 10%) − 공제세액</span>
+    <span>공제세액 = 매입세액 공제(매입액 × 0.5%) + 카드 발행세액공제(매출 × 공제율, 한도 적용)</span>
+    <span>공제세액은 공제 전 납부세액을 한도로 합니다.</span>
+  </div>
+</div>
+<div class="note-warn"><strong>꼭 확인하세요.</strong> 공급대가 4,800만원 미만이면 납부의무가 면제되지만 확정신고는 반드시 해야 하며, 무신고 시 가산세가 붙을 수 있습니다. 간이과세자는 세금계산서를 발급할 수 없어 매입세액 전액 공제 대신 매입액의 0.5%만 공제받습니다. 같은 매출이라도 업종 부가가치율·매입 구조에 따라 유리한 과세 유형이 달라지므로, 매출이 커지면 일반과세자 전환을 세무사와 함께 검토하세요.</div>
+      <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 부과·정산·지급 금액은 개별 계약, 고시 시점, 신고 내용에 따라 달라질 수 있습니다. 세금·법률 판단이 필요할 때는 세무사·노무사·해당 기관에 확인하세요.</p>
+    </section>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item" open><summary>Q. 간이과세자는 부가세를 얼마나 내나요?</summary><div class="faq-a"><p>납부세액 = 공급대가 × 업종별 부가가치율 × 10% − 공제세액입니다. 음식점업(부가가치율 15%)이라면 매출의 1.5%에서 공제를 뺀 금액이 됩니다.</p></div></details>
+<details class="faq-item"><summary>Q. 매입세액 공제는 얼마나 되나요?</summary><div class="faq-a"><p>일반과세자에게서 세금계산서를 받은 매입액(공급대가)의 0.5%를 공제합니다. 카드·현금영수증 매출은 별도로 발행세액공제(2026년 1.3%, 연 1,000만원 한도)를 받을 수 있습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 매출이 4,800만원 미만이면 신고를 안 해도 되나요?</summary><div class="faq-a"><p>납부의무만 면제될 뿐 확정신고는 매년 1월 25일까지 해야 합니다. 무신고 시 가산세가 붙을 수 있습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 연 매출이 1억 400만원을 넘으면 어떻게 되나요?</summary><div class="faq-a"><p>간이과세 기준(직전 연도 공급대가 1억 400만원)을 넘으면 다음 해 7월 1일부터 일반과세자로 전환됩니다. 이때 1~6월분은 7월 25일까지 별도로 신고·납부합니다.</p></div></details>
+      </div>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 계산기</h2>
+<div class="related-grid">
+<a class="related-card" href="../calculators/card-fee.html"><span class="r-icon" aria-hidden="true">💳</span><span><span class="r-title">카드수수료 실입금액</span><span class="r-sub">자영업·셀러 마진</span></span></a>
+<a class="related-card" href="../calculators/seller-profit.html"><span class="r-icon" aria-hidden="true">🛒</span><span><span class="r-title">스마트스토어·쿠팡 순수익·BEP ROAS</span><span class="r-sub">자영업·셀러 마진</span></span></a>
+<a class="related-card" href="../calculators/break-even.html"><span class="r-icon" aria-hidden="true">☕</span><span><span class="r-title">매장·카페 손익분기점</span><span class="r-sub">자영업·셀러 마진</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+function calc() {
+    var supply = QQ.val('supply');
+    var vaRate = QQ.num($('industry').value);
+    var purchase = QQ.val('purchase');
+    var cardSales = QQ.val('card-sales');
+    var cardRate = QQ.val('card-rate');
+
+    var taxBefore = Math.floor(supply * vaRate / 100 * 0.1);
+    var inputCredit = Math.floor(purchase * 0.005);
+    var cardRaw = Math.floor(cardSales * cardRate / 100);
+    var cardCredit = Math.min(cardRaw, 10000000);
+    var creditTotal = Math.min(taxBefore, inputCredit + cardCredit);
+    var exempt = supply > 0 && supply < 48000000;
+    var payable = exempt ? 0 : Math.max(0, taxBefore - creditTotal);
+    var effRate = supply > 0 ? payable / supply * 100 : 0;
+
+    QQ.text('res-payable', QQ.krw(payable));
+    QQ.text('res-before', QQ.krw(taxBefore));
+    QQ.text('res-va-rate', '부가가치율 ' + QQ.fix(vaRate, 0) + '% × 10% = 실질 ' + QQ.fix(vaRate / 10, 1) + '%');
+    QQ.text('res-input', QQ.krw(inputCredit));
+    QQ.text('res-card', QQ.krw(cardCredit));
+    QQ.text('res-credit', QQ.krw(creditTotal));
+    QQ.text('r-supply', QQ.krw(supply));
+    QQ.text('r-va', QQ.fix(vaRate, 0) + '%');
+    QQ.text('r-before', QQ.krw(taxBefore));
+    QQ.text('r-input', QQ.krw(inputCredit));
+    QQ.text('r-card', QQ.krw(cardCredit));
+    QQ.text('r-payable', QQ.krw(payable));
+    QQ.text('r-eff', supply > 0 ? QQ.fix(effRate, 2) + '%' : '—');
+
+    var status;
+    if (supply <= 0) {
+      status = '연간 공급대가를 입력하면 예상 납부세액을 계산합니다.';
+    } else if (supply >= 104000000) {
+      status = '⚠ 연 공급대가 1억 400만원 이상 — 일반과세자 전환 대상입니다.';
+    } else if (exempt) {
+      status = '✓ 연 공급대가 4,800만원 미만 — 납부의무 면제 대상입니다. (신고는 필수)';
+    } else {
+      status = '간이과세자 납부 대상 · 실효 납부율 ' + QQ.fix(effRate, 2) + '%';
+    }
+    QQ.text('res-status', status);
+    window.__VAT_RESULT__ = {
+      supply: supply, vaRate: vaRate, taxBefore: taxBefore, inputCredit: inputCredit,
+      cardCredit: cardCredit, creditTotal: creditTotal, exempt: exempt, payable: payable, effRate: effRate
+    };
+  }
+
+  function summary() {
+    if (!window.__VAT_RESULT__) calc();
+    var r = window.__VAT_RESULT__;
+    return [
+      '[똑딱계산] 간이과세자 부가가치세 계산',
+      '연간 공급대가 ' + QQ.krw(r.supply) + ' · 부가가치율 ' + QQ.fix(r.vaRate, 0) + '%',
+      '공제 전 세액 ' + QQ.krw(r.taxBefore) + ' − 매입 공제 ' + QQ.krw(r.inputCredit) + ' − 카드 공제 ' + QQ.krw(r.cardCredit) + ' = 납부세액 ' + QQ.krw(r.payable),
+      (r.exempt ? '납부의무 면제 대상(신고는 필수)' : '실효 납부율 ' + QQ.fix(r.effRate, 2) + '%'),
+      '※ 참고용 추정치 · 기준일 2026-12-22'
+    ].join('\n');
+  }
+
+
+  QQ.initKrwInputs();
+  QQ.initCopy(summary);
+  QQ.bind(calc);
+})();
+</script>
+</body>
+</html>
