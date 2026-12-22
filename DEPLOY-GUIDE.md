@@ -5,21 +5,19 @@ Cloudflare Pages, GitHub Pages, Netlify, Vercel 등 어떤 정적 호스팅에�
 
 ---
 
-## 0. 먼저 할 일 — 도메인·이메일 교체 (5분)
+## 0. 도메인·연락처 (설정 완료)
 
-모든 파일의 기준 URL은 임시로 `https://example.com` 으로 되어 있습니다.
-
-1. 도메인을 구매하고(예: `ttokttak-calc.com`), 아래 파일들의 `https://example.com` 을 실제 도메인으로 바꿉니다.
-   - `index.html`, `about.html`, `privacy.html`, `terms.html`
-   - `calculators/*.html` (10개) — `canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD의 `url`/`item`
-   - `sitemap.xml` (모든 `<loc>`)
-   - `robots.txt` (`Sitemap:` 줄)
-2. 연락처 이메일은 `dbtjd3590@naver.com` 으로 설정되어 있습니다. (`about.html`, `privacy.html`, `terms.html`) 다른 이메일로 바꾸려면 세 파일에서 `dbtjd3590@naver.com` 을 찾아 바꾸세요.
-3. 한 번에 바꾸려면 사이트 폴더에서:
+- 기준 URL은 **`https://calcddok.com`** 으로 모든 파일에 반영되어 있습니다.
+  - `index.html`, `about.html`, `privacy.html`, `terms.html`
+  - `calculators/*.html` (10개) — `canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD의 `url`/`item`
+  - `sitemap.xml` (모든 `<loc>`)
+  - `robots.txt` (`Sitemap:` 줄)
+- 저장소 루트의 `CNAME` 파일 내용은 `calcddok.com` 입니다. (GitHub Pages **Custom domain** 과 같은 값)
+- 연락처 이메일은 `dbtjd3590@naver.com` 으로 설정되어 있습니다. (`about.html`, `privacy.html`, `terms.html`) 다른 이메일로 바꾸려면 세 파일에서 찾아 바꾸세요.
+- 나중에 도메인을 바꾸려면 사이트 폴더에서:
    ```bash
-   # 예: 도메인을 ttokttak-calc.com 으로 바꿀 때
-   grep -rl "https://example.com" . | xargs sed -i 's#https://example.com#https://ttokttak-calc.com#g'
-   grep -rl "dbtjd3590@naver.com" . | xargs sed -i 's#dbtjd3590@naver.com#you@yourdomain.com#g'
+   grep -rl "https://calcddok.com" . | xargs sed -i 's#https://calcddok.com#https://새도메인.com#g'
+   echo "새도메인.com" > CNAME
    ```
    ※ `DEPLOY-GUIDE.md` 자체는 바꾸지 않아도 됩니다(배포에서 빼도 됨).
 
@@ -27,25 +25,34 @@ Cloudflare Pages, GitHub Pages, Netlify, Vercel 등 어떤 정적 호스팅에�
 
 ## 1. 5분 배포
 
-### 방법 A — Cloudflare Pages (무료, 빠름, 추천)
+### 방법 A — Cloudflare Pages (대안)
 1. [dash.cloudflare.com](https://dash.cloudflare.com) → **Workers & Pages → Create → Pages → Upload assets**
 2. 프로젝트 이름 입력(예: `ttokttak-calc`) → `calc-hub` 폴더 **전체를 드래그앤드롭** → Deploy
 3. `https://ttokttak-calc.pages.dev` 주소가 바로 발급됩니다.
 4. 커스텀 도메인: 프로젝트 → **Custom domains** → 도메인 추가 → Cloudflare DNS 안내대로 레코드 설정(무료 SSL 자동).
 5. 이후 수정 시 같은 화면에서 새 파일을 다시 업로드하거나, Git 저장소를 연결해 자동 배포할 수 있습니다.
 
-### 방법 B — GitHub Pages (무료)
-1. GitHub에 새 저장소(Public)를 만들고 `calc-hub` 폴더 내용을 루트에 push합니다. (`.nojekyll` 파일 포함)
-   ```bash
-   cd calc-hub
-   git init && git add -A && git commit -m "똑딱계산 v1"
-   git branch -M main
-   git remote add origin https://github.com/<계정>/<저장소>.git
-   git push -u origin main
-   ```
-2. 저장소 → **Settings → Pages** → Source: `Deploy from a branch` → Branch: `main` / `/ (root)` → Save
-3. 몇 분 뒤 `https://<계정>.github.io/<저장소>/` 에서 열립니다.
-4. 커스텀 도메인은 **Custom domain** 에 입력하고, DNS에 CNAME(`<계정>.github.io`)을 추가합니다. (HTTPS 강제 체크)
+### 방법 B — GitHub Pages (현재 적용 중)
+- 저장소: `dbtjd3766-del/ca1c-hub` (Public) — https://github.com/dbtjd3766-del/ca1c-hub
+- 브랜치: `main`(원본) · `gh-pages`(배포) — 두 브랜치 모두 루트에 사이트 파일과 `CNAME`이 있습니다.
+- 저장소 → **Settings → Pages**
+  - Source: `Deploy from a branch` → Branch: `gh-pages` / `/ (root)`
+  - Custom domain: `calcddok.com` (`CNAME` 파일과 같은 값)
+  - **Enforce HTTPS**: 도메인 인증이 끝나면 켜기
+- Cloudflare DNS 레코드 (도메인 등록: Cloudflare Registrar, 네임서버 `dawn.ns.cloudflare.com` / `jason.ns.cloudflare.com`)
+
+  | Type | Name | Content | Proxy status |
+  | --- | --- | --- | --- |
+  | A | `@` | `185.199.108.153` | DNS only (회색) |
+  | A | `@` | `185.199.109.153` | DNS only (회색) |
+  | A | `@` | `185.199.110.153` | DNS only (회색) |
+  | A | `@` | `185.199.111.153` | DNS only (회색) |
+  | CNAME | `www` | `dbtjd3766-del.github.io` | DNS only (회색) |
+
+  - **Cloudflare 프록시(주황 구름)는 끄고 DNS only(회색)** 로 두세요. 프록시를 켜면 GitHub Pages가 SSL 인증서(Let's Encrypt)를 자동 발급할 때 검증에 실패할 수 있습니다.
+  - `www`를 안 쓰더라도 `www.calcddok.com` → `calcddok.com` 연결을 위해 CNAME 레코드는 넣어 두는 것이 좋습니다.
+- 레코드를 넣고 몇 분~1시간 안에 GitHub Pages Settings에 “DNS check successful”가 뜨면 **Enforce HTTPS**를 켭니다.
+- 이후 수정 시: `main`과 `gh-pages`에 commit & push → 몇 분 안에 자동 배포.
 
 ### 업로드 전 체크
 - 폴더 구조 유지: `index.html`, `calculators/…`, `assets/styles.css`, `assets/common.js`, `assets/og-cover.png`
@@ -58,8 +65,8 @@ Cloudflare Pages, GitHub Pages, Netlify, Vercel 등 어떤 정적 호스팅에�
 
 1. [search.google.com/search-console](https://search.google.com/search-console) → **속성 추가**
 2. **도메인** 방식 권장(Cloudflare DNS면 TXT 레코드 한 줄로 인증, 모든 하위 경로 포함).
-   - 도메인 인증이 어려우면 **URL 접두어** 방식으로 `https://내도메인/` 등록 후, `index.html`의 `<head>`에 소유확인 `<meta name="google-site-verification" content="...">` 를 추가.
-3. 인증 후 **Sitemaps** → `https://내도메인/sitemap.xml` 제출.
+   - 도메인 인증이 어려우면 **URL 접두어** 방식으로 `https://calcddok.com/` 등록 후, `index.html`의 `<head>`에 소유확인 `<meta name="google-site-verification" content="...">` 를 추가.
+3. 인증 후 **Sitemaps** → `https://calcddok.com/sitemap.xml` 제출.
 4. **URL 검사(상단 검색창)** 에서 `index.html`과 대표 계산기 2~3개 URL을 넣고 **색인 요청**.
 5. 1~3일 뒤 **색인 생성 → 페이지** 에서 14개 URL이 잡히는지 확인합니다.
 
@@ -67,11 +74,11 @@ Cloudflare Pages, GitHub Pages, Netlify, Vercel 등 어떤 정적 호스팅에�
 
 ## 3. 네이버 서치어드바이저 등록
 
-1. [searchadvisor.naver.com](https://searchadvisor.naver.com) → **웹마스터 도구 → 사이트 등록** → `https://내도메인/`
+1. [searchadvisor.naver.com](https://searchadvisor.naver.com) → **웹마스터 도구 → 사이트 등록** → `https://calcddok.com/`
 2. **소유확인**: 방법 중 하나 선택
    - HTML 파일 업로드: 안내받은 `naver*.html` 파일을 사이트 루트(`calc-hub/` 루트)에 올리기
    - 또는 HTML 태그: `index.html`의 `<head>` 안에 `<meta name="naver-site-verification" content="...">` 추가
-3. **요청 → 사이트맵 제출** → `https://내도메인/sitemap.xml`
+3. **요청 → 사이트맵 제출** → `https://calcddok.com/sitemap.xml`
 4. **요청 → 웹페이지 수집** 에서 대표 URL(홈, 배달앱 마진, 2027 최저시급, 4대보험, 퇴직금)을 수동 수집 요청.
 5. **검색 노출 → 사이트 최적화** 에서 페이지 제목·설명이 잘 읽히는지 확인.
 

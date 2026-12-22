@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dbtjd3766-del.github.io/ca1c-hub/sitemap.xml
+Sitemap: https://calcddok.com/sitemap.xml
