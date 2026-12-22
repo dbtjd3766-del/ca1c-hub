@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연장·야간·휴일수당 계산기 (5인 이상 1.5배·2.0배·5인 미만 비교) | 똑딱계산</title>
+<meta name="description" content="시급 또는 월 통상임금과 연장·야간·휴일근로 시간을 입력하면 5인 이상 가산수당(연장 1.5배, 야간 +0.5배, 휴일 1.5~2.0배)과 5인 미만 미적용 결과를 계산합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://calcddok.com/calculators/overtime-allowance.html">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="연장·야간·휴일수당 계산기 (5인 이상 1.5배·2.0배·5인 미만 비교) | 똑딱계산">
+<meta property="og:description" content="시급 또는 월 통상임금과 연장·야간·휴일근로 시간을 입력하면 5인 이상 가산수당(연장 1.5배, 야간 +0.5배, 휴일 1.5~2.0배)과 5인 미만 미적용 결과를 계산합니다.">
+<meta property="og:url" content="https://calcddok.com/calculators/overtime-allowance.html">
+<meta property="og:image" content="https://calcddok.com/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="연장·야간·휴일수당 계산기 (5인 이상 1.5배·2.0배·5인 미만 비교) | 똑딱계산">
+<meta name="twitter:description" content="시급 또는 월 통상임금과 연장·야간·휴일근로 시간을 입력하면 5인 이상 가산수당(연장 1.5배, 야간 +0.5배, 휴일 1.5~2.0배)과 5인 미만 미적용 결과를 계산합니다.">
+<meta name="twitter:image" content="https://calcddok.com/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"5인 미만 사업장도 연장수당을 받을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"5인 미만 사업장은 근로기준법의 연장·야간·휴일 가산 규정이 적용되지 않아 가산수당(1.5배·2.0배)을 받지 못하고 실제 근로시간에 대한 임금(1.0배)만 받습니다. 다만 근로계약이나 취업규칙에서 더 유리하게 정했다면 그 기준을 따릅니다."}},{"@type":"Question","name":"야간근로와 연장근로가 겹치면 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"연장근로 1.5배에 야간근로 가산 0.5배가 더해져 2.0배가 됩니다. 이 계산기에서는 야간근로 시간을 연장근로 시간과 별도로 입력하면 중복 가산이 자동 반영됩니다."}},{"@type":"Question","name":"휴일근로 8시간 초과는 왜 2배인가요?","acceptedAnswer":{"@type":"Answer","text":"휴일근로 8시간 이내는 통상임금의 1.5배, 8시간을 초과하는 부분은 2.0배입니다. 휴일근로이면서 연장근로에도 해당하기 때문입니다. 5인 미만 사업장은 이 가산이 적용되지 않습니다."}},{"@type":"Question","name":"월 통상임금 300만원이면 통상시급은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"3,000,000원 ÷ 209시간 = 약 14,354원입니다. 여기에 8시간을 곱한 114,833원이 1일 통상임금이며, 연장근로 1시간당 수당은 14,354원 × 1.5 = 약 21,531원입니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"연장·야간·휴일수당 계산기 | 똑딱계산","url":"https://calcddok.com/calculators/overtime-allowance.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"2027 급여·세금","item":"https://calcddok.com/index.html#payroll"},{"@type":"ListItem","position":3,"name":"연장·야간·휴일수당 계산기","item":"https://calcddok.com/calculators/overtime-allowance.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../index.html#accounting">회계·분개</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#payroll">2027 급여·세금</a><span aria-hidden="true">›</span><span aria-current="page">연장·야간·휴일수당 계산기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">2027 급여·세금</span>
+    <h1>연장·야간·휴일수당 계산기</h1>
+    <p class="lead">통상시급(월 통상임금 ÷ 209)과 연장·야간·휴일근로 시간을 입력하면 가산수당을 바로 계산합니다. 5인 이상 사업장과 5인 미만 사업장의 차이도 함께 비교합니다.</p>
+    <div class="badges"><span class="pill pill-privacy">입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">2027 급여·세금</span></div>
+  </section>
+
+
+  <section class="calc-card" id="calculator" aria-label="계산기">
+    <div class="calc-head">
+      <h2>조건 입력 · 결과</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div class="field-grid">
+    <div class="field">
+      <label for="ot-wage-mode">임금 입력 방식</label>
+      <select id="ot-wage-mode">
+        <option value="monthly" selected>월 통상임금 (÷ 209시간)</option>
+        <option value="hourly">시급 직접 입력</option>
+      </select>
+    </div>
+    <div class="field" id="field-ot-monthly">
+      <label for="ot-monthly">월 통상임금</label>
+      <div class="input-wrap"><input id="ot-monthly" class="js-krw" type="text" inputmode="numeric" value="3,000,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field" id="field-ot-hourly" hidden>
+      <label for="ot-hourly">통상시급</label>
+      <div class="input-wrap"><input id="ot-hourly" class="js-krw" type="text" inputmode="numeric" value="14,354"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="ot-ext">연장근로 시간 <span class="hint">(1주 · 1일 8시간·1주 40시간 초과)</span></label>
+      <div class="input-wrap"><input id="ot-ext" type="number" inputmode="decimal" min="0" max="60" step="0.5" value="10"><span class="unit">시간</span></div>
+    </div>
+    <div class="field">
+      <label for="ot-night">야간근로 시간 <span class="hint">(22:00~06:00)</span></label>
+      <div class="input-wrap"><input id="ot-night" type="number" inputmode="decimal" min="0" max="60" step="0.5" value="0"><span class="unit">시간</span></div>
+    </div>
+    <div class="field">
+      <label for="ot-hol8">휴일근로 8시간 이내</label>
+      <div class="input-wrap"><input id="ot-hol8" type="number" inputmode="decimal" min="0" max="8" step="0.5" value="0"><span class="unit">시간</span></div>
+    </div>
+    <div class="field">
+      <label for="ot-holover">휴일근로 8시간 초과</label>
+      <div class="input-wrap"><input id="ot-holover" type="number" inputmode="decimal" min="0" max="60" step="0.5" value="0"><span class="unit">시간</span></div>
+    </div>
+    <div class="field">
+      <span class="field-label">사업장 규모</span>
+      <div class="seg" role="radiogroup" aria-label="5인 이상 사업장 여부">
+        <label class="seg-item"><input type="radio" name="ot-size" value="yes" checked><span>5인 이상</span></label>
+        <label class="seg-item"><input type="radio" name="ot-size" value="no"><span>5인 미만</span></label>
+      </div>
+    </div>
+  </div>
+</form>
+
+<div class="result-panel" aria-live="polite">
+  <p class="result-label">총 예상 수당 (가산 포함)</p>
+  <div class="result-main" id="res-total">—</div>
+  <p class="result-note" id="res-verdict">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">연장수당</span><span class="stat-value" id="res-ext">—</span></div>
+    <div class="stat"><span class="stat-label">야간 가산수당</span><span class="stat-value" id="res-night">—</span></div>
+    <div class="stat"><span class="stat-label">휴일수당</span><span class="stat-value" id="res-hol">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">적용 시급</span><span class="stat-value" id="res-hourly">—</span><span class="stat-sub" id="res-hourly-sub">월 통상임금 ÷ 209</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:420px">
+      <thead><tr><th>구분</th><th class="num">시간 · 배율</th><th class="num">수당</th></tr></thead>
+      <tbody>
+        <tr><td>월 통상임금</td><td class="num">—</td><td class="num" id="t-monthly">—</td></tr>
+        <tr><td>통상시급</td><td class="num">—</td><td class="num" id="t-hourly">—</td></tr>
+        <tr><td>연장근로</td><td class="num" id="t-ext">—</td><td class="num" id="t-extpay">—</td></tr>
+        <tr><td>야간근로</td><td class="num" id="t-night">—</td><td class="num" id="t-nightpay">—</td></tr>
+        <tr><td>휴일근로</td><td class="num" id="t-hol">—</td><td class="num" id="t-holpay">—</td></tr>
+        <tr class="is-total"><td>총 예상 수당</td><td class="num">—</td><td class="num" id="t-total">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">결과 복사</button>
+      <span class="copy-hint">참고용 추정치입니다 · 복사한 내용에는 기준일이 함께 담깁니다</span>
+    </div>
+  </section>
+
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <details class="panel ref-fold" id="example">
+      <summary><span class="ref-head"><span class="ref-title">계산 예시</span><span class="ref-desc">기본값 기준 계산 흐름과 경계 사례</span></span></summary>
+      <div class="ref-body">
+<p>통상시급 <strong>10,000원</strong>, 5인 이상 사업장, 연장 10시간, 야간 5시간(연장과 중복), 휴일 8시간 이내 8시간 · 8시간 초과 2시간 기준입니다.</p>
+<div class="example-box">
+  <div class="example-steps">
+    <span>① 연장수당 = 10시간 × 10,000원 × 1.5배 = <strong>150,000원</strong></span>
+    <span>② 야간 가산 = 5시간 × 10,000원 × 0.5배 = <strong>25,000원</strong> (연장과 겹치면 1.5 + 0.5 = 2.0배로 중복 가산)</span>
+    <span>③ 휴일수당 = 8시간 × 1.5배(120,000원) + 2시간 × 2.0배(40,000원) = <strong>160,000원</strong></span>
+    <span>④ 총 예상 수당 = 150,000 + 25,000 + 160,000 = <strong>335,000원</strong> · 같은 조건의 5인 미만 사업장은 가산 미적용으로 연장 100,000원 + 휴일 100,000원 = <strong>200,000원</strong></span>
+  </div>
+</div>
+<p class="table-caption">월 통상임금 3,000,000원이면 통상시급은 3,000,000 ÷ 209 = 14,354원이고, 연장 10시간 × 1.5배 = 215,311원이 됩니다.</p>
+      </div>
+    </details>
+
+    <details class="panel ref-fold" id="criteria">
+      <summary><span class="ref-head"><span class="ref-title">계산식 &amp; 적용 기준</span><span class="ref-desc">2026~2027년 현행 요율·한도와 근거 법령</span></span></summary>
+      <div class="ref-body">
+<h3>가산수당 배율 (근로기준법 제56조)</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:480px">
+    <thead><tr><th>구분</th><th>5인 이상 사업장</th><th>5인 미만 사업장</th></tr></thead>
+    <tbody>
+      <tr><td>연장근로 (1일 8시간·1주 40시간 초과)</td><td>통상임금의 1.5배 (가산 0.5)</td><td>가산 없음 (1.0배)</td></tr>
+      <tr><td>야간근로 (22:00~06:00)</td><td>+0.5배 추가 가산</td><td>가산 없음</td></tr>
+      <tr><td>휴일근로 8시간 이내</td><td>1.5배</td><td>가산 없음 (1.0배)</td></tr>
+      <tr><td>휴일근로 8시간 초과</td><td>2.0배</td><td>가산 없음 (1.0배)</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="table-caption">5인 이상 사업장에서 야간근로가 연장근로와 겹치면 연장 1.5배에 야간 0.5배를 더해 2.0배가 됩니다. 휴일근로가 8시간을 넘으면 초과분은 2.0배입니다. 5인 미만 사업장은 연장·야간·휴일 가산 규정이 적용되지 않아 근로한 시간에 대한 임금(1.0배)만 지급합니다.</p>
+
+<h3>계산식</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>통상시급 = 월 통상임금 ÷ 209시간 (주 40시간 · 주휴 포함 월 환산 기준시간)</span>
+    <span>연장수당 = 연장시간 × 통상시급 × 1.5배 (5인 미만 1.0배)</span>
+    <span>야간 가산 = 야간시간 × 통상시급 × 0.5배 (5인 이상만 · 연장과 겹치면 중복 가산)</span>
+    <span>휴일수당 = 8시간 이내 × 1.5배 + 8시간 초과 × 2.0배 (5인 미만은 모두 1.0배)</span>
+  </div>
+</div>
+<div class="note-warn"><strong>꼭 확인하세요.</strong> ① 5인 이상 여부는 사업장의 상시 근로자 수(고용보험 가입자 수가 아님)로 판단하며, 5인 미만은 연장·야간·휴일 가산이 적용되지 않습니다. ② 주휴일 근무에 대한 수당과 주휴수당은 별개이므로 주휴수당이 이미 지급되는 경우라도 휴일근로 가산수당은 별도로 확인해야 합니다. ③ 월급제 근로자의 통상임금은 기본급과 고정수당을 기준으로 계산하며, 실제 임금 구성에 따라 달라질 수 있습니다. ④ 연장근로는 근로자와 합의한 경우 1주 12시간을 한도로 하며, 야간·휴일근로가 겹치는 경우 각 가산수당이 중복 적용됩니다.</div>
+<p class="table-caption">근거: 근로기준법 제56조(연장·야간 및 휴일 근로), 같은 법 시행령 제6조(월 통상임금의 시간급 환산: 209시간), 고용노동부 5인 미만 사업장 근로기준법 적용 안내.</p>
+      </div>
+    </details>
+
+    <details class="panel tips-panel ref-fold" id="tips" aria-labelledby="tips-title">
+      <summary><span class="ref-head"><span class="ref-title" id="tips-title">실전 활용 팁 · 자주 틀리는 포인트</span><span class="ref-desc">실무에서 순서와 경계를 헷갈리기 쉬운 3가지</span></span></summary>
+      <div class="ref-body">
+      <ul class="tip-list">
+<li class="tip-item"><strong class="tip-title">5인 이상 여부는 '상시 근로자 수'로 판단한다</strong><span class="tip-body">가산수당 적용 기준은 4대보험 가입자 수가 아니라 최근 1개월 동안 사용한 근로자의 연인원을 그 기간의 가동일수로 나눈 상시 근로자 수입니다. 아르바이트·단기 근로자도 포함되며, 5인 미만이면 연장·야간·휴일 가산수당 규정이 적용되지 않습니다. 같은 가게라도 매장별로 따로 판단합니다.</span></li>
+<li class="tip-item"><strong class="tip-title">야간근로는 연장·휴일과 중복 가산된다</strong><span class="tip-body">22시부터 6시 사이의 근로에는 0.5배 이상의 야간 가산이 추가로 붙습니다. 이 시간에 연장근로를 했다면 연장 1.5배와 야간 0.5배를 합친 2.0배, 휴일 근로가 야간까지 이어지면 휴일 가산(1.5~2.0배)에 야간 0.5배가 더해집니다. 계산기에서 야간 시간을 연장·휴일 시간과 별도로 입력하면 자동으로 합산됩니다.</span></li>
+<li class="tip-item"><strong class="tip-title">월급제 시급은 209시간으로 나눈다</strong><span class="tip-body">주 40시간 근무 월급제 근로자의 통상시급은 월 통상임금을 209시간(주 근로 40시간 + 주휴 8시간을 월 평균 4.345주로 환산한 값)으로 나눠 구합니다. 209시간에는 주휴시간이 포함돼 있어 시급을 과소하게 잡기 쉽습니다. 기본급 외에 매달 고정적으로 지급하는 수당이 있으면 통상임금에 포함되는지 먼저 확인하세요.</span></li>
+      </ul>
+      </div>
+    </details>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item" open><summary>Q. 5인 미만 사업장도 연장수당을 받을 수 있나요?</summary><div class="faq-a"><p>5인 미만 사업장은 근로기준법의 연장·야간·휴일 가산 규정이 적용되지 않아 가산수당(1.5배·2.0배)을 받지 못하고 실제 근로시간에 대한 임금(1.0배)만 받습니다. 다만 근로계약이나 취업규칙에서 더 유리하게 정했다면 그 기준을 따릅니다.</p></div></details>
+<details class="faq-item"><summary>Q. 야간근로와 연장근로가 겹치면 어떻게 계산하나요?</summary><div class="faq-a"><p>연장근로 1.5배에 야간근로 가산 0.5배가 더해져 2.0배가 됩니다. 이 계산기에서는 야간근로 시간을 연장근로 시간과 별도로 입력하면 중복 가산이 자동 반영됩니다.</p></div></details>
+<details class="faq-item"><summary>Q. 휴일근로 8시간 초과는 왜 2배인가요?</summary><div class="faq-a"><p>휴일근로 8시간 이내는 통상임금의 1.5배, 8시간을 초과하는 부분은 2.0배입니다. 휴일근로이면서 연장근로에도 해당하기 때문입니다. 5인 미만 사업장은 이 가산이 적용되지 않습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 월 통상임금 300만원이면 통상시급은 얼마인가요?</summary><div class="faq-a"><p>3,000,000원 ÷ 209시간 = 약 14,354원입니다. 여기에 8시간을 곱한 114,833원이 1일 통상임금이며, 연장근로 1시간당 수당은 14,354원 × 1.5 = 약 21,531원입니다.</p></div></details>
+      </div>
+      <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 부과·정산·지급 금액은 개별 계약, 고시 시점, 신고 내용에 따라 달라질 수 있습니다. 세금·법률 판단이 필요할 때는 세무사·노무사·해당 기관에 확인하세요.</p>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 계산기</h2>
+<div class="related-grid">
+<a class="related-card" href="../calculators/weekly-holiday-pay.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">주휴수당 계산기</span><span class="r-sub">2027 급여·세금</span></span></a>
+<a class="related-card" href="../calculators/annual-leave-allowance.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">연차·연차수당 계산기</span><span class="r-sub">2027 급여·세금</span></span></a>
+<a class="related-card" href="../calculators/prorated-salary.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">중도입사·퇴사 일할계산기</span><span class="r-sub">2027 급여·세금</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+    <p class="footer-app">홈 화면에 앱처럼 추가하기 — 브라우저 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script src="/assets/mini-calc.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+  function nf(x) { return x % 1 === 0 ? String(x) : x.toFixed(1); }
+  function syncWageMode() {
+    var m = $('ot-wage-mode').value;
+    $('field-ot-monthly').hidden = m === 'hourly';
+    $('field-ot-hourly').hidden = m !== 'hourly';
+  }
+  function calc() {
+    var mode = $('ot-wage-mode').value;
+    var monthly = QQ.val('ot-monthly');
+    var hourly = mode === 'hourly' ? QQ.val('ot-hourly') : monthly / 209;
+    var size = QQ.radio('ot-size') !== 'no';
+    var ext = QQ.val('ot-ext'), night = QQ.val('ot-night'), h8 = QQ.val('ot-hol8'), hov = QQ.val('ot-holover');
+    var extPay = Math.round(hourly * ext * (size ? 1.5 : 1.0));
+    var nightPay = size ? Math.round(hourly * night * 0.5) : 0;
+    var holPay = Math.round(hourly * (size ? (h8 * 1.5 + hov * 2.0) : (h8 + hov)));
+    var total = extPay + nightPay + holPay;
+    QQ.text('res-total', QQ.krw(total));
+    QQ.text('res-verdict', (size ? '5인 이상 사업장 — 가산수당 적용' : '5인 미만 사업장 — 가산 미적용(1.0배)') + ' · 적용 시급 ' + QQ.krw(Math.round(hourly)));
+    QQ.text('res-ext', QQ.krw(extPay));
+    QQ.text('res-night', size ? QQ.krw(nightPay) : '0원 (가산 없음)');
+    QQ.text('res-hol', QQ.krw(holPay));
+    QQ.text('res-hourly', QQ.krw(Math.round(hourly)));
+    QQ.text('res-hourly-sub', mode === 'hourly' ? '시급 직접 입력' : '월 통상임금 ÷ 209');
+    QQ.text('t-monthly', mode === 'hourly' ? '—' : QQ.krw(monthly));
+    QQ.text('t-hourly', QQ.krw(Math.round(hourly)));
+    QQ.text('t-ext', nf(ext) + '시간 × ' + (size ? '1.5' : '1.0') + '배');
+    QQ.text('t-extpay', QQ.krw(extPay));
+    QQ.text('t-night', nf(night) + '시간 × ' + (size ? '0.5' : '0') + '배');
+    QQ.text('t-nightpay', QQ.krw(nightPay));
+    QQ.text('t-hol', '8시간 이내 ' + nf(h8) + '시간 · 초과 ' + nf(hov) + '시간');
+    QQ.text('t-holpay', QQ.krw(holPay));
+    QQ.text('t-total', QQ.krw(total));
+    window.__OVERTIME_RESULT__ = {
+      hourly: hourly, size: size, ext: ext, night: night, h8: h8, hov: hov,
+      extPay: extPay, nightPay: nightPay, holPay: holPay, total: total
+    };
+  }
+
+  function summary() {
+    if (!window.__OVERTIME_RESULT__) calc();
+    var r = window.__OVERTIME_RESULT__;
+    return [
+      '[똑딱계산] 연장·야간·휴일수당 계산',
+      (r.size ? '5인 이상 사업장' : '5인 미만 사업장') + ' · 적용 시급 ' + QQ.krw(Math.round(r.hourly)),
+      '연장 ' + QQ.krw(r.extPay) + ' · 야간 ' + QQ.krw(r.nightPay) + ' · 휴일 ' + QQ.krw(r.holPay),
+      '총 예상 수당 ' + QQ.krw(r.total),
+      '※ 참고용 추정치 · 기준일 2026-12-22'
+    ].join('\n');
+  }
+
+  QQ.initKrwInputs();
+  QQ.initCopy(summary);
+  QQ.bind(calc);
+  var wm = $('ot-wage-mode');
+  if (wm) wm.addEventListener('change', function () { syncWageMode(); calc(); });
+  syncWageMode();
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>중도입사·퇴사 일할계산기 (역일수·평일·30일 기준·실수령 어림) | 똑딱계산</title>
+<meta name="description" content="월 급여와 입사일·퇴사일을 입력하면 해당 월 일수에 따른 일할 세전 급여를 역일수·소정근로일·30일 기준으로 비교하고 4대보험·소득세 공제 어림 실수령액을 계산합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://calcddok.com/calculators/prorated-salary.html">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="중도입사·퇴사 일할계산기 (역일수·평일·30일 기준·실수령 어림) | 똑딱계산">
+<meta property="og:description" content="월 급여와 입사일·퇴사일을 입력하면 해당 월 일수에 따른 일할 세전 급여를 역일수·소정근로일·30일 기준으로 비교하고 4대보험·소득세 공제 어림 실수령액을 계산합니다.">
+<meta property="og:url" content="https://calcddok.com/calculators/prorated-salary.html">
+<meta property="og:image" content="https://calcddok.com/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="중도입사·퇴사 일할계산기 (역일수·평일·30일 기준·실수령 어림) | 똑딱계산">
+<meta name="twitter:description" content="월 급여와 입사일·퇴사일을 입력하면 해당 월 일수에 따른 일할 세전 급여를 역일수·소정근로일·30일 기준으로 비교하고 4대보험·소득세 공제 어림 실수령액을 계산합니다.">
+<meta name="twitter:image" content="https://calcddok.com/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"중도입사·퇴사 일할계산은 어떤 방식이 기준인가요?","acceptedAnswer":{"@type":"Answer","text":"근로기준법에 하나로 정해진 방식은 없고 취업규칙·근로계약 또는 회사 급여 규정에 따릅니다. 별도 규정이 없으면 해당 월 총일수로 나누는 역일수 기준이 일반적이며, 30일 기준이나 소정근로일 기준을 쓰는 회사도 있습니다."}},{"@type":"Question","name":"재직일수에 입사일과 퇴사일이 포함되나요?","acceptedAnswer":{"@type":"Answer","text":"네. 중도입사는 입사일부터 그 달 말일까지(총일수 − 입사일 + 1), 중도퇴사는 1일부터 퇴사일까지(퇴사일)를 근무일수로 셉니다."}},{"@type":"Question","name":"4대보험과 소득세 공제는 얼마나 되나요?","acceptedAnswer":{"@type":"Answer","text":"2026년 근로자 부담 요율은 국민연금 4.75%, 건강보험 3.595%, 장기요양 0.4724%, 고용보험 0.9%로 합계 약 9.7674%입니다. 소득세는 부양가족·세액공제에 따라 크게 달라지므로 이 계산기의 값은 어림값으로만 참고하세요."}},{"@type":"Question","name":"31일 월에 30일 기준으로 계산하면 월급보다 많아지나요?","acceptedAnswer":{"@type":"Answer","text":"재직일수가 31일인 달은 30일 기준으로 계산하면 월급의 103.3%가 됩니다. 이를 막기 위해 월급을 상한으로 두는 회사도 있으니 사내 규정을 확인해야 합니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"중도입사·퇴사 일할계산기 | 똑딱계산","url":"https://calcddok.com/calculators/prorated-salary.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"2027 급여·세금","item":"https://calcddok.com/index.html#payroll"},{"@type":"ListItem","position":3,"name":"중도입사·퇴사 일할계산기","item":"https://calcddok.com/calculators/prorated-salary.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../index.html#accounting">회계·분개</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#payroll">2027 급여·세금</a><span aria-hidden="true">›</span><span aria-current="page">중도입사·퇴사 일할계산기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">2027 급여·세금</span>
+    <h1>중도입사·퇴사 일할계산기</h1>
+    <p class="lead">월 급여와 입사일 또는 퇴사일을 입력하면 그 달의 일수(28~31일)로 나눈 일할 급여를 계산합니다. 역일수·소정근로일(평일)·30일 기준을 나란히 비교하고 예상 실수령액도 어림해 줍니다.</p>
+    <div class="badges"><span class="pill pill-privacy">입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">2027 급여·세금</span></div>
+  </section>
+
+
+  <section class="calc-card" id="calculator" aria-label="계산기">
+    <div class="calc-head">
+      <h2>조건 입력 · 결과</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div class="field-grid">
+    <div class="field">
+      <label for="pr-salary">월 급여 (세전)</label>
+      <div class="input-wrap"><input id="pr-salary" class="js-krw" type="text" inputmode="numeric" value="3,000,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="pr-month">해당 월 <span class="hint">(총 일수 28~31일 자동)</span></label>
+      <input id="pr-month" type="month" value="2026-12">
+    </div>
+    <div class="field">
+      <span class="field-label">재직 구분</span>
+      <div class="seg" role="radiogroup" aria-label="중도입사·중도퇴사 구분">
+        <label class="seg-item"><input type="radio" name="pr-type" value="join"><span>중도입사</span></label>
+        <label class="seg-item"><input type="radio" name="pr-type" value="leave" checked><span>중도퇴사</span></label>
+      </div>
+    </div>
+    <div class="field">
+      <label for="pr-date">입사일 또는 퇴사일 <span class="hint">(해당 월의 날짜)</span></label>
+      <input id="pr-date" type="date" value="2026-12-15">
+    </div>
+    <div class="field">
+      <label for="pr-method">계산 방식</label>
+      <select id="pr-method">
+        <option value="calendar" selected>역일수 기준 (기본)</option>
+        <option value="weekday">소정근로일(평일) 기준</option>
+        <option value="day30">30일 기준</option>
+      </select>
+    </div>
+  </div>
+  <label class="checkbox-row" style="margin-top:12px"><input type="checkbox" id="pr-deduct" checked><span>4대보험·소득세 공제 어림값 표시 (2026년 요율 · 본인 기본공제만 반영)</span></label>
+</form>
+
+<div class="result-panel" aria-live="polite">
+  <p class="result-label" id="res-pr-type">일할 세전 급여 (역일수 기준)</p>
+  <div class="result-main" id="res-prorated">—</div>
+  <p class="result-note" id="res-verdict">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">재직일수</span><span class="stat-value" id="res-days">—</span><span class="stat-sub" id="res-days-sub">—</span></div>
+    <div class="stat"><span class="stat-label">4대보험 (근로자)</span><span class="stat-value" id="res-ins">—</span><span class="stat-sub">2026년 요율</span></div>
+    <div class="stat"><span class="stat-label">소득세·지방소득세</span><span class="stat-value" id="res-tax">—</span><span class="stat-sub">어림 추정</span></div>
+    <div class="stat is-accent"><span class="stat-label">예상 실수령액</span><span class="stat-value" id="res-net">—</span><span class="stat-sub">세전 − 4대보험 − 세금</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:460px">
+      <thead><tr><th>계산 방식</th><th class="num">재직 비율</th><th class="num">세전 급여</th><th class="num">역일수 대비</th></tr></thead>
+      <tbody>
+        <tr><td>역일수 기준 (기본)</td><td class="num" id="c-cal-ratio">—</td><td class="num" id="c-cal-pay">—</td><td class="num" id="c-cal-diff">—</td></tr>
+        <tr><td>소정근로일(평일) 기준</td><td class="num" id="c-week-ratio">—</td><td class="num" id="c-week-pay">—</td><td class="num" id="c-week-diff">—</td></tr>
+        <tr><td>30일 기준</td><td class="num" id="c-day30-ratio">—</td><td class="num" id="c-day30-pay">—</td><td class="num" id="c-day30-diff">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="table-wrap" style="margin-top:14px" id="deduct-detail">
+    <table class="data-table" style="min-width:420px">
+      <thead><tr><th>공제 항목 (어림)</th><th class="num">금액</th></tr></thead>
+      <tbody>
+        <tr><td>국민연금 (4.75%)</td><td class="num" id="b-np">—</td></tr>
+        <tr><td>건강보험 (3.595%)</td><td class="num" id="b-hi">—</td></tr>
+        <tr><td>장기요양 (건강보험료의 13.14%)</td><td class="num" id="b-ltc">—</td></tr>
+        <tr><td>고용보험 (0.9%)</td><td class="num" id="b-ei">—</td></tr>
+        <tr><td>4대보험 합계</td><td class="num" id="b-ins">—</td></tr>
+        <tr><td>소득세 + 지방소득세</td><td class="num" id="b-tax">—</td></tr>
+        <tr class="is-total"><td>= 예상 실수령액</td><td class="num" id="b-net">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">결과 복사</button>
+      <span class="copy-hint">참고용 추정치입니다 · 복사한 내용에는 기준일이 함께 담깁니다</span>
+    </div>
+  </section>
+
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <details class="panel ref-fold" id="example">
+      <summary><span class="ref-head"><span class="ref-title">계산 예시</span><span class="ref-desc">기본값 기준 계산 흐름과 경계 사례</span></span></summary>
+      <div class="ref-body">
+<p>월 급여 <strong>3,000,000원</strong>, 2026년 12월(31일), 12월 15일 퇴사 기준입니다.</p>
+<div class="example-box">
+  <div class="example-steps">
+    <span>① 재직일수 = 1일 ~ 15일 = <strong>15일</strong> (12월은 31일)</span>
+    <span>② 역일수 기준: 3,000,000원 × 15 ÷ 31 = <strong>1,451,613원</strong></span>
+    <span>③ 30일 기준: 3,000,000원 × 15 ÷ 30 = <strong>1,500,000원</strong> (역일수 기준보다 48,387원 많음)</span>
+    <span>④ 4대보험 약 141,040원 + 소득세 약 8,020원 공제 시 예상 실수령액은 약 <strong>1,302,553원</strong>입니다.</span>
+  </div>
+</div>
+<p class="table-caption">12월 15일 입사라면 15일 ~ 31일로 재직일수 17일이 되어 3,000,000원 × 17 ÷ 31 = 1,645,161원입니다. 2027년 2월(28일) 15일 입사라면 재직일수 14일로 3,000,000원 × 14 ÷ 28 = 1,500,000원입니다.</p>
+      </div>
+    </details>
+
+    <details class="panel ref-fold" id="criteria">
+      <summary><span class="ref-head"><span class="ref-title">계산식 &amp; 적용 기준</span><span class="ref-desc">2026~2027년 현행 요율·한도와 근거 법령</span></span></summary>
+      <div class="ref-body">
+<h3>세 가지 일할계산 방식</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:520px">
+    <thead><tr><th>방식</th><th>계산식</th><th class="wrap">특징</th></tr></thead>
+    <tbody>
+      <tr><td>역일수 기준 (기본)</td><td>월 급여 × 재직일수 ÷ 해당 월 총일수(28~31)</td><td class="wrap">가장 일반적인 방식. 입사일·퇴사일 모두 그날을 포함해 계산</td></tr>
+      <tr><td>소정근로일(평일) 기준</td><td>월 급여 × 재직 평일수 ÷ 해당 월 평일수</td><td class="wrap">주 5일 근무 가정 · 공휴일은 반영하지 않음</td></tr>
+      <tr><td>30일 기준</td><td>월 급여 × 재직일수 ÷ 30</td><td class="wrap">관행 방식. 31일 월에는 월급을 넘을 수 있어 상한을 두는 사업장도 있음</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="table-caption">중도입사 재직일수 = 해당 월 총일수 − 입사일 + 1 (입사일 포함), 중도퇴사 재직일수 = 퇴사일 (1일부터 퇴사일까지 포함). 어떤 방식을 쓰는지는 취업규칙·근로계약 또는 회사 급여 규정에 따르며, 규정이 없으면 역일수 기준이 일반적입니다.</p>
+
+<h3>계산식 · 공제 어림</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>일할 세전 급여 = 월 급여 × (재직일수 ÷ 해당 월 총일수) · 결과는 원 단위 반올림</span>
+    <span>4대보험(근로자, 2026년): 국민연금 4.75% + 건강보험 3.595% + 장기요양 0.4724% + 고용보험 0.9% (각 10원 미만 절사)</span>
+    <span>소득세: 연 환산 급여로 근로소득공제·본인 기본공제(150만원)만 반영한 과세표준 → 세율 구간 → 근로소득세액공제(55%, 한도 74만원)와 표준세액공제(13만원) 차감 → 지방소득세 10% → 12개월로 나눠 추정</span>
+    <span>예상 실수령액 = 일할 세전 급여 − 4대보험 − 소득세(지방소득세 포함)</span>
+  </div>
+</div>
+<div class="note-warn"><strong>꼭 확인하세요.</strong> ① 4대보험·소득세는 위 간이 계산식으로 만든 <strong>어림값</strong>입니다. 실제 공제액은 부양가족 수, 비과세 항목, 건강보험 정산, 전년도 보수월액, 각종 세액공제 등에 따라 달라집니다. ② 4대보험은 실제로는 해당 월 보수월액을 기준으로 부과되며, 중도입사·퇴사 월에도 월 단위로 부과되는 경우가 많으므로 첫 달·마지막 달 공제액이 일할 급여에 비례하지 않을 수 있습니다. ③ 31일 월의 30일 기준 계산은 월급보다 커질 수 있으므로 사내 규정의 상한 여부를 확인하세요. ④ 소정근로일 기준은 공휴일·회사 휴무일을 반영하지 않은 평일 기준입니다.</div>
+<p class="table-caption">근거: 근로기준법 제43조(임금 지급), 2026년 4대보험 요율(국민연금 4.75%, 건강보험 7.19%, 장기요양 0.9448%, 고용보험 0.9%), 소득세법 제55조(세율)·제47조(근로소득공제).</p>
+      </div>
+    </details>
+
+    <details class="panel tips-panel ref-fold" id="tips" aria-labelledby="tips-title">
+      <summary><span class="ref-head"><span class="ref-title" id="tips-title">실전 활용 팁 · 자주 틀리는 포인트</span><span class="ref-desc">실무에서 순서와 경계를 헷갈리기 쉬운 3가지</span></span></summary>
+      <div class="ref-body">
+      <ul class="tip-list">
+<li class="tip-item"><strong class="tip-title">중도입사·퇴사일 모두 '당일'을 포함한다</strong><span class="tip-body">일할계산에서 재직일수는 입사일과 퇴사일을 모두 근무한 날로 보고 그날을 포함해 셉니다. 예를 들어 12월 15일 퇴사라면 15일까지 근무한 15일, 12월 15일 입사라면 15일부터 31일까지 17일입니다. 같은 15일이라도 입사와 퇴사에 따라 재직일수가 2일 차이 납니다.</span></li>
+<li class="tip-item"><strong class="tip-title">방식에 따라 30일 기준이 더 유리할 수도 있다</strong><span class="tip-body">역일수 기준은 그 달의 일수(28~31일)로 나누고 30일 기준은 항상 30으로 나눕니다. 그래서 31일 월에는 30일 기준이, 28일인 2월에는 역일수 기준이 더 큽니다. 회사가 어떤 방식을 적용하는지 취업규칙을 확인하고, 규정이 없다면 근로자에게 유리한 방식을 주장할 근거가 될 수 있습니다.</span></li>
+<li class="tip-item"><strong class="tip-title">4대보험·소득세는 일할 급여에 비례하지 않는다</strong><span class="tip-body">4대보험은 실제로 월 보수월액을 기준으로 부과되어 첫 달이나 마지막 달에도 한 달치가 그대로 나오는 경우가 많고, 소득세도 간이세액표에 따라 매월 일정액이 원천징수됩니다. 이 계산기의 4대보험·소득세는 일할 급여에 비례시킨 어림값이므로 실제 급여명세서와 차이가 날 수 있습니다.</span></li>
+      </ul>
+      </div>
+    </details>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item" open><summary>Q. 중도입사·퇴사 일할계산은 어떤 방식이 기준인가요?</summary><div class="faq-a"><p>근로기준법에 하나로 정해진 방식은 없고 취업규칙·근로계약 또는 회사 급여 규정에 따릅니다. 별도 규정이 없으면 해당 월 총일수로 나누는 역일수 기준이 일반적이며, 30일 기준이나 소정근로일 기준을 쓰는 회사도 있습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 재직일수에 입사일과 퇴사일이 포함되나요?</summary><div class="faq-a"><p>네. 중도입사는 입사일부터 그 달 말일까지(총일수 − 입사일 + 1), 중도퇴사는 1일부터 퇴사일까지(퇴사일)를 근무일수로 셉니다.</p></div></details>
+<details class="faq-item"><summary>Q. 4대보험과 소득세 공제는 얼마나 되나요?</summary><div class="faq-a"><p>2026년 근로자 부담 요율은 국민연금 4.75%, 건강보험 3.595%, 장기요양 0.4724%, 고용보험 0.9%로 합계 약 9.7674%입니다. 소득세는 부양가족·세액공제에 따라 크게 달라지므로 이 계산기의 값은 어림값으로만 참고하세요.</p></div></details>
+<details class="faq-item"><summary>Q. 31일 월에 30일 기준으로 계산하면 월급보다 많아지나요?</summary><div class="faq-a"><p>재직일수가 31일인 달은 30일 기준으로 계산하면 월급의 103.3%가 됩니다. 이를 막기 위해 월급을 상한으로 두는 회사도 있으니 사내 규정을 확인해야 합니다.</p></div></details>
+      </div>
+      <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 부과·정산·지급 금액은 개별 계약, 고시 시점, 신고 내용에 따라 달라질 수 있습니다. 세금·법률 판단이 필요할 때는 세무사·노무사·해당 기관에 확인하세요.</p>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 계산기</h2>
+<div class="related-grid">
+<a class="related-card" href="../calculators/four-insurance.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">4대보험 2026 vs 2027</span><span class="r-sub">2027 급여·세금</span></span></a>
+<a class="related-card" href="../calculators/min-wage-2027.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">2027 최저시급 월급·연봉</span><span class="r-sub">2027 급여·세금</span></span></a>
+<a class="related-card" href="../calculators/annual-leave-allowance.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">연차·연차수당 계산기</span><span class="r-sub">2027 급여·세금</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+    <p class="footer-app">홈 화면에 앱처럼 추가하기 — 브라우저 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script src="/assets/mini-calc.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+  function floor10(x) { return Math.floor(x / 10 + 1e-9) * 10; }
+  function earnedDeduction(g) {
+    if (g <= 5000000) return g * 0.7;
+    if (g <= 15000000) return 3500000 + (g - 5000000) * 0.4;
+    if (g <= 45000000) return 7500000 + (g - 15000000) * 0.15;
+    if (g <= 100000000) return 12000000 + (g - 45000000) * 0.05;
+    return Math.min(20000000, 14750000 + (g - 100000000) * 0.02);
+  }
+  function incomeTaxAnnual(annual) {
+    var taxable = Math.max(0, annual - earnedDeduction(annual) - 1500000);
+    var tax;
+    if (taxable <= 14000000) tax = taxable * 0.06;
+    else if (taxable <= 50000000) tax = taxable * 0.15 - 1260000;
+    else if (taxable <= 88000000) tax = taxable * 0.24 - 5760000;
+    else if (taxable <= 150000000) tax = taxable * 0.35 - 15440000;
+    else if (taxable <= 300000000) tax = taxable * 0.38 - 19940000;
+    else if (taxable <= 500000000) tax = taxable * 0.40 - 25940000;
+    else if (taxable <= 1000000000) tax = taxable * 0.42 - 35940000;
+    else tax = taxable * 0.45 - 65940000;
+    tax = Math.max(0, tax);
+    var credit = Math.min(tax * 0.55, 740000) + 130000;
+    var income = Math.max(0, tax - credit);
+    return income * 1.1;
+  }
+  var METHOD_LABEL = { calendar: '역일수 기준', weekday: '소정근로일(평일) 기준', day30: '30일 기준' };
+  function calc() {
+    var salary = QQ.val('pr-salary');
+    var mv = $('pr-month').value || '2026-12';
+    var p = mv.split('-');
+    var y = Number(p[0]) || 2026, m = Number(p[1]) || 12;
+    var totalDays = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    var dv = $('pr-date').value || '';
+    var day = 1;
+    if (dv) { var dp = dv.split('-'); day = Number(dp[2]) || 1; }
+    if (day < 1) day = 1;
+    if (day > totalDays) day = totalDays;
+    var type = QQ.radio('pr-type') === 'join' ? 'join' : 'leave';
+    var worked = type === 'join' ? (totalDays - day + 1) : day;
+    var wdTotal = 0, wdWorked = 0;
+    for (var dd = 1; dd <= totalDays; dd++) {
+      var dow = new Date(Date.UTC(y, m - 1, dd)).getUTCDay();
+      if (dow >= 1 && dow <= 5) {
+        wdTotal++;
+        var inRange = type === 'join' ? (dd >= day) : (dd <= day);
+        if (inRange) wdWorked++;
+      }
+    }
+    var calPay = salary * worked / totalDays;
+    var weekPay = wdTotal > 0 ? salary * wdWorked / wdTotal : 0;
+    var day30Pay = salary * worked / 30;
+    var method = $('pr-method').value;
+    var pay = method === 'weekday' ? weekPay : (method === 'day30' ? day30Pay : calPay);
+    var payR = Math.round(pay);
+
+    var showDeduct = QQ.checked('pr-deduct');
+    var np = floor10(payR * 0.0475);
+    var hi = floor10(payR * 0.0719 / 2);
+    var ltc = floor10(hi * 0.9448 / 7.19);
+    var ei = floor10(payR * 0.009);
+    var ins = np + hi + ltc + ei;
+    var annualTax = incomeTaxAnnual(payR * 12);
+    var tax = floor10(annualTax / 12);
+    var net = payR - ins - tax;
+
+    QQ.text('res-pr-type', '일할 세전 급여 (' + METHOD_LABEL[method] + ')');
+    QQ.text('res-prorated', QQ.krw(payR));
+    QQ.text('res-verdict', METHOD_LABEL[method] + ' · ' + (type === 'join' ? '중도입사' : '중도퇴사') + ' · 재직 ' + worked + '일 / ' + totalDays + '일 (' + (worked / totalDays * 100).toFixed(1) + '%)');
+    QQ.text('res-days', worked + '일');
+    QQ.text('res-days-sub', totalDays + '일 중' + (type === 'join' ? ' (입사일 포함)' : ' (퇴사일 포함)'));
+    QQ.text('res-ins', showDeduct ? QQ.krw(ins) : '—');
+    QQ.text('res-tax', showDeduct ? QQ.krw(tax) : '—');
+    QQ.text('res-net', showDeduct ? QQ.krw(net) : '—');
+
+    QQ.text('c-cal-ratio', (worked / totalDays * 100).toFixed(1) + '%');
+    QQ.text('c-cal-pay', QQ.krw(Math.round(calPay)));
+    QQ.text('c-week-ratio', (wdTotal > 0 ? (wdWorked / wdTotal * 100).toFixed(1) : '0.0') + '%');
+    QQ.text('c-week-pay', QQ.krw(Math.round(weekPay)) + ' (' + wdWorked + '/' + wdTotal + '일)');
+    QQ.text('c-day30-ratio', (worked / 30 * 100).toFixed(1) + '%');
+    QQ.text('c-day30-pay', QQ.krw(Math.round(day30Pay)));
+    var calR = Math.round(calPay);
+    QQ.text('c-cal-diff', '기준');
+    QQ.text('c-week-diff', (Math.round(weekPay) - calR >= 0 ? '+' : '') + QQ.fmt(Math.round(weekPay) - calR) + '원');
+    QQ.text('c-day30-diff', (Math.round(day30Pay) - calR >= 0 ? '+' : '') + QQ.fmt(Math.round(day30Pay) - calR) + '원');
+
+    QQ.text('b-np', QQ.krw(np));
+    QQ.text('b-hi', QQ.krw(hi));
+    QQ.text('b-ltc', QQ.krw(ltc));
+    QQ.text('b-ei', QQ.krw(ei));
+    QQ.text('b-ins', QQ.krw(ins));
+    QQ.text('b-tax', QQ.krw(tax));
+    QQ.text('b-net', QQ.krw(net));
+    $('deduct-detail').hidden = !showDeduct;
+
+    window.__PRORATED_RESULT__ = {
+      salary: salary, totalDays: totalDays, day: day, type: type, worked: worked,
+      wdTotal: wdTotal, wdWorked: wdWorked, method: method,
+      calPay: calR, weekPay: Math.round(weekPay), day30Pay: Math.round(day30Pay), pay: payR,
+      ins: ins, tax: tax, net: net, deductible: showDeduct
+    };
+  }
+
+  function summary() {
+    if (!window.__PRORATED_RESULT__) calc();
+    var r = window.__PRORATED_RESULT__;
+    return [
+      '[똑딱계산] 중도입사·퇴사 일할계산',
+      r.totalDays + '일 중 재직 ' + r.worked + '일 (' + METHOD_LABEL[r.method] + ') · 세전 일할 급여 ' + QQ.krw(r.pay),
+      '4대보험 어림 ' + QQ.krw(r.ins) + ' · 소득세 어림 ' + QQ.krw(r.tax) + ' → 예상 실수령 ' + QQ.krw(r.net),
+      '※ 참고용 추정치 · 기준일 2026-12-22'
+    ].join('\n');
+  }
+
+  QQ.initKrwInputs();
+  QQ.initCopy(summary);
+  QQ.bind(calc);
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+}
+</script>
+</body>
+</html>

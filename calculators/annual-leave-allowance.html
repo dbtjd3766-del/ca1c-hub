@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연차·연차수당 계산기 (1년 미만 월차·3년 이상 가산·통상임금) | 똑딱계산</title>
+<meta name="description" content="입사일과 기준일을 입력하면 1년 미만 월차, 1년 이상 15일, 3년 이상 가산 연차(최대 25일)와 잔여 연차수당을 입사일·회계연도 기준으로 계산합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://calcddok.com/calculators/annual-leave-allowance.html">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="연차·연차수당 계산기 (1년 미만 월차·3년 이상 가산·통상임금) | 똑딱계산">
+<meta property="og:description" content="입사일과 기준일을 입력하면 1년 미만 월차, 1년 이상 15일, 3년 이상 가산 연차(최대 25일)와 잔여 연차수당을 입사일·회계연도 기준으로 계산합니다.">
+<meta property="og:url" content="https://calcddok.com/calculators/annual-leave-allowance.html">
+<meta property="og:image" content="https://calcddok.com/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="연차·연차수당 계산기 (1년 미만 월차·3년 이상 가산·통상임금) | 똑딱계산">
+<meta name="twitter:description" content="입사일과 기준일을 입력하면 1년 미만 월차, 1년 이상 15일, 3년 이상 가산 연차(최대 25일)와 잔여 연차수당을 입사일·회계연도 기준으로 계산합니다.">
+<meta name="twitter:image" content="https://calcddok.com/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"연차는 언제 발생하고 언제 소멸하나요?","acceptedAnswer":{"@type":"Answer","text":"1년간 80% 이상 출근한 근로자에게 1년이 지난 다음 날 15일이 발생하며, 1년간 사용하지 않으면 원칙적으로 소멸합니다. 1년 미만 근로자의 월차는 최초 1년의 근로가 끝날 때까지 사용해야 합니다."}},{"@type":"Question","name":"1년 미만인데 연차가 며칠 발생하나요?","acceptedAnswer":{"@type":"Answer","text":"1개월을 개근할 때마다 1일씩 발생하며 최대 11일입니다. 예를 들어 3월 1일 입사해 12월 22일 기준이면 9개월을 개근해 9일이 부여됩니다."}},{"@type":"Question","name":"회계연도 기준과 입사일 기준은 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"입사일 기준은 근로기준법의 원칙으로 입사일부터 1년 단위로 연차를 계산합니다. 회계연도 기준은 1월 1일에 일괄 부여하는 편의 방식으로, 입사 첫해에는 재직일수에 비례한 연차를 부여하고 퇴직 시 부족분을 정산해야 합니다."}},{"@type":"Question","name":"미사용 연차수당은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"미사용 연차 일수 × 1일 통상임금(통상시급 × 1일 소정근로시간)으로 계산합니다. 월급제라면 통상시급을 월 통상임금 ÷ 209시간으로 계산하고, 퇴직 시에는 퇴직일로부터 14일 이내에 지급해야 합니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"연차·연차수당 계산기 | 똑딱계산","url":"https://calcddok.com/calculators/annual-leave-allowance.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"2027 급여·세금","item":"https://calcddok.com/index.html#payroll"},{"@type":"ListItem","position":3,"name":"연차·연차수당 계산기","item":"https://calcddok.com/calculators/annual-leave-allowance.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../index.html#accounting">회계·분개</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#payroll">2027 급여·세금</a><span aria-hidden="true">›</span><span aria-current="page">연차·연차수당 계산기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">2027 급여·세금</span>
+    <h1>연차·연차수당 계산기</h1>
+    <p class="lead">입사일과 기준일(퇴사일·오늘)을 입력하면 근속연수에 따른 연차 발생 일수, 잔여 연차, 미사용 연차수당을 계산합니다. 입사일 기준이 원칙이며 회계연도 기준도 참고로 비교할 수 있습니다.</p>
+    <div class="badges"><span class="pill pill-privacy">입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">2027 급여·세금</span></div>
+  </section>
+
+
+  <section class="calc-card" id="calculator" aria-label="계산기">
+    <div class="calc-head">
+      <h2>조건 입력 · 결과</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div class="field-grid">
+    <div class="field">
+      <label for="al-start">입사일</label>
+      <input id="al-start" type="date" value="2023-01-01">
+    </div>
+    <div class="field">
+      <label for="al-end">기준일 <span class="hint">(퇴사일 또는 오늘)</span></label>
+      <input id="al-end" type="date" value="2026-12-22">
+    </div>
+    <div class="field">
+      <span class="field-label">계산 기준</span>
+      <div class="seg" role="radiogroup" aria-label="연차 계산 기준">
+        <label class="seg-item"><input type="radio" name="al-mode" value="hire" checked><span>입사일 기준</span></label>
+        <label class="seg-item"><input type="radio" name="al-mode" value="fiscal"><span>회계연도 기준</span></label>
+      </div>
+    </div>
+    <div class="field">
+      <label for="al-wage-mode">임금 입력 방식</label>
+      <select id="al-wage-mode">
+        <option value="monthly" selected>월 통상임금으로 계산 (÷ 209 × 8)</option>
+        <option value="hourly">통상시급을 직접 입력</option>
+      </select>
+    </div>
+    <div class="field" id="field-al-monthly">
+      <label for="al-monthly">월 통상임금</label>
+      <div class="input-wrap"><input id="al-monthly" class="js-krw" type="text" inputmode="numeric" value="3,000,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field" id="field-al-hourly" hidden>
+      <label for="al-hourly">통상시급</label>
+      <div class="input-wrap"><input id="al-hourly" class="js-krw" type="text" inputmode="numeric" value="15,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="al-hours">1일 소정근로시간</label>
+      <div class="input-wrap"><input id="al-hours" type="number" inputmode="numeric" min="1" max="12" step="1" value="8"><span class="unit">시간</span></div>
+    </div>
+    <div class="field">
+      <label for="al-used">이미 사용한 연차 일수</label>
+      <div class="input-wrap"><input id="al-used" type="number" inputmode="decimal" min="0" step="0.5" value="0"><span class="unit">일</span></div>
+    </div>
+  </div>
+</form>
+
+<div class="result-panel" aria-live="polite">
+  <p class="result-label">미사용 연차수당 (예상)</p>
+  <div class="result-main" id="res-allowance">—</div>
+  <p class="result-note" id="res-verdict">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">부여 연차</span><span class="stat-value" id="res-ent">—</span></div>
+    <div class="stat"><span class="stat-label">사용 연차</span><span class="stat-value" id="res-used">—</span></div>
+    <div class="stat"><span class="stat-label">잔여 연차</span><span class="stat-value" id="res-left">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">1일 통상임금</span><span class="stat-value" id="res-daily">—</span><span class="stat-sub">시급 × 1일 소정근로시간</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:420px">
+      <thead><tr><th>계산 항목</th><th class="num">값</th></tr></thead>
+      <tbody>
+        <tr><td>근속기간 (입사일 ~ 기준일)</td><td class="num" id="t-service">—</td></tr>
+        <tr><td>만 근속연수</td><td class="num" id="t-fy">—</td></tr>
+        <tr><td>부여 연차</td><td class="num" id="t-ent">—</td></tr>
+        <tr><td>이미 사용한 연차</td><td class="num" id="t-used">—</td></tr>
+        <tr><td>잔여 연차</td><td class="num" id="t-left">—</td></tr>
+        <tr><td>통상시급</td><td class="num" id="t-hourly">—</td></tr>
+        <tr><td>1일 통상임금 = 통상시급 × 1일 소정근로시간</td><td class="num" id="t-daily">—</td></tr>
+        <tr class="is-total"><td>= 연차수당 = 1일 통상임금 × 잔여 연차</td><td class="num" id="t-amount">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">결과 복사</button>
+      <span class="copy-hint">참고용 추정치입니다 · 복사한 내용에는 기준일이 함께 담깁니다</span>
+    </div>
+  </section>
+
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <details class="panel ref-fold" id="example">
+      <summary><span class="ref-head"><span class="ref-title">계산 예시</span><span class="ref-desc">기본값 기준 계산 흐름과 경계 사례</span></span></summary>
+      <div class="ref-body">
+<p>2023년 1월 1일 입사, 2026년 12월 22일 기준, 월 통상임금 3,000,000원, 1일 소정근로시간 8시간, 사용 연차 0일, 입사일 기준입니다.</p>
+<div class="example-box">
+  <div class="example-steps">
+    <span>① 만 근속연수 3년 → 1년 이상 15일 + 3년 이상 매 2년마다 1일 가산 = <strong>16일</strong></span>
+    <span>② 통상시급 = 3,000,000원 ÷ 209시간 = 14,354원 · 1일 통상임금 = 14,354원 × 8시간 = <strong>114,833원</strong></span>
+    <span>③ 잔여 연차 16일 × 114,833원 = <strong>1,837,321원</strong></span>
+    <span>④ 2026년 3월 1일 입사·2026년 12월 22일 기준이면 1년 미만 월차 9일(1개월 개근마다 1일)이 부여됩니다.</span>
+  </div>
+</div>
+<p class="table-caption">회계연도 기준으로 2022년 5월 10일 입사하면 2023년 1월 1일 비례연차 15일 × 236일 ÷ 365일 = 9.7일이 부여되고, 2026년 1월 1일에는 만 3년 이상이어서 16일이 부여됩니다.</p>
+      </div>
+    </details>
+
+    <details class="panel ref-fold" id="criteria">
+      <summary><span class="ref-head"><span class="ref-title">계산식 &amp; 적용 기준</span><span class="ref-desc">2026~2027년 현행 요율·한도와 근거 법령</span></span></summary>
+      <div class="ref-body">
+<h3>근속연수별 연차 유급휴가 (입사일 기준 · 근로기준법 제60조)</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:400px">
+    <thead><tr><th>계속 근로기간</th><th class="num">연차 일수</th></tr></thead>
+    <tbody>
+      <tr><td>1년 미만</td><td class="num">1개월 개근 시 1일 (최대 11일)</td></tr>
+      <tr><td>1년 이상 2년 미만</td><td class="num">15일</td></tr>
+      <tr><td>2년 이상 3년 미만</td><td class="num">15일</td></tr>
+      <tr><td>3년 이상 4년 미만</td><td class="num">16일</td></tr>
+      <tr><td>5년 이상 6년 미만</td><td class="num">17일</td></tr>
+      <tr><td>7년 이상 8년 미만</td><td class="num">18일</td></tr>
+      <tr><td>9년 이상 10년 미만</td><td class="num">19일</td></tr>
+      <tr><td>21년 이상</td><td class="num">25일 (최대)</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="table-caption">3년 이상 근로자는 최초 1년을 초과하는 계속 근로연수 매 2년마다 1일을 가산하며 총 25일이 한도입니다(근로기준법 제60조 제4항). 1년간 80% 이상 출근한 근로자에게 15일이 주어지고, 출근율이 80% 미만이면 1개월 개근 시 1일이 부여됩니다.</p>
+
+<h3>계산식</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>1년 미만: 연차 = 1개월 개근마다 1일 (최대 11일)</span>
+    <span>1년 이상: 연차 = min(25일, 15일 + 3년 이상일 때 floor((만 근속연수 − 1) ÷ 2)일)</span>
+    <span>회계연도 기준: 입사 첫 해 월차와 별도로 15일 × (입사일~12월 31일 재직일수) ÷ 365일을 1월 1일에 부여(소수 첫째자리)</span>
+    <span>연차수당 = (월 통상임금 ÷ 209 × 1일 소정근로시간) 또는 통상시급 × 1일 소정근로시간 × 잔여 연차 일수</span>
+  </div>
+</div>
+<div class="note-warn"><strong>꼭 확인하세요.</strong> ① 연차 유급휴가는 상시 근로자 5인 이상 사업장과 4주 평균 1주 소정근로시간 15시간 이상 근로자에게 적용됩니다(5인 미만 사업장은 적용 제외). ② 연차는 1년간 사용하지 않으면 원칙적으로 소멸하며, 사용자의 귀책사유로 사용하지 못한 경우 또는 퇴직 시 미사용 연차수당으로 정산합니다. ③ 회계연도 기준으로 부여하더라도 퇴직 시 입사일 기준 법정 일수보다 부족하면 차액을 정산해야 합니다. ④ 통상임금은 기본급과 고정수당을 기준으로 하며 실제 임금 구성에 따라 달라질 수 있습니다.</div>
+<p class="table-caption">근거: 근로기준법 제60조(시행 2026.12.10., 법률 제21784호), 고용노동부 1350 상담 사례(회계연도 기준 부여·정산).</p>
+      </div>
+    </details>
+
+    <details class="panel tips-panel ref-fold" id="tips" aria-labelledby="tips-title">
+      <summary><span class="ref-head"><span class="ref-title" id="tips-title">실전 활용 팁 · 자주 틀리는 포인트</span><span class="ref-desc">실무에서 순서와 경계를 헷갈리기 쉬운 3가지</span></span></summary>
+      <div class="ref-body">
+      <ul class="tip-list">
+<li class="tip-item"><strong class="tip-title">3년차에 16일, 그 뒤로는 2년마다 1일씩</strong><span class="tip-body">연차는 1년·2년차 15일, 3년차 16일, 5년차 17일처럼 3년 이상부터 매 2년마다 1일씩 늘어 최대 25일입니다. '3년마다 1일'이 아니라 '3년 이상에서 매 2년'이므로 입사일 기준 만 근속연수로 계산해야 합니다. 21년차에 25일이 되고 그 뒤로는 늘지 않습니다.</span></li>
+<li class="tip-item"><strong class="tip-title">1년 미만 월차는 11개가 한도</strong><span class="tip-body">1년 미만 근로자는 1개월을 개근할 때마다 1일의 연차가 발생하고 최대 11일입니다. 입사일 기준으로 만 1년이 되는 날 15일이 새로 발생하므로, 첫해 월차 11일과 중복 여부를 다툴 때는 사용 시기와 소멸 시점을 확인해야 합니다. 월차는 최초 1년의 근로가 끝날 때까지 사용하지 않으면 소멸합니다.</span></li>
+<li class="tip-item"><strong class="tip-title">회계연도 기준은 퇴직 시 정산이 핵심</strong><span class="tip-body">회계연도 기준으로 1월 1일에 일괄 부여하면 입사 첫해에는 비례연차(15일 × 재직일수 ÷ 365일)를 줍니다. 이 방식은 편리하지만 퇴직 시점에 입사일 기준 법정 연차보다 적게 받은 부분이 있으면 차액을 연차수당으로 정산해야 합니다. 계산기에서 두 기준을 모두 확인해 보세요.</span></li>
+      </ul>
+      </div>
+    </details>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item" open><summary>Q. 연차는 언제 발생하고 언제 소멸하나요?</summary><div class="faq-a"><p>1년간 80% 이상 출근한 근로자에게 1년이 지난 다음 날 15일이 발생하며, 1년간 사용하지 않으면 원칙적으로 소멸합니다. 1년 미만 근로자의 월차는 최초 1년의 근로가 끝날 때까지 사용해야 합니다.</p></div></details>
+<details class="faq-item"><summary>Q. 1년 미만인데 연차가 며칠 발생하나요?</summary><div class="faq-a"><p>1개월을 개근할 때마다 1일씩 발생하며 최대 11일입니다. 예를 들어 3월 1일 입사해 12월 22일 기준이면 9개월을 개근해 9일이 부여됩니다.</p></div></details>
+<details class="faq-item"><summary>Q. 회계연도 기준과 입사일 기준은 무엇이 다른가요?</summary><div class="faq-a"><p>입사일 기준은 근로기준법의 원칙으로 입사일부터 1년 단위로 연차를 계산합니다. 회계연도 기준은 1월 1일에 일괄 부여하는 편의 방식으로, 입사 첫해에는 재직일수에 비례한 연차를 부여하고 퇴직 시 부족분을 정산해야 합니다.</p></div></details>
+<details class="faq-item"><summary>Q. 미사용 연차수당은 어떻게 계산하나요?</summary><div class="faq-a"><p>미사용 연차 일수 × 1일 통상임금(통상시급 × 1일 소정근로시간)으로 계산합니다. 월급제라면 통상시급을 월 통상임금 ÷ 209시간으로 계산하고, 퇴직 시에는 퇴직일로부터 14일 이내에 지급해야 합니다.</p></div></details>
+      </div>
+      <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 부과·정산·지급 금액은 개별 계약, 고시 시점, 신고 내용에 따라 달라질 수 있습니다. 세금·법률 판단이 필요할 때는 세무사·노무사·해당 기관에 확인하세요.</p>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 계산기</h2>
+<div class="related-grid">
+<a class="related-card" href="../calculators/severance-pay.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">퇴직금 계산기</span><span class="r-sub">2027 급여·세금</span></span></a>
+<a class="related-card" href="../calculators/min-wage-2027.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">2027 최저시급 월급·연봉</span><span class="r-sub">2027 급여·세금</span></span></a>
+<a class="related-card" href="../calculators/weekly-holiday-pay.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">주휴수당 계산기</span><span class="r-sub">2027 급여·세금</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+    <p class="footer-app">홈 화면에 앱처럼 추가하기 — 브라우저 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script src="/assets/mini-calc.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+  function parseDate(v) {
+    if (!v || v.length < 10) return null;
+    var p = v.split('-');
+    var y = Number(p[0]), m = Number(p[1]), d = Number(p[2]);
+    if (!y || !m || !d) return null;
+    return { y: y, m: m, d: d };
+  }
+  function toUTC(d) { return Date.UTC(d.y, d.m - 1, d.d); }
+  function diffDays(a, b) { return Math.round((toUTC(b) - toUTC(a)) / 86400000); }
+  function fullYears(s, e) {
+    var y = e.y - s.y;
+    if (e.m < s.m || (e.m === s.m && e.d < s.d)) y--;
+    return y;
+  }
+  function fullMonths(s, e) {
+    var m = (e.y - s.y) * 12 + (e.m - s.m);
+    if (e.d < s.d) m--;
+    return Math.max(0, m);
+  }
+  function fd(x) { return x % 1 === 0 ? String(x) : x.toFixed(1); }
+  function syncWageMode() {
+    var m = $('al-wage-mode').value;
+    $('field-al-monthly').hidden = m === 'hourly';
+    $('field-al-hourly').hidden = m !== 'hourly';
+  }
+  function calc() {
+    var s = parseDate($('al-start').value), e = parseDate($('al-end').value);
+    var mode = QQ.radio('al-mode') === 'fiscal' ? 'fiscal' : 'hire';
+    var wageMode = $('al-wage-mode').value;
+    var hours = QQ.val('al-hours'); if (hours <= 0) hours = 8;
+    var hourly = wageMode === 'hourly' ? QQ.val('al-hourly') : QQ.val('al-monthly') / 209;
+    var used = QQ.val('al-used'); if (used < 0) used = 0;
+    if (!s || !e || diffDays(s, e) < 0) {
+      QQ.text('res-allowance', '—');
+      QQ.text('res-verdict', '입사일과 기준일을 올바르게 입력하세요 (기준일이 입사일보다 빠를 수 없습니다).');
+      return;
+    }
+    var fy = fullYears(s, e);
+    var serviceDays = diffDays(s, e) + 1;
+    var ent, kindLabel;
+    if (mode === 'hire') {
+      if (fy < 1) { ent = Math.min(11, fullMonths(s, e)); kindLabel = '1년 미만 월차'; }
+      else { ent = Math.min(25, 15 + (fy >= 3 ? Math.floor((fy - 1) / 2) : 0)); kindLabel = '1년 이상 연차'; }
+    } else {
+      if (e.y === s.y) { ent = Math.min(11, fullMonths(s, e)); kindLabel = '입사 첫 해 월차'; }
+      else {
+        var jan1 = { y: e.y, m: 1, d: 1 };
+        var fyj = fullYears(s, jan1);
+        if (fyj < 1) {
+          var yearEnd = { y: s.y, m: 12, d: 31 };
+          var worked = diffDays(s, yearEnd) + 1;
+          ent = Math.round(15 * worked / 365 * 10) / 10;
+          kindLabel = '회계연도 첫해 비례연차';
+        } else {
+          ent = Math.min(25, 15 + (fyj >= 3 ? Math.floor((fyj - 1) / 2) : 0));
+          kindLabel = '회계연도 연차';
+        }
+      }
+    }
+    var left = Math.max(0, ent - used);
+    var daily = hourly * hours;
+    var amount = Math.round(daily * left);
+    QQ.text('res-allowance', QQ.krw(amount));
+    QQ.text('res-verdict', (mode === 'hire' ? '입사일 기준' : '회계연도 기준') + ' · ' + kindLabel + ' · 근속 ' + (fy < 1 ? (fullMonths(s, e) + '개월') : (fy + '년')) + ' · ' + fd(ent) + '일 부여 − ' + fd(used) + '일 사용 = ' + fd(left) + '일 잔여');
+    QQ.text('res-ent', fd(ent) + '일');
+    QQ.text('res-used', fd(used) + '일');
+    QQ.text('res-left', fd(left) + '일');
+    QQ.text('res-daily', QQ.krw(Math.round(daily)));
+    QQ.text('t-service', serviceDays + '일 (약 ' + (serviceDays / 365).toFixed(1) + '년)');
+    QQ.text('t-fy', fy + '년');
+    QQ.text('t-ent', fd(ent) + '일 (' + kindLabel + ')');
+    QQ.text('t-used', fd(used) + '일');
+    QQ.text('t-left', fd(left) + '일');
+    QQ.text('t-hourly', QQ.krw(Math.round(hourly)));
+    QQ.text('t-daily', QQ.krw(Math.round(daily)));
+    QQ.text('t-amount', QQ.krw(amount));
+    window.__LEAVE_RESULT__ = {
+      fy: fy, serviceDays: serviceDays, ent: ent, used: used, left: left, daily: daily,
+      amount: amount, mode: mode, kind: kindLabel, hourly: hourly
+    };
+  }
+
+  function summary() {
+    if (!window.__LEAVE_RESULT__) calc();
+    var r = window.__LEAVE_RESULT__;
+    return [
+      '[똑딱계산] 연차·연차수당 계산',
+      (r.mode === 'hire' ? '입사일 기준' : '회계연도 기준') + ' · ' + r.kind + ' · 부여 ' + fd(r.ent) + '일 − 사용 ' + fd(r.used) + '일 = 잔여 ' + fd(r.left) + '일',
+      '1일 통상임금 ' + QQ.krw(Math.round(r.daily)) + ' × ' + fd(r.left) + '일 = 연차수당 ' + QQ.krw(r.amount),
+      '※ 참고용 추정치 · 기준일 2026-12-22'
+    ].join('\n');
+  }
+
+  QQ.initKrwInputs();
+  QQ.initCopy(summary);
+  QQ.bind(calc);
+  var wm = $('al-wage-mode');
+  if (wm) wm.addEventListener('change', function () { syncWageMode(); calc(); });
+  syncWageMode();
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+}
+</script>
+</body>
+</html>

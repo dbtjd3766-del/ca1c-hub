@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>보증금↔월세 전환·평당 임대료 계산기 (전월세 전환율·법정 상한 5.25%) | 똑딱계산</title>
+<meta name="description" content="전월세 전환율로 보증금과 월세를 서로 바꾸고, 전용면적과 관리비를 입력하면 평당 월 임대료(관리비 포함·제외)와 월 실질 주거·매장비를 계산합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://calcddok.com/calculators/rent-pyeong-convert.html">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="보증금↔월세 전환·평당 임대료 계산기 (전월세 전환율·법정 상한 5.25%) | 똑딱계산">
+<meta property="og:description" content="전월세 전환율로 보증금과 월세를 서로 바꾸고, 전용면적과 관리비를 입력하면 평당 월 임대료(관리비 포함·제외)와 월 실질 주거·매장비를 계산합니다.">
+<meta property="og:url" content="https://calcddok.com/calculators/rent-pyeong-convert.html">
+<meta property="og:image" content="https://calcddok.com/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="보증금↔월세 전환·평당 임대료 계산기 (전월세 전환율·법정 상한 5.25%) | 똑딱계산">
+<meta name="twitter:description" content="전월세 전환율로 보증금과 월세를 서로 바꾸고, 전용면적과 관리비를 입력하면 평당 월 임대료(관리비 포함·제외)와 월 실질 주거·매장비를 계산합니다.">
+<meta name="twitter:image" content="https://calcddok.com/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"전월세 전환율이란 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"보증금과 월세를 서로 바꿀 때 적용하는 연간 비율입니다. 보증금을 1,000만원 낮추면 그 차액에 전환율을 곱한 금액만큼 월세가 늘어납니다."}},{"@type":"Question","name":"법정 전환율 상한은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"주택은 한국은행 기준금리에 연 2%를 더한 비율과 연 10% 중 낮은 비율입니다. 기준금리가 3.25%인 2026년 11월 26일 현재 5.25%입니다."}},{"@type":"Question","name":"상가도 같은 전환율을 적용하나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 상가·업무용 오피스텔은 상가건물 임대차보호법이 적용되어 연 12%와 기준금리의 4.5배 중 낮은 비율이 상한입니다. 기준금리 3.25%이면 연 12%가 상한입니다."}},{"@type":"Question","name":"평당 임대료는 어떻게 계산하고 관리비를 포함해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"전용면적을 3.3058으로 나눠 평수로 바꾼 뒤 월 임대료를 평수로 나눕니다. 관리비를 포함한 평당 임대료는 월세와 관리비를 합쳐 계산하며, 계약 비교 시에는 포함·제외를 구분해 확인하는 것이 안전합니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"보증금↔월세 전환·평당 임대료 계산기 | 똑딱계산","url":"https://calcddok.com/calculators/rent-pyeong-convert.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"자영업·셀러","item":"https://calcddok.com/index.html#margin"},{"@type":"ListItem","position":3,"name":"보증금↔월세 전환·평당 임대료 계산기","item":"https://calcddok.com/calculators/rent-pyeong-convert.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../index.html#accounting">회계·분개</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#margin">자영업·셀러</a><span aria-hidden="true">›</span><span aria-current="page">보증금↔월세 전환·평당 임대료 계산기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">자영업·셀러</span>
+    <h1>보증금↔월세 전환·평당 임대료 계산기</h1>
+    <p class="lead">전월세 전환율로 보증금을 월세로(또는 월세를 보증금으로) 바꾸고, 전용면적과 관리비를 반영한 평당 월 임대료와 월 실질 주거·매장비를 계산합니다. 주택·상가 법정 전환율 상한을 프리셋으로 불러올 수 있습니다.</p>
+    <div class="badges"><span class="pill pill-privacy">입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">자영업·셀러</span></div>
+  </section>
+
+
+  <section class="calc-card" id="calculator" aria-label="계산기">
+    <div class="calc-head">
+      <h2>조건 입력 · 결과</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div class="costmode-row">
+    <span class="costmode-label">전환율 빠른 선택</span>
+    <div class="segmented" id="rc-presets" role="group" aria-label="법정 전환율 프리셋">
+      <button type="button" class="seg-btn is-active" data-rate="5.25" aria-pressed="true">주택 법정상한 5.25%</button>
+      <button type="button" class="seg-btn" data-rate="12" aria-pressed="false">상가 법정상한 12%</button>
+    </div>
+    <span class="costmode-hint" id="rc-preset-hint">주택: 기준금리 3.25%(2026.11.26) + 2% = 5.25% · 상가: 연 12%와 기준금리×4.5배 중 낮은 비율</span>
+  </div>
+  <div class="field-grid" style="margin-top:14px">
+    <div class="field">
+      <span class="field-label">전환 방향</span>
+      <div class="seg" role="radiogroup" aria-label="전환 방향">
+        <label class="seg-item"><input type="radio" name="rc-dir" value="dep2mon" checked><span>보증금 → 월세</span></label>
+        <label class="seg-item"><input type="radio" name="rc-dir" value="mon2dep"><span>월세 → 보증금</span></label>
+      </div>
+    </div>
+    <div class="field">
+      <label for="rc-dep0">현재 보증금</label>
+      <div class="input-wrap"><input id="rc-dep0" class="js-krw" type="text" inputmode="numeric" value="100,000,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="rc-mon0">현재 월세</label>
+      <div class="input-wrap"><input id="rc-mon0" class="js-krw" type="text" inputmode="numeric" value="500,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field" id="field-dep1">
+      <label for="rc-dep1">변경할 보증금</label>
+      <div class="input-wrap"><input id="rc-dep1" class="js-krw" type="text" inputmode="numeric" value="50,000,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field" id="field-mon1" hidden>
+      <label for="rc-mon1">변경할 월세</label>
+      <div class="input-wrap"><input id="rc-mon1" class="js-krw" type="text" inputmode="numeric" value="700,000"><span class="unit">원</span></div>
+    </div>
+    <div class="field">
+      <label for="rc-rate">전월세 전환율 <span class="hint">(연 %)</span></label>
+      <div class="input-wrap"><input id="rc-rate" type="number" inputmode="decimal" min="0" max="30" step="0.01" value="5.25"><span class="unit">%</span></div>
+    </div>
+    <div class="field">
+      <label for="rc-area">전용면적</label>
+      <div class="input-wrap"><input id="rc-area" type="number" inputmode="decimal" min="0.1" step="0.1" value="84"><span class="unit" id="rc-area-unit">㎡</span></div>
+    </div>
+    <div class="field">
+      <span class="field-label">면적 단위</span>
+      <div class="seg" role="radiogroup" aria-label="면적 단위">
+        <label class="seg-item"><input type="radio" name="rc-unit" value="sqm" checked><span>㎡</span></label>
+        <label class="seg-item"><input type="radio" name="rc-unit" value="pyeong"><span>평</span></label>
+      </div>
+    </div>
+    <div class="field">
+      <label for="rc-maint">월 관리비</label>
+      <div class="input-wrap"><input id="rc-maint" class="js-krw" type="text" inputmode="numeric" value="150,000"><span class="unit">원</span></div>
+    </div>
+  </div>
+</form>
+
+<div class="result-panel" aria-live="polite">
+  <p class="result-label" id="res-main-label">변경 후 월세</p>
+  <div class="result-main" id="res-main">—</div>
+  <p class="result-note" id="res-verdict">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">월 실질 주거비 (월세 + 관리비)</span><span class="stat-value" id="res-total">—</span><span class="stat-sub" id="res-annual">연간 —</span></div>
+    <div class="stat"><span class="stat-label">평당 월 임대료 (관리비 제외)</span><span class="stat-value" id="res-perpyeong">—</span></div>
+    <div class="stat"><span class="stat-label">평당 월 임대료 (관리비 포함)</span><span class="stat-value" id="res-perpyeong-maint">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">전용면적</span><span class="stat-value" id="res-pyeong">—</span><span class="stat-sub">1평 = 3.305785㎡</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:420px">
+      <thead><tr><th>항목</th><th class="num">금액 · 값</th></tr></thead>
+      <tbody>
+        <tr><td>현재 보증금</td><td class="num" id="t-dep0">—</td></tr>
+        <tr><td>현재 월세</td><td class="num" id="t-mon0">—</td></tr>
+        <tr><td>변경 후 보증금</td><td class="num" id="t-dep1">—</td></tr>
+        <tr><td>변경 후 월세</td><td class="num" id="t-mon1">—</td></tr>
+        <tr><td>전월세 전환율</td><td class="num" id="t-rate">—</td></tr>
+        <tr><td>월 관리비</td><td class="num" id="t-maint">—</td></tr>
+        <tr class="is-total"><td>월 실질 주거비 (월세 + 관리비)</td><td class="num" id="t-total">—</td></tr>
+        <tr><td>연간 실질 주거비</td><td class="num" id="t-annual">—</td></tr>
+        <tr><td>전용면적</td><td class="num" id="t-area">—</td></tr>
+        <tr><td>평당 월 임대료 (관리비 제외)</td><td class="num" id="t-perp">—</td></tr>
+        <tr class="is-total"><td>평당 월 임대료 (관리비 포함)</td><td class="num" id="t-perpm">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">결과 복사</button>
+      <span class="copy-hint">참고용 추정치입니다 · 복사한 내용에는 기준일이 함께 담깁니다</span>
+    </div>
+  </section>
+
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <details class="panel ref-fold" id="example">
+      <summary><span class="ref-head"><span class="ref-title">계산 예시</span><span class="ref-desc">기본값 기준 계산 흐름과 경계 사례</span></span></summary>
+      <div class="ref-body">
+<p>현재 보증금 <strong>1억원</strong>, 월세 50만원, 변경할 보증금 <strong>5,000만원</strong>, 전환율 연 5.25%, 전용면적 84㎡, 월 관리비 15만원 기준입니다.</p>
+<div class="example-box">
+  <div class="example-steps">
+    <span>① 보증금 차액 = 1억원 − 5,000만원 = <strong>5,000만원</strong></span>
+    <span>② 늘어나는 월세 = 5,000만원 × 5.25% ÷ 12 = <strong>218,750원</strong> → 변경 후 월세 = 500,000 + 218,750 = <strong>718,750원</strong></span>
+    <span>③ 월 실질 주거비 = 718,750 + 150,000 = <strong>868,750원</strong> (연 10,425,000원)</span>
+    <span>④ 전용면적 84㎡ ÷ 3.305785 = <strong>25.4평</strong> → 평당 월 임대료(제외) 718,750 ÷ 25.41 = <strong>28,286원</strong>, 관리비 포함 868,750 ÷ 25.41 = <strong>34,189원</strong></span>
+  </div>
+</div>
+<p class="table-caption">반대로 변경할 월세를 70만원으로 올리면(월세 → 보증금) 보증금은 1억원 − (200,000원 × 12 ÷ 5.25%) = <strong>54,285,714원</strong>으로 줄어듭니다.</p>
+      </div>
+    </details>
+
+    <details class="panel ref-fold" id="criteria">
+      <summary><span class="ref-head"><span class="ref-title">계산식 &amp; 적용 기준</span><span class="ref-desc">2026~2027년 현행 요율·한도와 근거 법령</span></span></summary>
+      <div class="ref-body">
+<h3>전월세 전환 공식</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:480px">
+    <thead><tr><th>방향</th><th>계산식</th></tr></thead>
+    <tbody>
+      <tr><td>보증금 → 월세</td><td>변경 후 월세 = 현재 월세 + (현재 보증금 − 변경 보증금) × 전환율 ÷ 12</td></tr>
+      <tr><td>월세 → 보증금</td><td>변경 후 보증금 = 현재 보증금 − (변경 월세 − 현재 월세) × 12 ÷ 전환율</td></tr>
+      <tr><td>평수 환산</td><td>평수 = 전용면적(㎡) ÷ 3.305785 · 평당 월 임대료 = 월세(또는 월세 + 관리비) ÷ 평수</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>법정 전환율 상한 (2026년 12월 기준)</h3>
+<div class="table-wrap">
+  <table class="data-table" style="min-width:520px">
+    <thead><tr><th>대상</th><th>법정 상한</th><th class="wrap">적용 근거</th></tr></thead>
+    <tbody>
+      <tr><td>주택</td><td class="wrap">연 10%와 (한국은행 기준금리 + 2%) 중 낮은 비율 → <strong>5.25%</strong> (기준금리 3.25%)</td><td class="wrap">주택임대차보호법 제7조의2, 같은 법 시행령 제9조</td></tr>
+      <tr><td>상가·업무용 오피스텔</td><td class="wrap">연 12%와 (기준금리 × 4.5배) 중 낮은 비율 → <strong>12%</strong> (기준금리 3.25% × 4.5 = 14.625%)</td><td class="wrap">상가건물 임대차보호법 제12조, 같은 법 시행령 제5조</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="table-caption">한국은행 기준금리는 2026년 11월 26일 3.25%로 인상되어 주택 법정 전환율 상한은 5.25%입니다. 이 상한은 존속 중인 임대차계약에서 보증금을 월세로 전환할 때 적용되는 강행규정이며, 신규 계약의 월세 수준 자체를 규제하지는 않습니다. 기준금리가 바뀌면 상한도 함께 바뀝니다.</p>
+
+<h3>계산식 · 유의사항</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>월 실질 주거·매장비 = 변경 후 월세 + 월 관리비 · 연간 = 월 실질 비용 × 12</span>
+    <span>평당 월 임대료(관리비 제외) = 월세 ÷ 평수 · 평당 월 임대료(관리비 포함) = (월세 + 관리비) ÷ 평수</span>
+    <span>1평 = 3.305785㎡ (정확한 환산: 1㎡ = 0.3025평)</span>
+  </div>
+</div>
+<div class="note-warn"><strong>꼭 확인하세요.</strong> ① 주택은 주택임대차보호법이, 상가·업무용 오피스텔은 상가건물 임대차보호법이 적용되어 법정 상한이 다릅니다. ② 상가 임대료에는 부가가치세가 별도로 붙을 수 있으므로 계약서에 부가세 포함·별도 여부를 확인하세요. ③ 이 계산기의 개월 월세는 원 단위 반올림 값이며, 실제 계약에서는 1만원 단위 등으로 절사·조정하는 관행이 있습니다. ④ 전환율을 법정 상한보다 높게 적용한 약정은 임차인에게 불리한 부분이 효력이 없을 수 있습니다(주택임대차보호법 제10조).</div>
+<p class="table-caption">근거: 주택임대차보호법 제7조의2·제10조, 같은 법 시행령 제9조(시행 2026.7.1.), 상가건물 임대차보호법 제12조, 같은 법 시행령 제5조, 한국은행 기준금리 3.25%(2026.11.26. 기준).</p>
+      </div>
+    </details>
+
+    <details class="panel tips-panel ref-fold" id="tips" aria-labelledby="tips-title">
+      <summary><span class="ref-head"><span class="ref-title" id="tips-title">실전 활용 팁 · 자주 틀리는 포인트</span><span class="ref-desc">실무에서 순서와 경계를 헷갈리기 쉬운 3가지</span></span></summary>
+      <div class="ref-body">
+      <ul class="tip-list">
+<li class="tip-item"><strong class="tip-title">법정 상한은 '존속 계약의 보증금 → 월세'에만 적용된다</strong><span class="tip-body">주택 전월세 전환율 상한 5.25%는 이미 계약중인 임대차에서 보증금을 월세로 바꿀 때 적용되는 강행규정입니다. 신규 계약의 월세 수준 자체를 제한하는 규정이 아니므로, 새 계약에서는 시장 전환율(지역·물건별 3~6% 수준)을 비교해 판단해야 합니다. 상가·업무용 오피스텔은 상가건물임대차보호법이 적용되어 상한이 연 12%로 다릅니다.</span></li>
+<li class="tip-item"><strong class="tip-title">보증금을 낮출수록 월세 부담이 커진다</strong><span class="tip-body">보증금을 1,000만원 낮추면 그 차액에 전환율을 곱해 12로 나눈 금액만큼 월세가 늘어납니다. 5.25%라면 1,000만원당 월 43,750원이 늘어납니다. 반대로 월세를 월 10만원 줄이면 보증금은 연 10만원×12÷전환율만큼 올라가야 합니다. 전환 후에는 월세와 관리비를 합친 실질 주거비와 평당 임대료를 꼭 비교하세요.</span></li>
+<li class="tip-item"><strong class="tip-title">평당 임대료는 관리비 포함·제외를 구분해서 본다</strong><span class="tip-body">상가나 사무실을 비교할 때는 월세만 나눈 평당 임대료와 관리비를 포함한 평당 임대료가 크게 달라집니다. 예를 들어 월세 71만원·관리비 15만원이면 관리비 포함 평당 임대료는 약 21% 높아집니다. 계약서상 전용면적과 관리비 항목(전기·수도·냉난방 별도 여부)을 함께 확인해 같은 기준으로 비교해야 합니다.</span></li>
+      </ul>
+      </div>
+    </details>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item" open><summary>Q. 전월세 전환율이란 무엇인가요?</summary><div class="faq-a"><p>보증금과 월세를 서로 바꿀 때 적용하는 연간 비율입니다. 보증금을 1,000만원 낮추면 그 차액에 전환율을 곱한 금액만큼 월세가 늘어납니다.</p></div></details>
+<details class="faq-item"><summary>Q. 법정 전환율 상한은 얼마인가요?</summary><div class="faq-a"><p>주택은 한국은행 기준금리에 연 2%를 더한 비율과 연 10% 중 낮은 비율입니다. 기준금리가 3.25%인 2026년 11월 26일 현재 5.25%입니다.</p></div></details>
+<details class="faq-item"><summary>Q. 상가도 같은 전환율을 적용하나요?</summary><div class="faq-a"><p>아니요. 상가·업무용 오피스텔은 상가건물 임대차보호법이 적용되어 연 12%와 기준금리의 4.5배 중 낮은 비율이 상한입니다. 기준금리 3.25%이면 연 12%가 상한입니다.</p></div></details>
+<details class="faq-item"><summary>Q. 평당 임대료는 어떻게 계산하고 관리비를 포함해야 하나요?</summary><div class="faq-a"><p>전용면적을 3.3058으로 나눠 평수로 바꾼 뒤 월 임대료를 평수로 나눕니다. 관리비를 포함한 평당 임대료는 월세와 관리비를 합쳐 계산하며, 계약 비교 시에는 포함·제외를 구분해 확인하는 것이 안전합니다.</p></div></details>
+      </div>
+      <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 부과·정산·지급 금액은 개별 계약, 고시 시점, 신고 내용에 따라 달라질 수 있습니다. 세금·법률 판단이 필요할 때는 세무사·노무사·해당 기관에 확인하세요.</p>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 계산기</h2>
+<div class="related-grid">
+<a class="related-card" href="../calculators/break-even.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">매장·카페 손익분기점</span><span class="r-sub">자영업·셀러</span></span></a>
+<a class="related-card" href="../calculators/vat-general.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">일반과세자 부가가치세 계산·역산</span><span class="r-sub">자영업·셀러</span></span></a>
+<a class="related-card" href="../calculators/parttime-labor-cost.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">알바 총 인건비 계산기</span><span class="r-sub">자영업·셀러</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+    <p class="footer-app">홈 화면에 앱처럼 추가하기 — 브라우저 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script src="/assets/mini-calc.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+  var PYEONG = 3.305785;
+  function syncDir() {
+    var isD2M = QQ.radio('rc-dir') !== 'mon2dep';
+    $('field-dep1').hidden = !isD2M;
+    $('field-mon1').hidden = isD2M;
+  }
+  function syncUnit() {
+    var isP = QQ.radio('rc-unit') === 'pyeong';
+    $('rc-area-unit').textContent = isP ? '평' : '㎡';
+  }
+  function calc() {
+    var dir = QQ.radio('rc-dir') === 'mon2dep' ? 'mon2dep' : 'dep2mon';
+    var dep0 = QQ.val('rc-dep0'), mon0 = QQ.val('rc-mon0');
+    var rate = QQ.val('rc-rate'); if (rate < 0) rate = 0;
+    var area = QQ.val('rc-area');
+    var unit = QQ.radio('rc-unit') === 'pyeong' ? 'pyeong' : 'sqm';
+    var maint = QQ.val('rc-maint');
+    var pyeong = unit === 'pyeong' ? area : area / PYEONG;
+    var newDep, newMon, note = '';
+    if (dir === 'dep2mon') {
+      newDep = QQ.val('rc-dep1');
+      newMon = Math.round(mon0 + (dep0 - newDep) * rate / 100 / 12);
+    } else {
+      newMon = QQ.val('rc-mon1');
+      newDep = rate > 0 ? Math.round(dep0 - (newMon - mon0) * 12 / (rate / 100)) : 0;
+      if (newDep < 0) { newDep = 0; note = ' (변경 후 보증금이 0원 미만이 되어 0원으로 처리)'; }
+      if (rate <= 0) note = ' 전환율을 0보다 크게 입력하세요.';
+    }
+    var total = newMon + maint;
+    var perP = pyeong > 0 ? newMon / pyeong : 0;
+    var perPM = pyeong > 0 ? total / pyeong : 0;
+    QQ.text('res-main-label', dir === 'dep2mon' ? '변경 후 월세' : '변경 후 보증금');
+    QQ.text('res-main', dir === 'dep2mon' ? QQ.krw(newMon) + ' / 월' : QQ.krw(newDep));
+    QQ.text('res-verdict', dir === 'dep2mon'
+      ? '보증금 ' + QQ.krw(dep0) + ' → ' + QQ.krw(newDep) + ' · 월세 ' + QQ.krw(mon0) + ' → ' + QQ.krw(newMon) + note
+      : '월세 ' + QQ.krw(mon0) + ' → ' + QQ.krw(newMon) + ' · 보증금 ' + QQ.krw(dep0) + ' → ' + QQ.krw(newDep) + note);
+    QQ.text('res-total', QQ.krw(total));
+    QQ.text('res-annual', '연간 ' + QQ.krw(total * 12));
+    QQ.text('res-perpyeong', QQ.krw(Math.round(perP)));
+    QQ.text('res-perpyeong-maint', QQ.krw(Math.round(perPM)));
+    QQ.text('res-pyeong', QQ.fix(pyeong, 1) + '평');
+    QQ.text('t-dep0', QQ.krw(dep0));
+    QQ.text('t-mon0', QQ.krw(mon0));
+    QQ.text('t-dep1', QQ.krw(newDep));
+    QQ.text('t-mon1', QQ.krw(newMon));
+    QQ.text('t-rate', QQ.fix(rate, 2) + '%');
+    QQ.text('t-maint', QQ.krw(maint));
+    QQ.text('t-total', QQ.krw(total));
+    QQ.text('t-annual', QQ.krw(total * 12));
+    QQ.text('t-area', QQ.fix(area, 1) + (unit === 'pyeong' ? '평' : '㎡ = ' + QQ.fix(pyeong, 1) + '평'));
+    QQ.text('t-perp', QQ.krw(Math.round(perP)));
+    QQ.text('t-perpm', QQ.krw(Math.round(perPM)));
+    window.__RENT_RESULT__ = {
+      dir: dir, dep0: dep0, mon0: mon0, newDep: newDep, newMon: newMon, total: total,
+      pyeong: pyeong, perP: perP, perPM: perPM, rate: rate, unit: unit
+    };
+  }
+  function summary() {
+    if (!window.__RENT_RESULT__) calc();
+    var r = window.__RENT_RESULT__;
+    return [
+      '[똑딱계산] 보증금↔월세 전환 · 평당 임대료',
+      '보증금 ' + QQ.krw(r.newDep) + ' · 월세 ' + QQ.krw(r.newMon) + ' (전환율 ' + QQ.fix(r.rate, 2) + '%)',
+      '월 실질 주거비 ' + QQ.krw(r.total) + ' (연 ' + QQ.krw(r.total * 12) + ') · ' + QQ.fix(r.pyeong, 1) + '평 · 평당 월 임대료 ' + QQ.krw(Math.round(r.perP)) + ' (관리비 포함 ' + QQ.krw(Math.round(r.perPM)) + ')',
+      '※ 참고용 추정치 · 기준일 2026-12-22'
+    ].join('\n');
+  }
+
+  QQ.initKrwInputs();
+  QQ.initCopy(summary);
+  QQ.bind(calc);
+  Array.prototype.forEach.call(document.querySelectorAll('#rc-presets .seg-btn'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('rc-rate').value = btn.getAttribute('data-rate');
+      Array.prototype.forEach.call(document.querySelectorAll('#rc-presets .seg-btn'), function (b) {
+        var on = b === btn;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      $('rc-preset-hint').textContent = btn.getAttribute('data-rate') === '12'
+        ? '상가: 연 12%와 기준금리×4.5배(3.25%×4.5=14.625%) 중 낮은 비율 → 12%'
+        : '주택: 기준금리 3.25%(2026.11.26) + 2% = 5.25%';
+      calc();
+    });
+  });
+  var form = $('calc-form');
+  form.addEventListener('change', function () { syncDir(); syncUnit(); calc(); });
+  var rb = $('reset-btn');
+  if (rb) rb.addEventListener('click', function () {
+    setTimeout(function () {
+      Array.prototype.forEach.call(document.querySelectorAll('#rc-presets .seg-btn'), function (b) {
+        var on = b.getAttribute('data-rate') === '5.25';
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      $('rc-preset-hint').textContent = '주택: 기준금리 3.25%(2026.11.26) + 2% = 5.25% · 상가: 연 12%와 기준금리×4.5배 중 낮은 비율';
+      syncDir(); syncUnit(); calc();
+    }, 0);
+  });
+  syncDir();
+  syncUnit();
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+}
+</script>
+</body>
+</html>
