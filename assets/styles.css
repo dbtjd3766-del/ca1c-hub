@@ -2900,3 +2900,101 @@ details.journal-filter-fold > summary:focus-visible {
     font-size: 0.95rem;
   }
 }
+
+/* ───────── 회계·세무 5종: 계정 비교 카드 & 결산 체크리스트 ───────── */
+.checklist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 8px 18px;
+  margin-top: 8px;
+}
+.checklist-grid .checkbox-row {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.acct-compare-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 14px;
+}
+.acct-compare-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 18px;
+  min-width: 0;
+}
+.acct-compare-card h3 {
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: var(--ink);
+}
+.acct-code-line {
+  margin-top: 4px;
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+.acct-code {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+  border-radius: 6px;
+  padding: 0 6px;
+  line-height: 1.5;
+  vertical-align: 1px;
+  font-variant-numeric: tabular-nums;
+}
+.acct-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+.acct-side {
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  min-width: 0;
+}
+.acct-side h4 {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+.acct-side p {
+  font-size: 0.86rem;
+  color: var(--ink-2);
+  margin: 0;
+}
+.acct-side ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 3px;
+  font-size: 0.84rem;
+  color: var(--ink-2);
+}
+.acct-tip {
+  margin-top: 10px;
+  font-size: 0.88rem;
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+.acct-link {
+  margin-top: 8px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.acct-link a {
+  color: var(--accent-dark);
+}

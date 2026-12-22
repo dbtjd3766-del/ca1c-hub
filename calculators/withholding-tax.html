@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>원천세·지급명세서 계산기 (3.3%·8.8%·일용직·신고기한) | 똑딱계산</title>
+<meta name="description" content="사업소득 3.3%, 기타소득 8.8%(필요경비 60%), 일용직(일급 15만원 공제×6%×45%), 일반 근로소득 간이 입력으로 원천징수 소득세·지방소득세와 실지급액을 계산하고, 원천세 신고·납부 기한(다음 달 10일)과 지급명세서 제출 기한을 확인합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://calcddok.com/calculators/withholding-tax.html">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="원천세·지급명세서 계산기 (3.3%·8.8%·일용직·신고기한) | 똑딱계산">
+<meta property="og:description" content="사업소득 3.3%, 기타소득 8.8%(필요경비 60%), 일용직(일급 15만원 공제×6%×45%), 일반 근로소득 간이 입력으로 원천징수 소득세·지방소득세와 실지급액을 계산하고, 원천세 신고·납부 기한(다음 달 10일)과 지급명세서 제출 기한을 확인합니다.">
+<meta property="og:url" content="https://calcddok.com/calculators/withholding-tax.html">
+<meta property="og:image" content="https://calcddok.com/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="원천세·지급명세서 계산기 (3.3%·8.8%·일용직·신고기한) | 똑딱계산">
+<meta name="twitter:description" content="사업소득 3.3%, 기타소득 8.8%(필요경비 60%), 일용직(일급 15만원 공제×6%×45%), 일반 근로소득 간이 입력으로 원천징수 소득세·지방소득세와 실지급액을 계산하고, 원천세 신고·납부 기한(다음 달 10일)과 지급명세서 제출 기한을 확인합니다.">
+<meta name="twitter:image" content="https://calcddok.com/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"사업소득 3.3%와 기타소득 8.8%는 어떻게 다른가요?","acceptedAnswer":{"@type":"Answer","text":"계속·반복적으로 용역을 제공하고 받는 프리랜서 사업소득은 지급액의 소득세 3%와 지방소득세 0.3%를 합쳐 3.3%를 원천징수합니다. 강연료·원고료처럼 일시적인 인적용역 대가는 필요경비 60%를 인정하고 남은 기타소득금액(지급액의 40%)에 20%를 적용하므로 지급액 기준 8.8%(지방소득세 포함)가 됩니다."}},{"@type":"Question","name":"2027년부터 프리랜서 원천징수세율이 바뀌나요?","acceptedAnswer":{"@type":"Answer","text":"2026년 12월 22일 공포된 소득세법 개정으로 2027년 1월 1일 이후 지급분부터 원천징수대상 사업소득의 소득세율이 3%에서 2%로 내려가 지방소득세를 포함하면 3.3%에서 2.2%가 됩니다. 다만 의료보건 용역, 보험모집인, 방문판매원 등은 3%가 그대로 유지됩니다. 이 계산기는 2026년 12월 22일 현행 3.3% 기준이며, 2027년 지급분은 개정 세율을 적용해야 합니다."}},{"@type":"Question","name":"일용직 세금은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"일용근로소득은 일급에서 15만원을 공제한 금액에 6%를 곱한 산출세액에서 다시 55%를 세액공제하므로, 실질적으로 (일급 − 15만원) × 6% × 45%를 원천징수합니다. 일급 187,000원이면 하루 세금이 999원으로 1,000원 미만이어서 소액부징수로 징수하지 않고, 여러 날치를 합산한 세액이 1,000원 이상이면 징수합니다. 일용근로소득은 원천징수로 과세가 종료되어 종합소득세 신고 대상이 아닙니다."}},{"@type":"Question","name":"원천세와 지급명세서는 언제 신고·제출하나요?","acceptedAnswer":{"@type":"Answer","text":"원천세(소득세)는 지급일이 속하는 달의 다음 달 10일까지 신고·납부하며, 반기별 납부 승인을 받은 사업자는 1~6월분을 7월 10일까지, 7~12월분을 다음 해 1월 10일까지 납부합니다. 지급명세서는 사업소득·근로소득·기타소득(종교인소득)의 경우 다음 해 3월 10일까지, 일용근로소득은 지급일이 속하는 달의 다음 달 말일까지 제출합니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"원천세·지급명세서 계산기 | 똑딱계산","url":"https://calcddok.com/calculators/withholding-tax.html","description":"사업소득 3.3%, 기타소득 8.8%, 일용직, 일반 근로소득 간이 입력으로 원천징수세액과 실지급액을 계산하고 신고·납부 기한과 지급명세서 제출 기한을 안내합니다.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"회계·분개","item":"https://calcddok.com/index.html#accounting"},{"@type":"ListItem","position":3,"name":"원천세·지급명세서 계산기","item":"https://calcddok.com/calculators/withholding-tax.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../index.html#accounting">회계·분개</a>
+      <a href="../index.html#finance">금융·대출</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#accounting">회계·분개</a><span aria-hidden="true">›</span><span aria-current="page">원천세·지급명세서 계산기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">회계·분개</span>
+    <h1>원천세·지급명세서 계산기</h1>
+    <p class="lead">프리랜서 사업소득 3.3%, 강연료·원고료 등 기타소득 8.8%, 일용직 일급 원천징수, 일반 근로소득 간이 추정까지 한 화면에서 계산합니다. 지급 총액에서 소득세·지방소득세를 뺀 실지급액과 함께 원천세 신고·납부 기한(다음 달 10일), 지급명세서 제출 기한을 확인하세요.</p>
+    <div class="badges"><span class="pill pill-privacy">입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">3.3% · 8.8% · 일용직 · 근로소득</span></div>
+  </section>
+
+  <nav class="quick-jump" aria-label="페이지 내 빠른 이동">
+    <a href="#calculator">계산기</a>
+    <a href="#deadlines">신고·제출 기한표</a>
+    <a href="#criteria">세율·근거</a>
+  </nav>
+
+  <section class="calc-card" id="calculator" aria-label="원천세 계산기">
+    <div class="calc-head">
+      <h2>소득 유형 선택 · 원천징수 계산</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+    <div class="costmode-row" style="margin-top:0">
+      <span class="costmode-label">소득 유형</span>
+      <div class="segmented" id="wt-tabs" role="group" aria-label="원천징수 소득 유형">
+        <button type="button" class="seg-btn is-active" data-wttype="business" aria-pressed="true">사업소득 3.3%</button>
+        <button type="button" class="seg-btn" data-wttype="other" aria-pressed="false">기타소득 8.8%</button>
+        <button type="button" class="seg-btn" data-wttype="daily" aria-pressed="false">일용직</button>
+        <button type="button" class="seg-btn" data-wttype="salary" aria-pressed="false">근로소득 간이</button>
+      </div>
+      <span class="costmode-hint" id="wt-mode-hint">프리랜서 사업소득: 지급액의 3% + 지방소득세 0.3% (합계 3.3%)</span>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div id="wt-panel-amount">
+    <div class="field-grid" style="margin-top:14px">
+      <div class="field">
+        <label for="wt-amount" id="wt-amount-label">지급액 (세전)</label>
+        <div class="input-wrap"><input id="wt-amount" class="js-krw" type="text" inputmode="numeric" value="3,300,000"><span class="unit">원</span></div>
+      </div>
+    </div>
+  </div>
+  <div id="wt-panel-daily" hidden>
+    <div class="field-grid" style="margin-top:14px">
+      <div class="field">
+        <label for="wt-daily-wage">일급 (하루 지급액)</label>
+        <div class="input-wrap"><input id="wt-daily-wage" class="js-krw" type="text" inputmode="numeric" value="200,000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="wt-daily-days">근무일수</label>
+        <div class="input-wrap"><input id="wt-daily-days" type="number" inputmode="numeric" min="1" max="365" step="1" value="5"><span class="unit">일</span></div>
+      </div>
+    </div>
+  </div>
+  <div id="wt-panel-salary" hidden>
+    <div class="field-grid" style="margin-top:14px">
+      <div class="field">
+        <label for="wt-salary">연봉 (총급여, 비과세 제외)</label>
+        <div class="input-wrap"><input id="wt-salary" class="js-krw" type="text" inputmode="numeric" value="50,000,000"><span class="unit">원</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="form-note" id="wt-form-note">사업소득은 지급액의 3.3%(소득세 3% + 지방소득세 0.3%)를 원천징수하며, 각 세액은 10원 미만을 절사합니다.</p>
+  <p class="form-note">2027년 1월 1일 이후 지급분부터 사업소득 원천징수 소득세율이 3%에서 2%로 인하될 예정입니다(지방소득세 포함 3.3% → 2.2%, 2026.12.22 공포). 이 계산기는 현행 3.3% 기준이며, 의료보건 용역·보험모집인·방문판매원 등은 3%가 유지됩니다.</p>
+</form>
+
+<div class="result-panel" aria-live="polite">
+  <p class="result-label" id="res-label">실지급액 (원천징수 차감 후)</p>
+  <div class="result-main" id="res-main">—</div>
+  <p class="result-note" id="res-note">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">지급 총액</span><span class="stat-value" id="res-gross">—</span><span class="stat-sub" id="res-gross-sub">—</span></div>
+    <div class="stat"><span class="stat-label">소득세</span><span class="stat-value" id="res-income-tax">—</span><span class="stat-sub" id="res-inc-sub">—</span></div>
+    <div class="stat"><span class="stat-label">지방소득세 (소득세의 10%)</span><span class="stat-value" id="res-local-tax">—</span><span class="stat-sub" id="res-loc-sub">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">원천징수 합계</span><span class="stat-value" id="res-total-tax">—</span><span class="stat-sub" id="res-total-sub">—</span></div>
+  </div>
+  <div class="note-warn" id="res-due"><strong>원천세 신고·납부 기한:</strong> 지급일이 속하는 달의 다음 달 10일까지 (반기별 납부 승인 시 1~6월분 7월 10일 · 7~12월분 다음 해 1월 10일). 지방소득세 특별징수는 위택스에서 같은 기한까지 별도 신고합니다.</div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:440px">
+      <thead><tr><th>계산 항목</th><th class="num">금액</th></tr></thead>
+      <tbody>
+        <tr><td>지급 총액</td><td class="num" id="t-gross">—</td></tr>
+        <tr><td id="t-inc-label">− 소득세</td><td class="num" id="t-inc">—</td></tr>
+        <tr><td>− 지방소득세 (소득세의 10%)</td><td class="num" id="t-loc">—</td></tr>
+        <tr class="is-total"><td>= 원천징수 합계</td><td class="num" id="t-total">—</td></tr>
+        <tr class="is-total"><td>= 실지급액</td><td class="num" id="t-net">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">결과 복사</button>
+      <span class="copy-hint">참고용 추정치입니다 · 복사한 내용에는 기준일이 함께 담깁니다</span>
+    </div>
+  </section>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <details class="panel ref-fold" id="deadlines">
+      <summary><span class="ref-head"><span class="ref-title">원천세 신고·납부 기한 &amp; 지급명세서 제출 기한표</span><span class="ref-desc">월별 원천세, 지급명세서(연 1회), 간이지급명세서 제출 일정</span></span></summary>
+      <div class="ref-body">
+        <div class="table-wrap">
+          <table class="data-table" style="min-width:560px">
+            <thead><tr><th>구분</th><th>제출 대상</th><th class="wrap">기한·주기</th><th class="wrap">근거</th></tr></thead>
+            <tbody>
+              <tr><td>원천세(소득세)</td><td>매월 원천징수한 소득세</td><td class="wrap">지급일이 속하는 달의 다음 달 10일까지 매월 신고·납부 (반기별 납부 승인 시 1~6월분 7월 10일, 7~12월분 다음 해 1월 10일)</td><td class="wrap">소득세법 §128</td></tr>
+              <tr><td>지방소득세 특별징수</td><td>원천징수 소득세의 10%</td><td class="wrap">원천세와 같은 기한 (위택스에서 별도 신고·납부)</td><td class="wrap">지방세법 §103조의13</td></tr>
+              <tr><td rowspan="3">지급명세서 (연 1회)</td><td>사업소득·근로소득·퇴직소득, 종교인소득, 봉사료</td><td class="wrap">그 지급일이 속하는 과세기간의 다음 연도 <strong>3월 10일</strong>까지</td><td class="wrap">소득세법 §164 ①</td></tr>
+              <tr><td>이자·배당·연금소득, 기타소득(종교인소득 제외)</td><td class="wrap">그 지급일이 속하는 과세기간의 다음 연도 <strong>2월 말일</strong>까지</td><td class="wrap">소득세법 §164 ①</td></tr>
+              <tr><td>일용근로소득</td><td class="wrap">지급일이 속하는 달의 <strong>다음 달 말일</strong>까지 매월</td><td class="wrap">소득세법 §164 ① 단서</td></tr>
+              <tr><td rowspan="2">간이지급명세서</td><td>일용근로소득, 인적용역 사업소득·기타소득</td><td class="wrap">지급일이 속하는 달의 다음 달 말일까지 매월</td><td class="wrap">소득세법 §164조의3</td></tr>
+              <tr><td>일용근로자가 아닌 근로소득</td><td class="wrap">지급일이 속하는 반기의 마지막 달의 다음 달 말일까지 (반기 제출 · 2027.1.1 이후 지급분부터 매월로 개정 예정)</td><td class="wrap">소득세법 §164조의3</td></tr>
+              <tr><td>휴업·폐업·해산</td><td>지급명세서·간이지급명세서</td><td class="wrap">휴업일·폐업일·해산일이 속하는 달의 다음다음 달 말일까지</td><td class="wrap">소득세법 §164 ①, §164조의3 ①</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-caption">간이지급명세서를 제출하면 그 부분의 연간 지급명세서 제출은 면제됩니다(연말정산 사업소득은 제외). 지급명세서 미제출 가산세는 미제출 지급금액의 1%(기한 후 3개월 이내 0.5%)이고, 일용근로소득 지급명세서·간이지급명세서는 0.25%(기한 후 1개월 이내 0.125%)입니다(소득세법 §81조의11). 원천세를 기한까지 납부하지 않으면 원천징수 등 납부지연가산세로 미납세액의 3%와 0.022%/일이 더해집니다(국세기본법 §47조의5, 2026.7.1 이후 체납 고지는 월 0.67%).</p>
+      </div>
+    </details>
+
+    <details class="panel ref-fold" id="criteria">
+      <summary><span class="ref-head"><span class="ref-title">세율·계산식 &amp; 적용 기준</span><span class="ref-desc">2026.12.22 현행 소득세법·지방세법 기준과 2027년 개정 예정 내용</span></span></summary>
+      <div class="ref-body">
+        <h3>소득 유형별 원천징수 세율 (2026년 현행)</h3>
+        <div class="table-wrap">
+          <table class="data-table" style="min-width:540px">
+            <thead><tr><th>소득 유형</th><th>소득세</th><th>지방소득세</th><th class="wrap">실효세율·적용 대상</th></tr></thead>
+            <tbody>
+              <tr><td>사업소득 (프리랜서)</td><td>지급액의 3%</td><td>소득세의 10% (0.3%)</td><td class="wrap">합계 3.3%. 계속·반복적 인적용역 대가</td></tr>
+              <tr><td>기타소득 (강연료·원고료 등)</td><td>기타소득금액의 20%</td><td>소득세의 10% (0.8%)</td><td class="wrap">필요경비 60% 인정 시 지급액의 8.8%. 기타소득금액 5만원 이하(지급액 125,000원 이하)는 과세최저한으로 원천징수 없음</td></tr>
+              <tr><td>일용근로소득</td><td>(일급 − 15만원) × 6% × 45%</td><td>소득세의 10%</td><td class="wrap">산출세액의 55% 세액공제. 원천징수세액 합계 1,000원 미만은 소액부징수</td></tr>
+              <tr><td>일반 근로소득 (간이)</td><td>기본세율 6~45% 누진</td><td>결정세액의 10%</td><td class="wrap">근로소득공제·기본공제(본인 150만원)·근로소득세액공제만 반영한 연간 간이 추정</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>계산식</h3>
+        <div class="example-box">
+          <div class="example-steps">
+            <span>사업소득: 소득세 = 지급액 × 3% (10원 미만 절사), 지방소득세 = 소득세 × 10% (10원 미만 절사), 실지급액 = 지급액 − 소득세 − 지방소득세</span>
+            <span>기타소득: 기타소득금액 = 지급액 × (1 − 필요경비 60%) = 지급액 × 40%. 5만원 초과 시 소득세 = 기타소득금액 × 20%, 지방소득세 = 소득세 × 10%</span>
+            <span>일용직: 1일 소득세 = (일급 − 150,000) × 6% × (1 − 55%) = 과세분 × 2.7%. 총 소득세 = 1일 소득세 × 근무일수(1,000원 미만이면 0), 지방소득세 = 총 소득세 × 10%</span>
+            <span>근로소득 간이: 과세표준 = 총급여 − 근로소득공제 − 기본공제 150만원. 산출세액 = 누진세율(과세표준). 결정세액 = 산출세액 − min(근로소득세액공제, 총급여별 한도)</span>
+          </div>
+        </div>
+        <div class="note-warn"><strong>2027년 1월 1일 시행 예정 개정(2026.12.22 공포).</strong> 소득세법 개정으로 2027년 1월 1일 이후 지급분부터 원천징수대상 사업소득(프리랜서)의 소득세율이 3%에서 2%로 인하되어 지방소득세 포함 3.3% → 2.2%가 됩니다. 의료보건 용역, 보험모집인, 방문판매원(후원방문판매 포함), 음료 계약배달 판매원은 3%가 유지됩니다. 이 계산기는 기준일 2026.12.22 현행 3.3% 기준으로 계산하므로 2027년 지급분에는 개정 세율을 적용해 다시 확인하세요.</div>
+        <div class="note-warn"><strong>꼭 확인하세요.</strong> ① 3.3%는 미리 떼는 선납 세금이며 다음 해 5월 종합소득세 신고에서 필요경비·공제를 반영해 정산합니다. ② 기타소득의 필요경비율은 소득 종류에 따라 60%·80% 등으로 다르고, 실제 경비가 더 크면 증빙으로 인정받을 수 있습니다. ③ 근로소득 간이는 4대보험료·식대 등 비과세·부양가족·신용카드 공제·표준세액공제를 반영하지 않은 추정치로 실제 간이세액표와 차이가 있습니다. ④ 일용근로자는 3개월 미만(건설공사는 1년 미만) 고용 요건을 따지며, 요건을 벗어나면 일반 근로소득으로 처리합니다.</div>
+        <p class="table-caption">근거: 소득세법 §47 ②(일용 15만원 공제), §59 ③(일용 55% 세액공제), §59 ①(근로소득세액공제), §86(소액부징수), §129 ①(원천징수세율), §164·§164조의3(지급명세서·간이지급명세서), §81조의11(지급명세서 제출 불성실 가산세), 지방세법 §103조의13(지방소득세 10%), 국세기본법 §47조의5(원천징수 등 납부지연가산세), 소득세법 시행령 §87(기타소득 필요경비 60%). 2026.12.22 기준 확인.</p>
+      </div>
+    </details>
+
+    <details class="panel ref-fold" id="example">
+      <summary><span class="ref-head"><span class="ref-title">계산 예시</span><span class="ref-desc">사업소득 3.3%, 기타소득 8.8%, 일용직 5일, 근로소득 간이</span></span></summary>
+      <div class="ref-body">
+        <p>유형별 기본값 기준 계산 흐름입니다.</p>
+        <div class="example-box">
+          <div class="example-steps">
+            <span>① 사업소득 3,300,000원: 소득세 3,300,000 × 3% = <strong>99,000원</strong>, 지방소득세 99,000 × 10% = <strong>9,900원</strong>, 원천징수 108,900원 → 실지급액 <strong>3,191,100원</strong></span>
+            <span>② 기타소득 3,300,000원: 기타소득금액 3,300,000 × 40% = 1,320,000원, 소득세 1,320,000 × 20% = <strong>264,000원</strong>, 지방소득세 26,400원 → 원천징수 290,400원 → 실지급액 <strong>3,009,600원</strong></span>
+            <span>③ 일용직 일급 200,000원 × 5일: 1일 과세분 50,000원 × 2.7% = 1,350원 × 5일 = 소득세 <strong>6,750원</strong>, 지방소득세 670원 → 실지급액 <strong>992,580원</strong></span>
+            <span>④ 근로소득 간이 연봉 50,000,000원: 근로소득공제 12,250,000원, 과세표준 36,250,000원, 산출세액 4,177,500원 − 근로소득세액공제 660,000원 = 결정세액 3,517,500원 + 지방소득세 351,750원 → 연간 원천징수 3,869,250원 (월 환산 약 322,430원)</span>
+          </div>
+        </div>
+        <p class="table-caption">기타소득이 125,000원 이하면 기타소득금액이 50,000원 이하가 되어 과세최저한으로 세금이 0원입니다. 일용직 일급이 187,000원이면 1일 세금이 999원으로 소액부징수에 해당해 1,000원 미만은 징수하지 않습니다.</p>
+      </div>
+    </details>
+
+    <details class="panel tips-panel ref-fold" id="tips" aria-labelledby="tips-title">
+      <summary><span class="ref-head"><span class="ref-title" id="tips-title">실전 활용 팁 · 자주 틀리는 포인트</span><span class="ref-desc">원천징수 실무에서 헷갈리기 쉬운 3가지</span></span></summary>
+      <div class="ref-body">
+      <ul class="tip-list">
+<li class="tip-item"><strong class="tip-title">3.3%는 선납 세금, 유형 구분이 먼저</strong><span class="tip-body">계속 반복적으로 용역을 주는 프리랜서는 사업소득 3.3%이지만, 강연료·원고료처럼 일시적인 대가는 기타소득으로 필요경비 60%를 인정해 8.8%를 뗍니다. 같은 강의라도 계약 형태에 따라 세율이 달라지므로 지급 전에 유형을 먼저 정하세요.</span></li>
+<li class="tip-item"><strong class="tip-title">일용직은 지급일 합계로 소액부징수 판단</strong><span class="tip-body">하루 세금이 1,000원 미만이어도 여러 날치를 한꺼번에 지급하면 합계가 1,000원을 넘어 징수 대상이 됩니다. 반대로 일급 15만원 이하 구간은 세금이 없고, 일용근로소득은 원천징수로 과세가 끝나 종합소득세 신고에 합산하지 않습니다.</span></li>
+<li class="tip-item"><strong class="tip-title">다음 달 10일까지 신고, 지급명세서는 3월 10일</strong><span class="tip-body">원천세는 지급일이 속한 달의 다음 달 10일까지 신고·납부합니다. 사업소득·근로소득 지급명세서는 다음 해 3월 10일까지이고, 인적용역 사업소득 간이지급명세서를 매월 제출하면 연간 지급명세서를 면제받습니다. 기한을 넘기면 가산세가 붙습니다.</span></li>
+      </ul>
+      </div>
+    </details>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item"><summary>Q. 사업소득 3.3%와 기타소득 8.8%는 어떻게 다른가요?</summary><div class="faq-a"><p>계속·반복적으로 용역을 제공하고 받는 프리랜서 사업소득은 지급액의 소득세 3%와 지방소득세 0.3%를 합쳐 3.3%를 원천징수합니다. 강연료·원고료처럼 일시적인 인적용역 대가는 필요경비 60%를 인정하고 남은 기타소득금액(지급액의 40%)에 20%를 적용하므로 지급액 기준 8.8%(지방소득세 포함)가 됩니다.</p></div></details>
+<details class="faq-item"><summary>Q. 2027년부터 프리랜서 원천징수세율이 바뀌나요?</summary><div class="faq-a"><p>2026년 12월 22일 공포된 소득세법 개정으로 2027년 1월 1일 이후 지급분부터 원천징수대상 사업소득의 소득세율이 3%에서 2%로 내려가 지방소득세를 포함하면 3.3%에서 2.2%가 됩니다. 다만 의료보건 용역, 보험모집인, 방문판매원 등은 3%가 그대로 유지됩니다. 이 계산기는 2026년 12월 22일 현행 3.3% 기준이며, 2027년 지급분은 개정 세율을 적용해야 합니다.</p></div></details>
+<details class="faq-item"><summary>Q. 일용직 세금은 어떻게 계산하나요?</summary><div class="faq-a"><p>일용근로소득은 일급에서 15만원을 공제한 금액에 6%를 곱한 산출세액에서 다시 55%를 세액공제하므로, 실질적으로 (일급 − 15만원) × 6% × 45%를 원천징수합니다. 일급 187,000원이면 하루 세금이 999원으로 1,000원 미만이어서 소액부징수로 징수하지 않고, 여러 날치를 합산한 세액이 1,000원 이상이면 징수합니다. 일용근로소득은 원천징수로 과세가 종료되어 종합소득세 신고 대상이 아닙니다.</p></div></details>
+<details class="faq-item"><summary>Q. 원천세와 지급명세서는 언제 신고·제출하나요?</summary><div class="faq-a"><p>원천세(소득세)는 지급일이 속하는 달의 다음 달 10일까지 신고·납부하며, 반기별 납부 승인을 받은 사업자는 1~6월분을 7월 10일까지, 7~12월분을 다음 해 1월 10일까지 납부합니다. 지급명세서는 사업소득·근로소득·기타소득(종교인소득)의 경우 다음 해 3월 10일까지, 일용근로소득은 지급일이 속하는 달의 다음 달 말일까지 제출합니다.</p></div></details>
+      </div>
+      <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 원천징수세액·신고 금액은 소득 유형, 비과세·공제, 간이세액표, 신고 내용에 따라 달라질 수 있습니다. 세금·법률 판단이 필요할 때는 세무사·세무서에 확인하세요.</p>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 계산기</h2>
+<div class="related-grid">
+<a class="related-card" href="freelancer-tax.html"><span><span class="r-title">프리랜서 3.3% 실수령액</span><span class="r-sub">세전↔세후 역산</span></span></a>
+<a class="related-card" href="tax-penalty.html"><span><span class="r-title">세무 가산세 계산기</span><span class="r-sub">무신고·과소신고·납부지연·세금계산서</span></span></a>
+<a class="related-card" href="corp-vs-sole.html"><span><span class="r-title">개인사업자 vs 법인세 비교</span><span class="r-sub">종합소득세와 법인세·급여 세금</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+    <p class="footer-app">홈 화면에 앱처럼 추가하기 — 브라우저 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script src="/assets/mini-calc.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+  function floor10(x) { return Math.floor(x / 10 + 1e-9) * 10; }
+
+  var TYPE = 'business';
+  var HINTS = {
+    business: '프리랜서 사업소득: 지급액의 3% + 지방소득세 0.3% (합계 3.3%)',
+    other: '강연료·원고료 등 기타소득: 필요경비 60% 인정 시 지급액의 8.8% (기타소득금액 5만원 이하 과세최저한)',
+    daily: '일용직: (일급 − 15만원) × 6% × 45% (55% 세액공제), 근무일수 합산 · 1,000원 미만 소액부징수',
+    salary: '일반 근로소득: 연봉 간이 추정 (근로소득공제·기본공제 150만원·근로소득세액공제 반영, 4대보험 제외)'
+  };
+  var NOTES = {
+    business: '사업소득은 지급액의 3.3%(소득세 3% + 지방소득세 0.3%)를 원천징수하며, 각 세액은 10원 미만을 절사합니다.',
+    other: '기타소득은 지급액의 40%를 기타소득금액으로 보고 20%를 소득세로 원천징수합니다(필요경비 60% 인정 시 지급액 기준 8.8%). 기타소득금액이 5만원 이하이면 과세하지 않습니다.',
+    daily: '일용근로소득은 (일급 − 15만원) × 6% × (1 − 55%)로 계산하고 근무일수를 곱합니다. 원천징수세액 합계가 1,000원 미만이면 소액부징수로 징수하지 않습니다.',
+    salary: '일반 근로소득은 연봉을 기준으로 근로소득공제·기본공제(본인 150만원)·근로소득세액공제만 반영한 간이 추정입니다. 실제 월 원천징수는 근로소득 간이세액표에 따라 결정되며 4대보험료·각종 공제는 반영하지 않았습니다.'
+  };
+  var LABELS = {
+    business: '사업소득 (프리랜서) 3.3%',
+    other: '기타소득 (강연·원고료 등) 8.8%',
+    daily: '일용근로소득 (일급 기준)',
+    salary: '일반 근로소득 간이 추정'
+  };
+
+  function progressive(base) {
+    var b = Math.max(0, base);
+    if (b <= 14000000) return b * 0.06;
+    if (b <= 50000000) return 840000 + (b - 14000000) * 0.15;
+    if (b <= 88000000) return 6240000 + (b - 50000000) * 0.24;
+    if (b <= 150000000) return 15360000 + (b - 88000000) * 0.35;
+    if (b <= 300000000) return 37060000 + (b - 150000000) * 0.38;
+    if (b <= 500000000) return 94060000 + (b - 300000000) * 0.40;
+    if (b <= 1000000000) return 174060000 + (b - 500000000) * 0.42;
+    return 384060000 + (b - 1000000000) * 0.45;
+  }
+
+  function earnedIncomeDeduction(gross) {
+    var d;
+    if (gross <= 5000000) d = gross * 0.70;
+    else if (gross <= 15000000) d = 3500000 + (gross - 5000000) * 0.40;
+    else if (gross <= 45000000) d = 7500000 + (gross - 15000000) * 0.15;
+    else if (gross <= 100000000) d = 12000000 + (gross - 45000000) * 0.05;
+    else d = 14750000 + (gross - 100000000) * 0.02;
+    d = Math.min(d, gross);
+    return Math.min(d, 20000000);
+  }
+
+  function workTaxCredit(calcTax) {
+    if (calcTax <= 1300000) return calcTax * 0.55;
+    return 715000 + (calcTax - 1300000) * 0.30;
+  }
+
+  function workTaxCreditLimit(gross) {
+    if (gross <= 33000000) return 740000;
+    if (gross <= 70000000) return Math.max(660000, 740000 - (gross - 33000000) * 0.008);
+    if (gross <= 120000000) return Math.max(500000, 660000 - (gross - 70000000) * 0.5);
+    return Math.max(200000, 500000 - (gross - 120000000) * 0.5);
+  }
+
+  function calc() {
+    var gross = 0, inc = 0, loc = 0, extra = {}, note = '', label = '실지급액 (원천징수 차감 후)', grossSub = '';
+
+    if (TYPE === 'business') {
+      gross = Math.max(0, Math.round(QQ.val('wt-amount')));
+      inc = floor10(gross * 0.03);
+      loc = floor10(inc * 0.1);
+      grossSub = '지급액 (세전)';
+      note = '지급액 ' + QQ.krw(gross) + ' × 3.3% = 원천징수 ' + QQ.krw(inc + loc) + ' · 실지급액 ' + QQ.krw(gross - inc - loc);
+    } else if (TYPE === 'other') {
+      gross = Math.max(0, Math.round(QQ.val('wt-amount')));
+      var otherIncome = Math.round(gross * 0.40);
+      if (otherIncome <= 50000) {
+        inc = 0; loc = 0;
+        note = '기타소득금액 ' + QQ.krw(otherIncome) + '이 5만원 이하(과세최저한)여서 원천징수가 없습니다.';
+      } else {
+        inc = floor10(otherIncome * 0.20);
+        loc = floor10(inc * 0.1);
+        note = '기타소득금액 ' + QQ.krw(otherIncome) + ' (지급액 × 40%) × 20% = 소득세 ' + QQ.krw(inc) + ' + 지방소득세 ' + QQ.krw(loc) + ' → 실지급액 ' + QQ.krw(gross - inc - loc);
+      }
+      grossSub = '지급액 (세전)';
+      extra.otherIncome = otherIncome;
+    } else if (TYPE === 'daily') {
+      var wage = Math.max(0, Math.round(QQ.val('wt-daily-wage')));
+      var days = Math.floor(QQ.val('wt-daily-days'));
+      if (!(days >= 1)) days = 1;
+      if (days > 365) days = 365;
+      var taxablePerDay = Math.max(0, wage - 150000);
+      var taxPerDay = Math.floor(taxablePerDay * 0.06 * 0.45 + 1e-9);
+      inc = taxPerDay * days;
+      if (inc < 1000) inc = 0;
+      loc = inc > 0 ? floor10(inc * 0.1) : 0;
+      gross = wage * days;
+      grossSub = '일급 ' + QQ.fmt(wage) + '원 × ' + days + '일';
+      note = '일급 ' + QQ.krw(wage) + ' − 15만원 = 과세분 ' + QQ.krw(taxablePerDay) + ' × 6% × 45% = 1일 ' + QQ.krw(taxPerDay) + ' × ' + days + '일' + (inc === 0 ? ' → 1,000원 미만 소액부징수로 소득세 0원' : ' → 소득세 ' + QQ.krw(inc) + ' + 지방소득세 ' + QQ.krw(loc));
+      extra.wage = wage;
+      extra.days = days;
+      extra.taxPerDay = taxPerDay;
+      extra.taxablePerDay = taxablePerDay;
+    } else {
+      gross = Math.max(0, Math.round(QQ.val('wt-salary')));
+      var ded = earnedIncomeDeduction(gross);
+      var base = Math.max(0, gross - ded - 1500000);
+      var calcTax = progressive(base);
+      var credit = Math.min(workTaxCredit(calcTax), workTaxCreditLimit(gross));
+      var decided = Math.max(0, calcTax - credit);
+      inc = floor10(decided);
+      loc = floor10(inc * 0.1);
+      var monthlyWithholding = floor10((inc + loc) / 12);
+      label = '연간 실지급액 (소득세 차감 후, 4대보험 제외)';
+      grossSub = '연봉 (총급여)';
+      note = '근로소득공제 ' + QQ.krw(ded) + ' · 과세표준 ' + QQ.krw(base) + ' · 산출세액 ' + QQ.krw(Math.floor(calcTax)) + ' − 근로소득세액공제 ' + QQ.krw(Math.floor(credit)) + ' → 연간 원천징수 ' + QQ.krw(inc + loc) + ' (월 환산 약 ' + QQ.krw(monthlyWithholding) + ')';
+      extra.earnedDeduction = Math.round(ded);
+      extra.taxBase = Math.round(base);
+      extra.calcTax = Math.round(calcTax);
+      extra.credit = Math.round(credit);
+      extra.monthlyWithholding = monthlyWithholding;
+    }
+
+    var total = inc + loc;
+    var net = gross - total;
+
+    QQ.text('res-label', label);
+    QQ.text('res-main', QQ.krw(net));
+    QQ.text('res-note', note);
+    QQ.text('res-gross', QQ.krw(gross));
+    QQ.text('res-gross-sub', grossSub);
+    QQ.text('res-income-tax', QQ.krw(inc));
+    QQ.text('res-local-tax', QQ.krw(loc));
+    QQ.text('res-total-tax', QQ.krw(total));
+    QQ.text('res-inc-sub', TYPE === 'salary' ? '결정세액 (10원 미만 절사)' : (TYPE === 'daily' ? '1일 ' + QQ.krw(extra.taxPerDay || 0) + ' × ' + (extra.days || 1) + '일' : (TYPE === 'other' ? '기타소득금액의 20%' : '지급액의 3%')));
+    QQ.text('res-loc-sub', '소득세의 10%');
+    QQ.text('res-total-sub', gross > 0 ? '실효세율 ' + QQ.fix(total / gross * 100, 2) + '%' : '실효세율 —');
+    QQ.text('t-gross', QQ.krw(gross));
+    QQ.text('t-inc-label', '− 소득세');
+    QQ.text('t-inc', QQ.krw(inc));
+    QQ.text('t-loc', QQ.krw(loc));
+    QQ.text('t-total', QQ.krw(total));
+    QQ.text('t-net', QQ.krw(net));
+
+    window.__WT_RESULT__ = {
+      type: TYPE, gross: gross, incomeTax: inc, localTax: loc, totalTax: total, net: net,
+      due: '다음 달 10일', extra: extra
+    };
+  }
+
+  function applyType() {
+    $('wt-panel-amount').hidden = !(TYPE === 'business' || TYPE === 'other');
+    $('wt-panel-daily').hidden = TYPE !== 'daily';
+    $('wt-panel-salary').hidden = TYPE !== 'salary';
+    QQ.text('wt-mode-hint', HINTS[TYPE]);
+    QQ.text('wt-form-note', NOTES[TYPE]);
+    QQ.text('wt-amount-label', TYPE === 'other' ? '지급액 (기타소득, 세전)' : '지급액 (세전)');
+    Array.prototype.forEach.call(document.querySelectorAll('#wt-tabs .seg-btn'), function (b) {
+      var on = b.getAttribute('data-wttype') === TYPE;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    window.__WT_TYPE__ = TYPE;
+  }
+
+  function summary() {
+    calc();
+    var r = window.__WT_RESULT__;
+    return [
+      '[똑딱계산] 원천세 계산 — ' + LABELS[r.type],
+      '지급 총액 ' + QQ.krw(r.gross) + ' → 소득세 ' + QQ.krw(r.incomeTax) + ' + 지방소득세 ' + QQ.krw(r.localTax) + ' = 원천징수 ' + QQ.krw(r.totalTax),
+      '실지급액 ' + QQ.krw(r.net) + ' · 신고·납부 기한: 지급일이 속한 달의 다음 달 10일',
+      '※ 참고용 추정치 · 기준일 2026-12-22'
+    ].join('\n');
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('#wt-tabs .seg-btn'), function (b) {
+    b.addEventListener('click', function () {
+      TYPE = b.getAttribute('data-wttype') || 'business';
+      applyType();
+      calc();
+    });
+  });
+
+  $('reset-btn').addEventListener('click', function () {
+    TYPE = 'business';
+    applyType();
+    calc();
+  });
+
+  QQ.initKrwInputs();
+  applyType();
+  QQ.initCopy(summary);
+  QQ.bind(calc);
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+}
+</script>
+</body>
+</html>
