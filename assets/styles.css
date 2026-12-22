@@ -1959,3 +1959,328 @@ input[type="month"]:focus {
     padding: 5px 5px;
   }
 }
+
+/* ═══════════ 실무자급 업그레이드 (회계 3종 v2) ═══════════ */
+.pill-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 10px;
+  min-width: 0;
+}
+.pill-row-label {
+  flex: 0 0 auto;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--muted);
+  padding-top: 9px;
+  min-width: 28px;
+}
+.pill-row .filter-pills {
+  margin-top: 0;
+  min-width: 0;
+}
+.filter-pills-ind .filter-pill.is-active {
+  background: var(--teal);
+  border-color: var(--teal);
+}
+.costmode-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.costmode-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--ink-2);
+}
+.segmented {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 3px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.seg-btn {
+  border: 0;
+  background: transparent;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  line-height: 1.3;
+}
+.seg-btn:hover {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+.seg-btn.is-active {
+  background: var(--accent);
+  color: #fff;
+}
+.seg-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.costmode-hint {
+  flex: 1 1 220px;
+  font-size: 0.76rem;
+  color: var(--muted);
+  line-height: 1.5;
+  min-width: 0;
+}
+.journal-tags-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.journal-ind {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--teal);
+  background: var(--teal-soft);
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+.journal-je {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.76rem;
+  color: var(--ink-2);
+  line-height: 1.45;
+}
+.je-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  border-radius: 6px;
+  padding: 1px 6px;
+  white-space: nowrap;
+}
+.journal-meta dd.is-adj,
+.journal-meta .is-adj dd {
+  color: var(--ink-2);
+}
+.journal-meta .is-adj {
+  background: var(--warn-soft);
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+.journal-meta .is-adj dt {
+  color: var(--warn);
+}
+.journal-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 14px;
+}
+.journal-more {
+  padding: 10px 18px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  border-color: var(--accent-line);
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+}
+.journal-more:hover {
+  background: #dfeaff;
+}
+
+/* 경비처리·감가상각 심화 섹션 */
+.panel-sub {
+  margin: 2px 0 8px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.is-highlight {
+  border-color: var(--accent-line);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+.panel .sim-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+.sim-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.sim-field label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink-2);
+}
+.sim-field .hint {
+  font-weight: 500;
+  color: var(--muted);
+  font-size: 0.74rem;
+}
+.sim-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--ink-2);
+  line-height: 1.45;
+  margin-top: 10px;
+}
+.sim-check input {
+  margin-top: 3px;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+.sim-result {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: 8px;
+}
+.sim-stat {
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  min-width: 0;
+}
+.sim-stat.is-accent {
+  background: var(--accent-soft);
+  border-color: var(--accent-line);
+}
+.sim-stat.is-bad {
+  background: var(--bad-soft);
+  border-color: #f3c4c0;
+}
+.sim-stat.is-good {
+  background: var(--good-soft);
+  border-color: #bfe3cf;
+}
+.sim-stat .stat-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.sim-stat .sim-value {
+  display: block;
+  font-size: 1.06rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.sim-stat .sim-sub {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.sim-caption {
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.law-list {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+  font-size: 0.84rem;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+.law-list code {
+  font-size: 0.8rem;
+  background: #eef1f6;
+  border-radius: 4px;
+  padding: 0 4px;
+}
+.special-vat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+.special-card {
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 13px;
+  font-size: 0.82rem;
+  color: var(--ink-2);
+  line-height: 1.55;
+  min-width: 0;
+}
+.special-card h3 {
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.special-card code {
+  font-size: 0.78rem;
+  background: #eef1f6;
+  border-radius: 4px;
+  padding: 0 4px;
+}
+details.sim-panel {
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 12px 14px;
+  margin-top: 12px;
+}
+details.sim-panel > summary {
+  cursor: pointer;
+  font-weight: 800;
+  color: var(--ink);
+  font-size: 0.94rem;
+  line-height: 1.4;
+}
+details.sim-panel > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+details.sim-panel[open] > summary {
+  margin-bottom: 8px;
+}
+.journal-box .journal-je {
+  margin-bottom: 6px;
+}
+
+@media (max-width: 640px) {
+  .pill-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .pill-row-label {
+    padding-top: 0;
+  }
+  .costmode-row {
+    align-items: flex-start;
+  }
+  .journal-tags-top {
+    gap: 3px;
+  }
+}
