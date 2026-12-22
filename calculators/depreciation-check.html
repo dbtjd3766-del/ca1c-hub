@@ -7,7 +7,7 @@
 <meta name="description" content="취득가액·품목 유형·내용연수·취득일·상각 방법(정액법·정률법)을 입력하면 거래단위별 100만원 이하 즉시비용(소모품비)과 자산 감가상각 대상을 판정하고, 첫해 월할 상각을 반영한 연도별 감가상각비·장부가액 스케줄과 더존/세무사랑 계정코드(비품 212·차량운반구 208·시설장치 219·기계장치 206·소프트웨어 240·감가상각비 818/518·감가상각누계액 213/209) 분개를 보여드립니다. 업무용승용차 연 800만원 감가상각비 한도·운행기록부 미작성 1,500만원 한도 시뮬레이터와 자본적 지출(600만원·장부가액 5%)·즉시상각의제 안내를 포함합니다.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://calcddok.com/calculators/depreciation-check.html">
-<meta name="theme-color" content="#1d5bd6">
+<meta name="theme-color" content="#1d4ed8">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="똑딱계산">
 <meta property="og:locale" content="ko_KR">
@@ -21,6 +21,8 @@
 <meta name="twitter:image" content="https://calcddok.com/assets/og-cover.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d5bd6'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"100만원 기준은 부가세를 포함한 금액인가요?","acceptedAnswer":{"@type":"Answer","text":"부가가치세 매입세액을 공제받는 사업자는 공급가액(부가세 제외)이 취득가액입니다. 부가세가 포함된 카드 결제액이 1,100,000원이면 공급가액 1,000,000원으로 100만원 이하 즉시비용 대상입니다. 반대로 비영업용 소형승용차처럼 매입세액이 불공제되는 자산은 부가세 포함 금액이 취득가액이 됩니다."}},{"@type":"Question","name":"노트북·PC가 100만원을 넘어도 즉시 비용 처리할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"법인세법 시행령 제31조 제6항·소득세법 시행령 제67조 제7항은 개인용 컴퓨터(주변기기 포함), 전화기, 가구, 전기기구, 공구, 간판 등 열거 자산을 사업에 사용한 날이 속한 과세기간에 비용으로 계상하면 금액과 관계없이 손금·필요경비로 인정합니다. 다만 자산성·사업 개시·확장용 대량 구매 여부는 실무에서 세무사와 확인하세요."}},{"@type":"Question","name":"정액법과 정률법 중 무엇을 선택해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"사업자가 신고한 상각 방법을 계속 적용합니다. 신고하지 않으면 건축물·무형자산은 정액법, 그 밖의 유형자산은 정률법이 적용됩니다. 소프트웨어 등 무형자산은 정액법만 가능하며, 업무용승용차는 정액법·내용연수 5년으로 강제됩니다."}},{"@type":"Question","name":"업무용승용차 연 800만원·1,500만원 한도는 어떻게 적용되나요?","acceptedAnswer":{"@type":"Answer","text":"업무용승용차 관련비용(감가상각비·임차료·유류비·보험료·수선비·자동차세·통행료 등)은 업무전용자동차보험에 가입하고 업무사용비율을 적용해 손금을 인정합니다. 운행기록부를 작성하지 않으면 관련비용이 연 1,500만원 이하일 때 100%, 초과하면 1,500만원/관련비용 비율만 인정합니다. 감가상각비(임차료 중 감가상각비 상당액 포함)는 업무사용금액 중 연 800만원이 한도이며 초과분은 이월해 다음 연도에 손금으로 추인합니다(법인세법 §27의2, 소득세법 §33의2)."}},{"@type":"Question","name":"자본적 지출과 수익적 지출은 어떻게 구분하나요?","acceptedAnswer":{"@type":"Answer","text":"내용연수를 연장시키거나 자산 가치를 현실적으로 증가시키는 지출(개조, 엘리베이터·냉난방 설치, 피난시설, 재해 복구, 개량·확장·증설)은 자본적 지출로 자산 취득원가에 가산해 감가상각합니다. 다만 개별자산별 수선비가 600만원 미만이거나 직전 사업연도 말 장부가액의 5% 미만이거나 3년 미만 주기적 수선이면 손비 계상이 가능합니다(법인세법 시행령 §31③, 소득세법 시행령 §67③)."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"감가상각·업무용승용차 판정기 | 똑딱계산","url":"https://calcddok.com/calculators/depreciation-check.html","description":"취득가액·품목 유형·내용연수·취득일·상각 방법(정액법·정률법)을 입력하면 거래단위별 100만원 이하 즉시비용(소모품비)과 자산 감가상각 대상을 판정하고, 첫해 월할 상각을 반영한 연도별 감가상각비·장부가액 스케줄과 더존/세무사랑 계정코드(비품 212·차량운반구 208·시설장치 219·기계장치 206·소프트웨어 240·감가상각비 818/518·감가상각누계액 213/209) 분개를 보여드립니다. 업무용승용차 연 800만원 감가상각비 한도·운행기록부 미작성 1,500만원 한도 시뮬레이터와 자본적 지출(600만원·장부가액 5%)·즉시상각의제 안내를 포함합니다.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"회계·분개","item":"https://calcddok.com/index.html#accounting"},{"@type":"ListItem","position":3,"name":"감가상각·업무용승용차 판정기","item":"https://calcddok.com/calculators/depreciation-check.html"}]}</script>
@@ -44,11 +46,17 @@
 <div class="container breadcrumb-wrap"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#accounting">회계·분개</a><span aria-hidden="true">›</span><span aria-current="page">감가상각·업무용승용차 판정기</span></nav></div>
 <main id="main" class="container">
   <section class="page-head">
-    <span class="eyebrow">📉 회계·분개</span>
+    <span class="eyebrow">회계·분개</span>
     <h1>감가상각·업무용승용차 판정기</h1>
     <p class="lead">취득가액과 품목 유형·내용연수·취득일·상각 방법을 입력하면 거래단위별 100만원 이하 즉시비용(소모품비)과 자산 감가상각 대상을 판정하고, 첫해 월할 상각을 반영한 연도별 스케줄과 <strong>더존/세무사랑 계정코드</strong>(비품 212·차량운반구 208·시설장치 219·기계장치 206·소프트웨어 240·감가상각비 818/518·감가상각누계액 213/209) 및 <strong>전표 유형</strong>을 보여드립니다. 아래에서 <strong>업무용승용차 800만·1,500만원 한도</strong>와 자본적 지출·즉시상각의제도 확인하세요.</p>
-    <div class="badges"><span class="pill pill-privacy">🔒 입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">정액법 · 정률법 · 업무용승용차</span><span class="pill">계정코드 병기</span></div>
+    <div class="badges"><span class="pill pill-privacy">입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">정액법 · 정률법 · 업무용승용차</span><span class="pill">계정코드 병기</span></div>
   </section>
+
+  <nav class="quick-jump" aria-label="페이지 내 빠른 이동">
+    <a href="#calculator">감가상각 판정기</a>
+    <a href="#company-car">업무용승용차 한도</a>
+    <a href="#reference">참고표·법령</a>
+  </nav>
 
   <section class="calc-card" id="calculator" aria-label="감가상각·소모품비 판정기">
     <div class="calc-head">
@@ -129,7 +137,7 @@
   <div class="note-warn" id="res-note" hidden></div>
 </div>
     <div class="calc-foot">
-      <button type="button" id="copy-btn" class="btn-primary">📋 결과 복사</button>
+      <button type="button" id="copy-btn" class="btn-primary">결과 복사</button>
       <span class="copy-hint">참고용 추정치입니다 · 계정코드·전표유형까지 복사에 담깁니다</span>
     </div>
   </section>
@@ -138,8 +146,9 @@
 <div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
 
   <div class="article-stack">
-    <section class="panel" id="example">
-      <h2>계산 예시</h2>
+    <details class="panel ref-fold" id="example">
+      <summary><span class="ref-head"><span class="ref-title">계산 예시</span><span class="ref-desc">1,500,000원 노트북 정액법 5년 상각 계산 흐름</span></span></summary>
+      <div class="ref-body">
       <p>부가세 포함 <strong>1,500,000원</strong>(공급가액 1,363,636원)짜리 노트북을 2026년 1월에 취득해 정액법·5년으로 상각하는 경우입니다.</p>
       <div class="example-box">
         <div class="example-steps">
@@ -152,10 +161,12 @@
         </div>
       </div>
       <p class="table-caption">같은 노트북을 부가세 별도 900,000원에 샀다면 공급가액 900,000원 ≤ 1,000,000원으로 즉시비용(소모품비 830) 처리 대상입니다. 차량(비영업용 소형승용차)은 매입매출전표 54 불공·부가세 포함 금액이 취득원가입니다.</p>
-    </section>
+      </div>
+    </details>
 
-    <section class="panel" id="company-car" aria-labelledby="car-title">
-      <h2 id="car-title">🚗 업무용승용차 비용 한도 시뮬레이터 (연 800만 · 1,500만)</h2>
+    <details class="panel ref-fold" id="company-car" aria-labelledby="car-title">
+      <summary><span class="ref-head"><span class="ref-title" id="car-title">업무용승용차 비용 한도 시뮬레이터 (연 800만 · 1,500만)</span><span class="ref-desc">업무전용보험·운행기록부·업무사용비율에 따른 손금 인정액</span></span></summary>
+      <div class="ref-body">
       <p class="panel-sub">품목 유형을 <strong>차량</strong>으로 고르면 함께 확인하세요. 업무용승용차(개별소비세 과세 승용차) 관련비용은 업무전용자동차보험·운행기록부·업무사용비율에 따라 손금이 정해지고, 감가상각비(임차료 중 상당액 포함)는 연 800만원이 한도입니다.</p>
       <div class="sim-grid">
         <div class="sim-field">
@@ -184,10 +195,13 @@
       </div>
       <p class="sim-caption" id="car-verdict">—</p>
       <p class="sim-caption">근거: 법인세법 §27의2·시행령 §50의2(③ 정액법·5년, ④ 업무전용자동차보험, ⑦ 미작성 시 비율, ⑩⑪ 800만원·이월, ⑮ 소규모법인 400만·500만원) / 소득세법 §33의2·시행령 §78의3(복식부기의무자 적용, 1대 초과 미가입 시 0%, 2026년 이후). 업무외 사용금액 = 관련비용 − 업무사용금액, 총 손금불산입(당기) = 업무외 사용금액 + 감가상각비 한도초과액(이월 제외).</p>
-    </section>
+      </div>
+    </details>
 
-    <section class="panel" id="capital-expense" aria-labelledby="capex-title">
-      <h2 id="capex-title">📐 자본적 지출 vs 수익적 지출 · 즉시상각의제 (600만원 · 장부가액 5%)</h2>
+    <div class="ref-group" id="reference">
+    <details class="panel ref-fold" id="capital-expense" aria-labelledby="capex-title">
+      <summary><span class="ref-head"><span class="ref-title" id="capex-title">자본적 지출 vs 수익적 지출 · 즉시상각의제</span><span class="ref-desc">수선비 600만원·장부가액 5% 기준과 처리 방법</span></span></summary>
+      <div class="ref-body">
 
 <div class="table-wrap">
   <table class="data-table" style="min-width:540px">
@@ -202,10 +216,12 @@
 </div>
 <p class="table-caption">실무 판단: 공사 명칭보다 계약서·내역서로 내용연수 연장·가치 증가 여부를 입증해야 합니다. 임차 인테리어는 시설장치(219·임차시설물)로 자산 계상 후 업종별 기준내용연수 또는 임대기간 등을 확인해 상각합니다.</p>
 
-    </section>
+      </div>
+    </details>
 
-    <section class="panel" id="biz-compare" aria-labelledby="dep-biz-title">
-      <h2 id="dep-biz-title">법인 vs 개인사업자 차이</h2>
+    <details class="panel ref-fold" id="biz-compare" aria-labelledby="dep-biz-title">
+      <summary><span class="ref-head"><span class="ref-title" id="dep-biz-title">법인 vs 개인사업자 차이</span><span class="ref-desc">감가상각 결산조정·업무용승용차 특례 차이</span></span></summary>
+      <div class="ref-body">
 
 <div class="table-wrap">
   <table class="data-table" style="min-width:540px">
@@ -222,19 +238,12 @@
 </div>
 <p class="table-caption">법인세법·소득세법 현행 조문(시행 2026.7.1 / 시행령 2026.12.3) 기준 참고 표입니다.</p>
 
-    </section>
+      </div>
+    </details>
 
-    <section class="panel tips-panel" id="tips" aria-labelledby="tips-title">
-  <h2 id="tips-title"><span class="tips-icon" aria-hidden="true">💡</span> 실전 활용 팁 · 자주 틀리는 포인트</h2>
-  <ul class="tip-list">
-<li class="tip-item"><strong class="tip-title">100만원은 &#x27;거래단위&#x27;와 &#x27;취득가액&#x27;으로 판단</strong><span class="tip-body">낱개로 100만원 이하라도 여러 부품이 합쳐져야 작동하는 설비라면 전체 금액으로 따지고, 각각 독립적으로 쓸 수 있는 물건은 하나씩 따집니다. 부가세 공제 대상은 공급가액, 소형승용차처럼 불공제면 부가세 포함 금액이 취득가액입니다. 사업 개시·확장용 대량 구매 자산은 즉시비용 대상에서 빠집니다.</span></li>
-<li class="tip-item"><strong class="tip-title">즉시비용은 &#x27;사용한 해&#x27;에 계상해야 인정</strong><span class="tip-body">100만원 이하 자산은 사업에 사용한 날이 속하는 사업연도의 손비로 계상한 것에 한정해 인정됩니다. 올해 자산으로 올려 두고 내년에 비용으로 바꾸거나 신고 후 경정청구로 바꿀 수 없으니, 결산 전에 자산·비용 구분을 정해야 합니다. 계정코드는 소모품비 830, 비품 212·차량운반구 208·시설장치 219·기계장치 206입니다.</span></li>
-<li class="tip-item"><strong class="tip-title">감가상각은 결산조정 — 업무용승용차는 800만원 한도</strong><span class="tip-body">감가상각비는 결산에 계상해야 손금으로 인정되는 결산조정 항목입니다. 업무용승용차는 정액법·5년이 강제되고, 업무전용자동차보험·운행기록부 요건과 연 800만원 감가상각비 한도(초과분 이월), 운행기록부 미작성 시 1,500만원 한도를 함께 확인해야 합니다(법인세법 시행령 §50의2).</span></li>
-  </ul>
-</section>
-
-    <section class="panel" id="criteria">
-      <h2>판정 기준 &amp; 근거 법령</h2>
+    <details class="panel ref-fold" id="criteria">
+      <summary><span class="ref-head"><span class="ref-title">판정 기준 &amp; 근거 법령</span><span class="ref-desc">100만원 즉시비용·내용연수·상각률·계정코드 기준표</span></span></summary>
+      <div class="ref-body">
 
 <h3>2026년 현행 기준 (2026-12-22 확인)</h3>
 <div class="table-wrap">
@@ -259,7 +268,14 @@
 </div>
 <p class="table-caption">법령은 국가법령정보센터 현행 조문(법인세법 시행 2026.7.1, 법인세법 시행령 시행 2026.12.3, 법인세법 시행규칙 시행 2026.7.1, 소득세법 시행령 시행 2026.12.3)을 2026-12-22 기준으로 확인했습니다. 업종별 기준내용연수는 사업 내용에 따라 세무사와 확인하세요.</p>
 
-      <h3 style="margin-top:18px">관련 법령 조문</h3>
+      <div class="note-warn"><strong>꼭 확인하세요.</strong> 100만원 이하 즉시비용은 사업에 사용한 날이 속한 사업연도의 손비로 계상한 것에 한정해 인정됩니다. 사업 개시·확장을 위한 대량 구매 자산, 고유 업무의 성질상 대량으로 보유하는 자산은 즉시비용 대상에서 제외되며, 업무용승용차는 별도의 감가상각비 한도와 운행기록 요건이 적용됩니다.</div>
+      <p class="disclaimer">※ 본 판정기는 일반 중소기업·개인사업자 실무를 위한 <strong>참고용 도구</strong>입니다. 업종별 기준내용연수, 자산성 판단, 신고 방법은 개별 사업의 사실관계에 따라 달라질 수 있으므로 특수 거래 및 최종 신고는 세무사 등 전문가나 국세청(126)에 확인하세요. 법령 기준일: 2026-12-22.</p>
+      </div>
+    </details>
+
+    <details class="panel ref-fold" id="law-refs">
+      <summary><span class="ref-head"><span class="ref-title">관련 법령 조문</span><span class="ref-desc">법인세법 §23·§27의2, 소득세법 §33의2, 시행규칙 별표 4</span></span></summary>
+      <div class="ref-body">
 
 <ul class="law-list">
   <li><strong>감가상각 일반</strong> — 법인세법 §23, 시행령 §26(상각범위액·월할·잔존가액), §32(상각부인액) / 소득세법 §33①6, 시행령 §62~§66</li>
@@ -270,14 +286,28 @@
   <li>법령 원문: <a href="https://www.law.go.kr/" target="_blank" rel="noopener noreferrer">국가법령정보센터 (law.go.kr)</a></li>
 </ul>
 
-      <div class="note-warn"><strong>꼭 확인하세요.</strong> 100만원 이하 즉시비용은 사업에 사용한 날이 속한 사업연도의 손비로 계상한 것에 한정해 인정됩니다. 사업 개시·확장을 위한 대량 구매 자산, 고유 업무의 성질상 대량으로 보유하는 자산은 즉시비용 대상에서 제외되며, 업무용승용차는 별도의 감가상각비 한도와 운행기록 요건이 적용됩니다.</div>
-      <p class="disclaimer">※ 본 판정기는 일반 중소기업·개인사업자 실무를 위한 <strong>참고용 도구</strong>입니다. 업종별 기준내용연수, 자산성 판단, 신고 방법은 개별 사업의 사실관계에 따라 달라질 수 있으므로 특수 거래 및 최종 신고는 세무사 등 전문가나 국세청(126)에 확인하세요. 법령 기준일: 2026-12-22.</p>
-    </section>
+      </div>
+    </details>
+    </div>
+
+    <details class="panel tips-panel ref-fold" id="tips" aria-labelledby="tips-title">
+  <summary>
+  <span class="ref-head"><span class="ref-title" id="tips-title">실전 활용 팁 · 자주 틀리는 포인트</span>
+  <span class="ref-desc">100만원 기준·즉시비용 계상 시점·800만원 한도 포인트 3가지</span></span>
+  </summary>
+  <div class="ref-body">
+  <ul class="tip-list">
+<li class="tip-item"><strong class="tip-title">100만원은 &#x27;거래단위&#x27;와 &#x27;취득가액&#x27;으로 판단</strong><span class="tip-body">낱개로 100만원 이하라도 여러 부품이 합쳐져야 작동하는 설비라면 전체 금액으로 따지고, 각각 독립적으로 쓸 수 있는 물건은 하나씩 따집니다. 부가세 공제 대상은 공급가액, 소형승용차처럼 불공제면 부가세 포함 금액이 취득가액입니다. 사업 개시·확장용 대량 구매 자산은 즉시비용 대상에서 빠집니다.</span></li>
+<li class="tip-item"><strong class="tip-title">즉시비용은 &#x27;사용한 해&#x27;에 계상해야 인정</strong><span class="tip-body">100만원 이하 자산은 사업에 사용한 날이 속하는 사업연도의 손비로 계상한 것에 한정해 인정됩니다. 올해 자산으로 올려 두고 내년에 비용으로 바꾸거나 신고 후 경정청구로 바꿀 수 없으니, 결산 전에 자산·비용 구분을 정해야 합니다. 계정코드는 소모품비 830, 비품 212·차량운반구 208·시설장치 219·기계장치 206입니다.</span></li>
+<li class="tip-item"><strong class="tip-title">감가상각은 결산조정 — 업무용승용차는 800만원 한도</strong><span class="tip-body">감가상각비는 결산에 계상해야 손금으로 인정되는 결산조정 항목입니다. 업무용승용차는 정액법·5년이 강제되고, 업무전용자동차보험·운행기록부 요건과 연 800만원 감가상각비 한도(초과분 이월), 운행기록부 미작성 시 1,500만원 한도를 함께 확인해야 합니다(법인세법 시행령 §50의2).</span></li>
+  </ul>
+  </div>
+</details>
 
     <section class="panel" id="faq">
       <h2>자주 묻는 질문</h2>
       <div class="faq-list">
-<details class="faq-item" open><summary>Q. 100만원 기준은 부가세를 포함한 금액인가요?</summary><div class="faq-a"><p>부가가치세 매입세액을 공제받는 사업자는 공급가액(부가세 제외)이 취득가액입니다. 부가세가 포함된 카드 결제액이 1,100,000원이면 공급가액 1,000,000원으로 100만원 이하 즉시비용 대상입니다. 반대로 비영업용 소형승용차처럼 매입세액이 불공제되는 자산은 부가세 포함 금액이 취득가액이 됩니다.</p></div></details>
+<details class="faq-item"><summary>Q. 100만원 기준은 부가세를 포함한 금액인가요?</summary><div class="faq-a"><p>부가가치세 매입세액을 공제받는 사업자는 공급가액(부가세 제외)이 취득가액입니다. 부가세가 포함된 카드 결제액이 1,100,000원이면 공급가액 1,000,000원으로 100만원 이하 즉시비용 대상입니다. 반대로 비영업용 소형승용차처럼 매입세액이 불공제되는 자산은 부가세 포함 금액이 취득가액이 됩니다.</p></div></details>
 <details class="faq-item"><summary>Q. 노트북·PC가 100만원을 넘어도 즉시 비용 처리할 수 있나요?</summary><div class="faq-a"><p>법인세법 시행령 제31조 제6항·소득세법 시행령 제67조 제7항은 개인용 컴퓨터(주변기기 포함), 전화기, 가구, 전기기구, 공구, 간판 등 열거 자산을 사업에 사용한 날이 속한 과세기간에 비용으로 계상하면 금액과 관계없이 손금·필요경비로 인정합니다. 다만 자산성·사업 개시·확장용 대량 구매 여부는 실무에서 세무사와 확인하세요.</p></div></details>
 <details class="faq-item"><summary>Q. 정액법과 정률법 중 무엇을 선택해야 하나요?</summary><div class="faq-a"><p>사업자가 신고한 상각 방법을 계속 적용합니다. 신고하지 않으면 건축물·무형자산은 정액법, 그 밖의 유형자산은 정률법이 적용됩니다. 소프트웨어 등 무형자산은 정액법만 가능하며, 업무용승용차는 정액법·내용연수 5년으로 강제됩니다.</p></div></details>
 <details class="faq-item"><summary>Q. 업무용승용차 연 800만원·1,500만원 한도는 어떻게 적용되나요?</summary><div class="faq-a"><p>업무용승용차 관련비용(감가상각비·임차료·유류비·보험료·수선비·자동차세·통행료 등)은 업무전용자동차보험에 가입하고 업무사용비율을 적용해 손금을 인정합니다. 운행기록부를 작성하지 않으면 관련비용이 연 1,500만원 이하일 때 100%, 초과하면 1,500만원/관련비용 비율만 인정합니다. 감가상각비(임차료 중 감가상각비 상당액 포함)는 업무사용금액 중 연 800만원이 한도이며 초과분은 이월해 다음 연도에 손금으로 추인합니다(법인세법 §27의2, 소득세법 §33의2).</p></div></details>
@@ -288,9 +318,9 @@
     <section class="panel" id="related">
       <h2>함께 쓰면 좋은 도구</h2>
 <div class="related-grid">
-<a class="related-card" href="../calculators/account-journal.html"><span class="r-icon" aria-hidden="true">📒</span><span><span class="r-title">계정과목·분개 검색기</span><span class="r-sub">실무 사례 178건 — 계정코드·전표유형·업종별</span></span></a>
-<a class="related-card" href="../calculators/expense-evidence.html"><span class="r-icon" aria-hidden="true">🧾</span><span><span class="r-title">경비처리·적격증빙 판정기</span><span class="r-sub">전표유형·계정코드·기업업무추진비 한도 시뮬레이터</span></span></a>
-<a class="related-card" href="../calculators/vat-simplified.html"><span class="r-icon" aria-hidden="true">🧾</span><span><span class="r-title">간이과세자 부가가치세</span><span class="r-sub">자영업·셀러 마진</span></span></a>
+<a class="related-card" href="../calculators/account-journal.html"><span><span class="r-title">계정과목·분개 검색기</span><span class="r-sub">실무 사례 178건 — 계정코드·전표유형·업종별</span></span></a>
+<a class="related-card" href="../calculators/expense-evidence.html"><span><span class="r-title">경비처리·적격증빙 판정기</span><span class="r-sub">전표유형·계정코드·기업업무추진비 한도 시뮬레이터</span></span></a>
+<a class="related-card" href="../calculators/vat-simplified.html"><span><span class="r-title">간이과세자 부가가치세</span><span class="r-sub">자영업·셀러 마진</span></span></a>
 </div>
     </section>
   </div>
@@ -313,13 +343,25 @@
   </div>
   <div class="container footer-bottom">
     <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+    <p class="footer-app">홈 화면에 앱처럼 추가하기 — 브라우저 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p>
   </div>
 </footer>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+}
+</script>
 <script src="../assets/common.js"></script>
 <script>
 (function () {
   'use strict';
   var $ = QQ.el;
+  Array.prototype.forEach.call(document.querySelectorAll('.quick-jump a[href^="#"]'), function (a) {
+    a.addEventListener('click', function () {
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (t && t.tagName === 'DETAILS') t.open = true;
+    });
+  });
   var ITEMS = {
     laptop: { label: '노트북·PC·사무집기', asset: '비품', assetKey: '비품', life: 5, kind: 'tangible', listed: true },
     software: { label: '소프트웨어', asset: '소프트웨어', assetKey: '소프트웨어', life: 5, kind: 'intangible' },

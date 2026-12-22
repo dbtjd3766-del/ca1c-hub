@@ -2,31 +2,31 @@
    화이트 카드 + 쿨 그레이 배경 + 코발트 블루 포인트 */
 
 :root {
-  --bg: #f5f7fa;
+  --bg: #f8fafc;
   --surface: #ffffff;
-  --surface-soft: #f7faff;
-  --ink: #181f29;
-  --ink-2: #344054;
-  --muted: #5b6575;
-  --muted-2: #7c8698;
-  --line: #e3e8ef;
-  --line-strong: #cfd6e1;
-  --accent: #1d5bd6;
-  --accent-dark: #1748ab;
-  --accent-soft: #eaf1ff;
-  --accent-line: #c9dbfb;
-  --teal: #0e8f8d;
-  --teal-soft: #e5f5f4;
-  --good: #0f7b4f;
-  --good-soft: #e6f5ec;
-  --warn: #a85a05;
-  --warn-soft: #fff3e0;
-  --bad: #b5322a;
-  --bad-soft: #fdecea;
-  --radius: 18px;
+  --surface-soft: #f8fafc;
+  --ink: #111827;
+  --ink-2: #374151;
+  --muted: #6b7280;
+  --muted-2: #9ca3af;
+  --line: #e5e7eb;
+  --line-strong: #d1d5db;
+  --accent: #2563eb;
+  --accent-dark: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --accent-line: #dbeafe;
+  --teal: #0f766e;
+  --teal-soft: #ecfdf5;
+  --good: #047857;
+  --good-soft: #ecfdf5;
+  --warn: #92400e;
+  --warn-soft: #fffbeb;
+  --bad: #b91c1c;
+  --bad-soft: #fef2f2;
+  --radius: 16px;
   --radius-sm: 12px;
-  --shadow: 0 1px 2px rgba(24, 31, 41, 0.04), 0 10px 28px rgba(24, 31, 41, 0.06);
-  --shadow-sm: 0 1px 2px rgba(24, 31, 41, 0.05);
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
 }
 
 *,
@@ -66,7 +66,7 @@ body::before {
   position: absolute;
   inset: 0 0 auto 0;
   height: 340px;
-  background: linear-gradient(180deg, #e9f0fc 0%, rgba(245, 247, 250, 0) 100%);
+  background: linear-gradient(180deg, #eef3fa 0%, rgba(248, 250, 252, 0) 100%);
   z-index: -1;
   pointer-events: none;
 }
@@ -165,12 +165,12 @@ p {
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #1d5bd6 0%, #0e8f8d 100%);
+  background: var(--accent);
   color: #fff;
   font-weight: 800;
   font-size: 1rem;
   letter-spacing: -0.04em;
-  box-shadow: 0 4px 10px rgba(29, 91, 214, 0.28);
+  box-shadow: none;
 }
 
 .brand-name {
@@ -257,9 +257,9 @@ p {
 }
 
 .pill-privacy {
-  color: var(--good);
-  background: var(--good-soft);
-  border-color: #c7e8d5;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  border-color: var(--accent-line);
   white-space: normal;
 }
 
@@ -565,7 +565,7 @@ p {
 .tile-top {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 8px;
 }
 
@@ -896,7 +896,7 @@ input::placeholder {
 /* ───────── Result panel ───────── */
 .result-panel {
   margin-top: 20px;
-  background: linear-gradient(180deg, #f7faff 0%, #ffffff 100%);
+  background: var(--surface);
   border: 1px solid var(--accent-line);
   border-radius: 16px;
   padding: clamp(16px, 3.2vw, 24px);
@@ -2282,5 +2282,263 @@ details.sim-panel[open] > summary {
   }
   .journal-tags-top {
     gap: 3px;
+  }
+}
+
+/* ═══════════ 화면 다이어트 · 접기(progressive disclosure) ═══════════ */
+.quick-jump {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: -4px 0 14px;
+}
+.quick-jump a {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
+}
+.quick-jump a:hover {
+  border-color: var(--accent);
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+}
+.quick-jump a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+#calculator,
+.ref-group,
+details.ref-fold,
+details.journal-filter-fold {
+  scroll-margin-top: 78px;
+}
+
+/* 요약 바가 흰 카드처럼 보이는 아코디언 */
+details.panel.ref-fold {
+  padding: 0;
+  overflow: hidden;
+  background: var(--surface);
+}
+details.panel.ref-fold > summary {
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+  display: block;
+  padding: 16px 52px 16px 20px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  min-width: 0;
+}
+details.panel.ref-fold > summary::-webkit-details-marker {
+  display: none;
+}
+details.panel.ref-fold > summary::after {
+  content: "▾";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--muted);
+  line-height: 1;
+}
+details.panel.ref-fold[open] > summary::after {
+  content: "▴";
+}
+details.panel.ref-fold[open] > summary {
+  border-bottom: 1px solid var(--line);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+details.panel.ref-fold > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.ref-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.ref-title {
+  display: block;
+  font-size: 1.08rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.ref-desc {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.ref-fold .ref-body {
+  padding: 16px 20px 20px;
+  min-width: 0;
+}
+.ref-fold .ref-body > h3:first-child {
+  margin-top: 0;
+}
+.ref-group {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+details.panel.tips-panel.ref-fold {
+  background: var(--surface);
+}
+details.tips-panel.ref-fold .ref-body {
+  padding-top: 12px;
+}
+
+/* 분개 검색기 필터 접기 */
+details.journal-filter-fold {
+  margin-top: 10px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  min-width: 0;
+}
+details.journal-filter-fold > summary {
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+  display: block;
+  padding: 10px 38px 10px 14px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink-2);
+  line-height: 1.45;
+  border-radius: 11px;
+}
+details.journal-filter-fold > summary::-webkit-details-marker {
+  display: none;
+}
+details.journal-filter-fold > summary::after {
+  content: "▾";
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1;
+}
+details.journal-filter-fold[open] > summary::after {
+  content: "▴";
+}
+details.journal-filter-fold.is-filtered > summary {
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+}
+details.journal-filter-fold > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.journal-filter-body {
+  padding: 2px 14px 12px;
+  border-top: 1px solid var(--line);
+}
+.journal-filter-body .pill-row:first-child {
+  margin-top: 10px;
+}
+.finder-search--plain input {
+  padding-left: 16px;
+}
+
+/* 분개 카드 상세 접기 */
+.journal-detail {
+  margin-top: 2px;
+  min-width: 0;
+}
+.journal-detail > summary {
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+  display: block;
+  padding: 7px 34px 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-soft);
+  color: var(--accent-dark);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.journal-detail > summary::-webkit-details-marker {
+  display: none;
+}
+.journal-detail > summary::after {
+  content: "▾";
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1;
+}
+.journal-detail[open] > summary::after {
+  content: "▴";
+}
+.journal-detail[open] > summary {
+  border-radius: 10px 10px 0 0;
+  border-bottom: 0;
+}
+.journal-detail > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.journal-detail-body {
+  border: 1px solid var(--line);
+  border-top: 0;
+  border-radius: 0 0 10px 10px;
+  padding: 10px 11px 12px;
+  background: var(--surface);
+  min-width: 0;
+}
+.journal-detail-body .journal-kw {
+  margin: 0 0 8px;
+}
+.journal-copy {
+  padding: 6px 10px;
+  font-size: 0.78rem;
+}
+
+.footer-app {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  color: var(--muted-2);
+}
+
+@media (max-width: 640px) {
+  details.panel.ref-fold > summary {
+    padding: 14px 44px 14px 16px;
+  }
+  details.panel.ref-fold > summary::after {
+    right: 16px;
+  }
+  .ref-title {
+    font-size: 1rem;
+  }
+  .ref-fold .ref-body {
+    padding: 14px 16px 16px;
+  }
+  .quick-jump {
+    margin: -2px 0 12px;
   }
 }
