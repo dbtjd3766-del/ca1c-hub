@@ -2849,3 +2849,54 @@ details.journal-filter-fold > summary:focus-visible {
     display: none !important;
   }
 }
+
+/* ───────── 금융·대출 계산기 4종 ───────── */
+.fin-bar-row {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+  font-size: 0.82rem;
+}
+.fin-bar-label {
+  color: var(--ink-2);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.fin-bar-track {
+  height: 12px;
+  min-width: 0;
+  background: #eef1f6;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.fin-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 999px;
+}
+.fin-bar-value {
+  color: var(--ink-2);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* 모바일 헤더: 메뉴 5개(자영업·급여·회계·금융·소개)가 390px에서 한 줄에 들어가도록 */
+@media (max-width: 640px) {
+  .header-inner {
+    gap: 5px;
+  }
+  .site-nav {
+    gap: 1px;
+  }
+  .site-nav a {
+    font-size: 0.72rem;
+    padding: 4px 3px;
+    letter-spacing: -0.02em;
+  }
+  .brand-name {
+    font-size: 0.95rem;
+  }
+}

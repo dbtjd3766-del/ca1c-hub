@@ -2,7 +2,7 @@
    - 온라인일 때는 항상 네트워크에서 최신 파일을 받고 캐시를 갱신합니다.
    - 오프라인일 때만 캐시에 저장된 파일로 대체합니다.
    - googleda65f69e0b57f945.html / sitemap.xml / ads.txt 는 캐싱하지 않습니다. */
-const CACHE_NAME = 'ttakttak-v3';
+const CACHE_NAME = 'ttakttak-v4';
 const PRECACHE = [
   '/',
   '/index.html',
@@ -36,7 +36,11 @@ const PRECACHE = [
   '/calculators/prorated-salary.html',
   '/calculators/parttime-labor-cost.html',
   '/calculators/vat-general.html',
-  '/calculators/rent-pyeong-convert.html'
+  '/calculators/rent-pyeong-convert.html',
+  '/calculators/savings-interest.html',
+  '/calculators/loan-repayment.html',
+  '/calculators/compound-growth.html',
+  '/calculators/insurance-guide.html'
 ];
 const NEVER_CACHE = [
   '/googleda65f69e0b57f945.html',

@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>적정 보험료·갱신형 비갱신형 비교 계산기 (소득 대비 5~10% 점검) | 똑딱계산</title>
+<meta name="description" content="월 소득 대비 보험료 비중이 적정 참고 범위(5~10%)인지 점검하고, 갱신형과 비갱신형의 10·20·30·40년 누적 보험료와 역전 시점(손익분기 연차)을 비교합니다. 실제 견적이 아닌 참고용 계산기입니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://calcddok.com/calculators/insurance-guide.html">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="똑딱계산">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="적정 보험료·갱신형 비갱신형 비교 계산기 (소득 대비 5~10% 점검) | 똑딱계산">
+<meta property="og:description" content="월 소득 대비 보험료 비중이 적정 참고 범위(5~10%)인지 점검하고, 갱신형과 비갱신형의 10·20·30·40년 누적 보험료와 역전 시점(손익분기 연차)을 비교합니다. 실제 견적이 아닌 참고용 계산기입니다.">
+<meta property="og:url" content="https://calcddok.com/calculators/insurance-guide.html">
+<meta property="og:image" content="https://calcddok.com/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="적정 보험료·갱신형 비갱신형 비교 계산기 (소득 대비 5~10% 점검) | 똑딱계산">
+<meta name="twitter:description" content="월 소득 대비 보험료 비중이 적정 참고 범위(5~10%)인지 점검하고, 갱신형과 비갱신형의 10·20·30·40년 누적 보험료와 역전 시점(손익분기 연차)을 비교합니다. 실제 견적이 아닌 참고용 계산기입니다.">
+<meta name="twitter:image" content="https://calcddok.com/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'%3E%EB%98%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"소득 대비 적정 보험료 비율은 정해져 있나요?","acceptedAnswer":{"@type":"Answer","text":"금융당국이 법으로 정한 기준은 없습니다. 보험사와 전문가들이 통상 참고선으로 쓰는 범위는 월 소득의 5~10%입니다. 소득이 낮거나 저축 목표가 있으면 5%부터, 부양가족이 많고 소득을 책임지는 사람이면 보장을 우선해 7~10% 안에서 점검하는 정도로 보세요."}},{"@type":"Question","name":"갱신형과 비갱신형은 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"갱신형은 가입 때 보험료가 낮은 대신 3~10년 주기로 갱신할 때 나이와 위험률이 반영되어 보험료가 오르고, 보장을 유지하는 동안 계속 냅니다. 비갱신형은 가입 때 정한 보험료를 10년·20년 같은 납입기간 동안 내고 납입기간이 끝나면 추가 납입 없이 만기(예: 80~100세)까지 보장받습니다."}},{"@type":"Question","name":"손익분기(역전) 시점은 무엇을 의미하나요?","acceptedAnswer":{"@type":"Answer","text":"가입 후 경과한 달까지 갱신형과 비갱신형이 낸 보험료 누적액이 같아졌다가 갱신형이 처음 더 커지는 시점입니다. 이 시점 전에는 갱신형 누적 납입액이 적고, 이후에는 갱신형이 계속 보험료를 내므로 장기 유지에서는 비갱신형이 유리해질 수 있습니다."}},{"@type":"Question","name":"이 계산 결과로 보험을 해지하거나 갈아타도 되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 기존 계약을 해지하고 새 계약으로 옮기는 승환은 금전적 손실과 보장 공백이 생길 수 있고, 계산기는 해지환급금·보장 내용·납입면제·물가 등을 반영하지 않습니다. 해지나 감액 전에는 보험사와 약관을 확인하고 비교해 보세요."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"적정 보험료·갱신형 비교 계산기 | 똑딱계산","url":"https://calcddok.com/calculators/insurance-guide.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://calcddok.com/"},{"@type":"ListItem","position":2,"name":"금융·대출","item":"https://calcddok.com/index.html#finance"},{"@type":"ListItem","position":3,"name":"적정 보험료·갱신형 비교 계산기","item":"https://calcddok.com/calculators/insurance-guide.html"}]}</script>
+</head><body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="똑딱계산 홈">
+      <span class="brand-mark" aria-hidden="true">똑</span>
+      <span class="brand-name">똑딱계산</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html#margin">자영업·셀러</a>
+      <a href="../index.html#payroll">급여·세금</a>
+      <a href="../index.html#accounting">회계·분개</a>
+      <a href="../index.html#finance">금융·대출</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+<div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="../index.html#finance">금융·대출</a><span aria-hidden="true">›</span><span aria-current="page">적정 보험료·갱신형 비교 계산기</span></nav></div>
+<main id="main" class="container">
+  <section class="page-head">
+    <span class="eyebrow">금융·대출</span>
+    <h1>적정 보험료·갱신형 비교 계산기</h1>
+    <p class="lead">매달 내는 보험료가 실수령액의 몇 %인지 점검하고, 갱신형과 비갱신형의 누적 납입액이 언제 역전되는지 비교합니다. 실제 가입 보험료는 나이·성별·병력·약관마다 달라 이 계산기는 정확한 견적이 아닌 지출 점검·비교용 참고 계산기입니다.</p>
+    <div class="badges"><span class="pill pill-privacy">입력값은 서버로 전송되지 않습니다</span><span class="pill">기준일 2026.12.22</span><span class="pill">금융·대출</span></div>
+  </section>
+  <div class="note-warn" id="ins-disclaim" style="margin:0 0 16px"><strong>정직한 안내.</strong> 실제 가입 보험료는 나이·성별·병력·직업·보장 내용·약관마다 달라 이 계산기는 정확한 견적이 아닙니다. 보험료 지출 점검과 갱신형·비갱신형 누적 비용 비교를 위한 <strong>참고용 계산기</strong>입니다.</div>
+
+  <section class="calc-card" id="calculator" aria-label="계산기">
+    <div class="calc-head">
+      <h2>보험료 점검 · 비교</h2>
+      <button type="button" id="reset-btn" class="btn-ghost">초기화</button>
+    </div>
+    <div class="costmode-row" style="margin-top:0">
+      <span class="costmode-label">계산 메뉴</span>
+      <div class="segmented" id="ins-tabs" role="group" aria-label="보험료 계산 메뉴">
+        <button type="button" class="seg-btn is-active" data-insmode="ratio" aria-pressed="true">소득 대비 적정 보험료 점검</button>
+        <button type="button" class="seg-btn" data-insmode="renew" aria-pressed="false">갱신형 vs 비갱신형 비교</button>
+      </div>
+      <span class="costmode-hint" id="ins-mode-hint">이번 달 보험료가 월 소득의 5~10% 참고 범위 안인지 점검합니다</span>
+    </div>
+<form id="calc-form" novalidate autocomplete="off">
+  <div id="ins-ratio-panel">
+    <div class="field-grid" style="margin-top:14px">
+      <div class="field">
+        <label for="ins-income">소득 <span class="hint">(세후 실수령액 권장)</span></label>
+        <div class="input-wrap"><input id="ins-income" class="js-krw" type="text" inputmode="numeric" value="3,200,000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-income-unit">소득 입력 기준</label>
+        <select id="ins-income-unit">
+          <option value="month" selected>월 실수령액</option>
+          <option value="year">연소득 (세후)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="ins-premium">현재 월 총 보험료 <span class="hint">(실손·보장성·자동차 월환산)</span></label>
+        <div class="input-wrap"><input id="ins-premium" class="js-krw" type="text" inputmode="numeric" value="250,000"><span class="unit">원 / 월</span></div>
+      </div>
+    </div>
+    <p class="table-caption" style="margin-top:8px">저축성·연금저축 보험료는 제외하고, 가족 명의라도 내 통장에서 나가는 보장성 보험료는 합산해 입력하세요.</p>
+  </div>
+  <div id="ins-renew-panel" hidden>
+    <div class="field-grid" style="margin-top:14px">
+      <div class="field">
+        <label for="ins-level-premium">비갱신형 월 보험료</label>
+        <div class="input-wrap"><input id="ins-level-premium" class="js-krw" type="text" inputmode="numeric" value="60,000"><span class="unit">원 / 월</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-level-pay">비갱신형 납입기간</label>
+        <div class="input-wrap"><input id="ins-level-pay" type="number" step="1" min="1" max="60" value="20"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-start-age">가입 나이</label>
+        <div class="input-wrap"><input id="ins-start-age" type="number" step="1" min="0" max="80" value="30"><span class="unit">세</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-end-age">보장 만기 나이</label>
+        <div class="input-wrap"><input id="ins-end-age" type="number" step="1" min="20" max="120" value="100"><span class="unit">세</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-renew-init">갱신형 초기 월 보험료</label>
+        <div class="input-wrap"><input id="ins-renew-init" class="js-krw" type="text" inputmode="numeric" value="30,000"><span class="unit">원 / 월</span></div>
+      </div>
+      <div class="field">
+        <label for="ins-renew-cycle">갱신 주기</label>
+        <select id="ins-renew-cycle">
+          <option value="3">3년</option>
+          <option value="5" selected>5년</option>
+          <option value="10">10년</option>
+          <option value="15">15년</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="ins-renew-inc">갱신 시 평균 인상률 가정</label>
+        <div class="input-wrap"><input id="ins-renew-inc" type="number" step="1" min="0" max="200" value="30"><span class="unit">%</span></div>
+      </div>
+    </div>
+    <p class="table-caption" style="margin-top:8px">보장기간은 가입 나이부터 보장 만기 나이까지로 계산합니다(예: 30세 가입·80세 만기=50년, 100세 만기=70년). 인상률은 갱신 1회마다 이전 보험료에 곱해지는 가정값입니다.</p>
+  </div>
+</form>
+
+<div class="result-panel" id="ins-rp-ratio" aria-live="polite">
+  <p class="result-label">보험료 비중 (월 보험료 ÷ 월 소득)</p>
+  <div class="result-main" id="res-ins-ratio">—</div>
+  <p class="result-note" id="res-ins-verdict">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">참고 하한 (5%)</span><span class="stat-value" id="res-ins-band5">—</span><span class="stat-sub">월 보험료 기준</span></div>
+    <div class="stat"><span class="stat-label">참고 상한 (10%)</span><span class="stat-value" id="res-ins-band10">—</span><span class="stat-sub">월 보험료 기준</span></div>
+    <div class="stat"><span class="stat-label">10% 기준 초과·여유</span><span class="stat-value" id="res-ins-gap">—</span><span class="stat-sub" id="res-ins-gap-sub">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">10년 누적 납입액</span><span class="stat-value" id="res-ins-10y">—</span><span class="stat-sub" id="res-ins-annual-sub">연 납입액 —</span></div>
+  </div>
+  <div class="ins-gauge" aria-hidden="true" style="position:relative;height:14px;background:#eef1f6;border-radius:999px;overflow:hidden;margin-top:14px">
+    <div style="position:absolute;left:0;top:0;bottom:0;width:33.33%;background:var(--good-soft)"></div>
+    <div style="position:absolute;left:33.33%;top:0;bottom:0;width:33.33%;background:var(--accent-soft)"></div>
+    <div id="ins-gauge-fill" style="position:absolute;left:0;top:0;bottom:0;width:0%;background:var(--accent);opacity:.85;border-radius:999px"></div>
+  </div>
+  <p class="table-caption">막대는 0~15% 범위이며, 초록 0~5% · 파랑 5~10% · 회색 10~15% 구간입니다. 5~10%는 공식 기준이 아닌 통상 참고 범위입니다.</p>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:420px">
+      <thead><tr><th>점검 항목</th><th class="num">금액 · 비율</th></tr></thead>
+      <tbody>
+        <tr><td>월 소득 (환산)</td><td class="num" id="t-ins-income">—</td></tr>
+        <tr><td>현재 월 총 보험료</td><td class="num" id="t-ins-premium">—</td></tr>
+        <tr><td>보험료 비중</td><td class="num" id="t-ins-ratio">—</td></tr>
+        <tr><td>10% 기준 초과·여유</td><td class="num" id="t-ins-gap">—</td></tr>
+        <tr><td>연 납입액 (월 × 12)</td><td class="num" id="t-ins-annual">—</td></tr>
+        <tr class="is-total"><td>10년 누적 납입액 (월 × 120)</td><td class="num" id="t-ins-10y">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="result-panel" id="ins-rp-renew" aria-live="polite" hidden>
+  <p class="result-label">누적 보험료 역전 시점 (손익분기)</p>
+  <div class="result-main" id="res-ins-breakeven">—</div>
+  <p class="result-note" id="res-ins-breakeven-note">—</p>
+  <div class="stat-grid">
+    <div class="stat"><span class="stat-label">첫 갱신 후 월 보험료</span><span class="stat-value" id="res-ins-first-renew">—</span><span class="stat-sub" id="res-ins-first-renew-sub">—</span></div>
+    <div class="stat"><span class="stat-label">20년 갱신형 누적</span><span class="stat-value" id="res-ins-20-re">—</span></div>
+    <div class="stat"><span class="stat-label">20년 비갱신형 누적</span><span class="stat-value" id="res-ins-20-lv">—</span></div>
+    <div class="stat is-accent"><span class="stat-label">보장기간</span><span class="stat-value" id="res-ins-guarantee">—</span><span class="stat-sub" id="res-ins-guarantee-sub">—</span></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table class="data-table" style="min-width:480px">
+      <thead><tr><th>경과</th><th class="num">갱신형 누적</th><th class="num">비갱신형 누적</th><th class="num">차이 (갱신형 − 비갱신형)</th></tr></thead>
+      <tbody>
+        <tr><td>10년</td><td class="num" id="t-ins-10-re">—</td><td class="num" id="t-ins-10-lv">—</td><td class="num" id="t-ins-10-diff">—</td></tr>
+        <tr><td>20년</td><td class="num" id="t-ins-20-re">—</td><td class="num" id="t-ins-20-lv">—</td><td class="num" id="t-ins-20-diff">—</td></tr>
+        <tr><td>30년</td><td class="num" id="t-ins-30-re">—</td><td class="num" id="t-ins-30-lv">—</td><td class="num" id="t-ins-30-diff">—</td></tr>
+        <tr><td>40년</td><td class="num" id="t-ins-40-re">—</td><td class="num" id="t-ins-40-lv">—</td><td class="num" id="t-ins-40-diff">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-caption">보장기간(가입 나이~만기 나이) 안의 10·20·30·40년 시점 비교입니다. 차이가 음수면 그 시점까지는 갱신형 누적 납입액이 더 적고, 양수면 더 많습니다.</p>
+</div>
+    <div class="calc-foot">
+      <button type="button" id="copy-btn" class="btn-primary">결과 복사</button>
+      <span class="copy-hint">참고용 추정치입니다 · 복사한 내용에는 기준일이 함께 담깁니다</span>
+    </div>
+  </section>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 1 (결과 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+
+  <div class="article-stack">
+    <details class="panel ref-fold" id="example">
+      <summary><span class="ref-head"><span class="ref-title">계산 예시</span><span class="ref-desc">월 소득 320만원·보험료 25만원 / 6만원 vs 3만원 비교</span></span></summary>
+      <div class="ref-body">
+<p><strong>① 소득 대비 적정 보험료 점검:</strong> 월 실수령액 3,200,000원, 월 총 보험료 250,000원이면 보험료 비중은 250,000 ÷ 3,200,000 × 100 = <strong>7.8%</strong>로 참고 범위 5~10% 안입니다. 참고 하한 5%는 160,000원, 상한 10%는 320,000원이며 연 납입액 3,000,000원, 10년 누적 납입액 30,000,000원입니다.</p>
+<p><strong>② 갱신형 vs 비갱신형:</strong> 비갱신형 월 60,000원·20년납(80세 만기 가정 50년 보장), 갱신형 초기 월 30,000원·5년마다 30% 인상이면 아래와 같습니다.</p>
+<div class="example-box">
+  <div class="example-steps">
+    <span>① 10년: 갱신형 4,140,000원 (3만원×60개월 + 3.9만원×60개월) vs 비갱신형 7,200,000원 → 갱신형이 3,060,000원 적음</span>
+    <span>② 20년: 갱신형 11,136,600원 vs 비갱신형 14,400,000원 → 갱신형이 3,263,400원 적음</span>
+    <span>③ 30년: 갱신형 22,960,854원 vs 비갱신형 14,400,000원(납입 종료) → 갱신형이 8,560,854원 많음</span>
+    <span>④ 누적 납입액은 가입 후 약 <strong>23년 3개월(279개월)</strong>에 역전됩니다.</span>
+  </div>
+</div>
+<p class="table-caption">기본 화면의 비갱신형 보장기간은 30세 가입·100세 만기 기준 70년입니다. 위 10·20·30·40년 누적액은 보장기간과 관계없이 비교 시점 기준입니다.</p>
+      </div>
+    </details>
+
+    <details class="panel ref-fold" id="criteria">
+      <summary><span class="ref-head"><span class="ref-title">계산식 &amp; 적용 기준</span><span class="ref-desc">참고 범위 5~10%의 근거와 갱신형·비갱신형 가정</span></span></summary>
+      <div class="ref-body">
+<h3>소득 대비 적정 보험료 점검</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>보험료 비중(%) = 월 총 보험료 ÷ 월 소득 × 100 (연소득 입력 시 월 소득 = 연소득 ÷ 12)</span>
+    <span>참고 하한(5%) = 월 소득 × 5%, 참고 상한(10%) = 월 소득 × 10% · 10% 기준 초과·여유 = 월 소득 × 10% − 월 보험료</span>
+    <span>연 납입액 = 월 보험료 × 12 · 10년 누적 납입액 = 월 보험료 × 120</span>
+    <span>판정: 5% 미만이면 부담은 낮지만 실손 등 기본 보장 확인, 5~10%면 참고 범위 안, 10% 초과면 점검 필요</span>
+  </div>
+</div>
+<p class="table-caption"><strong>참고선의 한계:</strong> 금융감독원·금융위원회가 정한 법정 비율은 없습니다. 보험사·은행 콘텐츠(우리은행 적정보험료분석은 수입 대비 7~10%, 뱅크샐러드 등은 5~10%)에서 통상 참고선으로 안내하는 범위가 5~10%입니다. 소득이 낮으면 5% 이하에서 시작하고 필수 보장(실손·3대 진단비)부터 챙기며, 부양가족이 있는 소득 책임자는 사망·진단 보장을 우선하되 10%를 넘지 않도록 조정하는 식으로 쓰세요. 저축성·연금저축 보험료는 제외하고, 자동차 보험료는 월 환산액(연 보험료 ÷ 12)으로 더합니다.</p>
+
+<h3>갱신형 vs 비갱신형 누적 비교</h3>
+<div class="example-box">
+  <div class="example-steps">
+    <span>갱신형 월 보험료 = 초기 월 보험료 × (1 + 인상률)^갱신 횟수 · 갱신 횟수 = (경과 월 − 1) ÷ (갱신 주기 × 12)의 정수 부분</span>
+    <span>갱신형 누적 납입액 = 매월 갱신형 월 보험료를 더한 금액 (보장기간 종료까지 계속 납입)</span>
+    <span>비갱신형 누적 납입액 = 월 보험료 × min(경과 월, 납입기간 × 12) (납입기간이 끝나면 추가 납입 없음)</span>
+    <span>역전 시점(손익분기) = 갱신형 누적 납입액 ≥ 비갱신형 누적 납입액이 처음 되는 달</span>
+  </div>
+</div>
+<div class="note-warn"><strong>꼭 확인하세요.</strong> ① 갱신형 인상률은 미래에 확정된 값이 아니라 입력한 가정입니다. 실제 갱신 보험료는 갱신 시점의 나이·위험률·손해율에 따라 다시 산정되며, 2026년 실손의료보험 조정률 전체 평균이 7.8% 수준이라는 자료도 있으나 상품·세대별로 차이가 큽니다. 반드시 가입설계서의 갱신 구간별 예시 보험료로 확인하세요. ② 이 비교는 해지환급금, 보장 내용·한도의 차이, 납입면제, 물가상승률, 감액·감액완납, 계약 유지 가능 나이(갱신 종료 연령)를 반영하지 않은 단순 누적 납입액 비교입니다. ③ 같은 보장 조건끼리 비교해야 의미가 있으며, 이 계산기는 특정 상품을 추천하지 않습니다.</div>
+<p class="table-caption">참고 자료: 금융감독원 보험 가입 전 주요 체크사항(갱신형·비갱신형 구조), 보험사·은행 적정보험료 안내(수입의 5~10% 참고선), 2026년 실손보험료 조정률 보도(전체 평균 7.8%, 최근 5년 연평균 9.0%). 2026.12.22 기준 확인.</p>
+      </div>
+    </details>
+
+    <details class="panel tips-panel ref-fold" id="tips" aria-labelledby="tips-title">
+      <summary><span class="ref-head"><span class="ref-title" id="tips-title">실전 활용 팁 · 자주 틀리는 포인트</span><span class="ref-desc">실무에서 순서와 경계를 헷갈리기 쉬운 3가지</span></span></summary>
+      <div class="ref-body">
+      <ul class="tip-list">
+<li class="tip-item"><strong class="tip-title">보험료 비중은 세전 소득이 아니라 세후 실수령액으로 점검하세요</strong><span class="tip-body">세전 월급으로 넣으면 같은 보험료도 비중이 낮게 보여 부담을 작게 느끼게 됩니다. 가족 명의 계약이라도 내 통장에서 나가는 실손·보장성·자동차 보험료는 합산하고, 나중에 돌려받는 저축성·연금저축 보험료는 제외하세요.</span></li>
+<li class="tip-item"><strong class="tip-title">갱신형은 지금 싸 보여도 갱신 주기마다 오릅니다</strong><span class="tip-body">갱신 시 보험료는 나이와 위험률이 반영돼 다시 산정되며, 5년마다 30%씩 오른다고 가정하면 월 3만원은 20년 뒤 85,683원으로 약 2.9배가 됩니다. 인상률은 상품·손해율마다 달라 설계서의 갱신 구간별 예시 보험료로 확인해야 합니다.</span></li>
+<li class="tip-item"><strong class="tip-title">역전 시점은 인상률과 납입기간에 크게 달라집니다</strong><span class="tip-body">비갱신형 6만원·20년납, 갱신형 3만원·5년마다 30% 인상이면 누적 납입액은 약 23년 3개월에 역전됩니다. 인상률이 0%면 40년까지 갱신형이 더 적거나 같고, 같은 보장 조건끼리 비교해야 의미가 있습니다. 해지·승환은 보장 공백과 손실을 먼저 확인하세요.</span></li>
+      </ul>
+      </div>
+    </details>
+
+    <section class="panel" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+<details class="faq-item" open><summary>Q. 소득 대비 적정 보험료 비율은 정해져 있나요?</summary><div class="faq-a"><p>금융당국이 법으로 정한 기준은 없습니다. 보험사와 전문가들이 통상 참고선으로 쓰는 범위는 월 소득의 5~10%입니다. 소득이 낮거나 저축 목표가 있으면 5%부터, 부양가족이 많고 소득을 책임지는 사람이면 보장을 우선해 7~10% 안에서 점검하는 정도로 보세요.</p></div></details>
+<details class="faq-item"><summary>Q. 갱신형과 비갱신형은 무엇이 다른가요?</summary><div class="faq-a"><p>갱신형은 가입 때 보험료가 낮은 대신 3~10년 주기로 갱신할 때 나이와 위험률이 반영되어 보험료가 오르고, 보장을 유지하는 동안 계속 냅니다. 비갱신형은 가입 때 정한 보험료를 10년·20년 같은 납입기간 동안 내고 납입기간이 끝나면 추가 납입 없이 만기(예: 80~100세)까지 보장받습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 손익분기(역전) 시점은 무엇을 의미하나요?</summary><div class="faq-a"><p>가입 후 경과한 달까지 갱신형과 비갱신형이 낸 보험료 누적액이 같아졌다가 갱신형이 처음 더 커지는 시점입니다. 이 시점 전에는 갱신형 누적 납입액이 적고, 이후에는 갱신형이 계속 보험료를 내므로 장기 유지에서는 비갱신형이 유리해질 수 있습니다.</p></div></details>
+<details class="faq-item"><summary>Q. 이 계산 결과로 보험을 해지하거나 갈아타도 되나요?</summary><div class="faq-a"><p>아니요. 기존 계약을 해지하고 새 계약으로 옮기는 승환은 금전적 손실과 보장 공백이 생길 수 있고, 계산기는 해지환급금·보장 내용·납입면제·물가 등을 반영하지 않습니다. 해지나 감액 전에는 보험사와 약관을 확인하고 비교해 보세요.</p></div></details>
+      </div>
+      <p class="disclaimer">※ 본 계산기는 공개된 공식 자료와 일반적인 계산식을 바탕으로 한 <strong>참고용 추정치</strong>입니다. 실제 금융상품 약정·세무·보험 조건에 따라 금액이 달라질 수 있습니다. 가입·대출·해지 전에는 금융기관·보험사·세무 전문가에게 확인하세요.</p>
+    </section>
+
+    <section class="panel" id="related">
+      <h2>함께 쓰면 좋은 계산기</h2>
+<div class="related-grid">
+<a class="related-card" href="../calculators/savings-interest.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">예금·적금 이자 계산기</span><span class="r-sub">금융·대출</span></span></a>
+<a class="related-card" href="../calculators/loan-repayment.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">대출 이자·상환액 계산기</span><span class="r-sub">금융·대출</span></span></a>
+<a class="related-card" href="../calculators/compound-growth.html"><span class="r-icon" aria-hidden="true">₩</span><span><span class="r-title">복리·목돈 만들기 계산기</span><span class="r-sub">금융·대출</span></span></a>
+</div>
+    </section>
+  </div>
+
+<!-- AdSense 슬롯: 승인 후 이 주석 안에 광고 코드를 붙여넣으세요. 입력칸·결과 위에는 절대 배치하지 않습니다. -->
+<div class="ad-slot" aria-hidden="true"><span>광고 영역 2 (설명 아래) · AdSense 슬롯 (승인 후 삽입)</span></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">똑딱계산</p>
+      <p class="footer-desc">복잡한 숫자는 똑딱 세 번이면 끝. 모든 계산은 브라우저에서만 실행되며 입력값은 서버로 전송되지 않습니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="사이트 정보">
+      <a href="../index.html">계산기 홈</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 똑딱계산. 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 신고·정산 금액은 관계 기관 고지와 계약 조건을 확인하세요.</p>
+    <p class="footer-app">홈 화면에 앱처럼 추가하기 — 브라우저 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p>
+  </div>
+</footer>
+<script src="../assets/common.js"></script>
+<script src="/assets/mini-calc.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var $ = QQ.el;
+  function floor0(x) { return Math.floor(x + 1e-9); }
+  var MODE = 'ratio';
+  var HINTS = {
+    ratio: '이번 달 보험료가 월 소득의 5~10% 참고 범위 안인지 점검합니다',
+    renew: '갱신형과 비갱신형의 10·20·30·40년 누적 보험료와 역전 시점을 비교합니다'
+  };
+
+  function calcRatio() {
+    var incomeRaw = Math.max(0, QQ.val('ins-income'));
+    var unit = $('ins-income-unit').value === 'year' ? 'year' : 'month';
+    var premium = Math.max(0, QQ.val('ins-premium'));
+    var monthlyIncome = unit === 'year' ? incomeRaw / 12 : incomeRaw;
+    var ratio = monthlyIncome > 0 ? premium / monthlyIncome * 100 : 0;
+    var band5 = floor0(monthlyIncome * 0.05);
+    var band10 = floor0(monthlyIncome * 0.10);
+    var gap = band10 - premium;
+    var annual = premium * 12;
+    var tenYear = premium * 120;
+    var verdictKey, verdict;
+    if (monthlyIncome <= 0) {
+      verdictKey = 'na'; verdict = '월 소득을 입력하면 보험료 비중을 계산합니다.';
+    } else if (ratio < 5) {
+      verdictKey = 'low'; verdict = '5% 미만 · 부담은 낮은 편입니다. 실손·3대 진단비 등 기본 보장이 빠지지 않았는지 확인하세요.';
+    } else if (ratio <= 10) {
+      verdictKey = 'ok'; verdict = '참고 범위(5~10%) 안 · 적정 수준으로 점검됩니다.';
+    } else {
+      verdictKey = 'high'; verdict = '10% 초과 · 중복 보장·갱신형 특약·저축성 보험료부터 점검해 보세요.';
+    }
+
+    QQ.text('res-ins-ratio', ratio.toFixed(1) + '%');
+    QQ.text('res-ins-verdict', verdict);
+    QQ.text('res-ins-band5', QQ.krw(band5));
+    QQ.text('res-ins-band10', QQ.krw(band10));
+    QQ.text('res-ins-gap', QQ.krw(Math.abs(gap)));
+    QQ.text('res-ins-gap-sub', gap >= 0 ? '10% 상한 대비 여유' : '10% 상한 초과');
+    QQ.text('res-ins-10y', QQ.krw(tenYear));
+    QQ.text('res-ins-annual-sub', '연 납입액 ' + QQ.krw(annual));
+    QQ.text('t-ins-income', QQ.krw(Math.round(monthlyIncome)));
+    QQ.text('t-ins-premium', QQ.krw(premium));
+    QQ.text('t-ins-ratio', ratio.toFixed(1) + '%');
+    QQ.text('t-ins-gap', (gap >= 0 ? '여유 ' : '초과 ') + QQ.krw(Math.abs(gap)));
+    QQ.text('t-ins-annual', QQ.krw(annual));
+    QQ.text('t-ins-10y', QQ.krw(tenYear));
+    var gauge = $('ins-gauge-fill');
+    if (gauge) gauge.style.width = Math.max(0, Math.min(100, ratio / 15 * 100)).toFixed(1) + '%';
+
+    return {
+      incomeRaw: incomeRaw, incomeUnit: unit, monthlyIncome: Math.round(monthlyIncome), premium: premium,
+      ratioPct: Math.round(ratio * 10) / 10, verdict: verdictKey, band5: band5, band10: band10,
+      gap: gap, annual: annual, tenYear: tenYear
+    };
+  }
+
+  function calcRenew() {
+    var levelPremium = Math.max(0, QQ.val('ins-level-premium'));
+    var levelPayYears = Math.floor(QQ.val('ins-level-pay'));
+    if (!(levelPayYears >= 1)) levelPayYears = 1;
+    if (levelPayYears > 60) levelPayYears = 60;
+    var startAge = Math.floor(QQ.val('ins-start-age'));
+    var endAge = Math.floor(QQ.val('ins-end-age'));
+    if (!(startAge >= 0)) startAge = 0;
+    if (!(endAge > startAge)) endAge = startAge + 1;
+    var guaranteeYears = endAge - startAge;
+    if (guaranteeYears > 100) guaranteeYears = 100;
+    var initPremium = Math.max(0, QQ.val('ins-renew-init'));
+    var cycleYears = Number($('ins-renew-cycle').value) || 5;
+    if (cycleYears < 1) cycleYears = 1;
+    var inc = Math.max(0, QQ.val('ins-renew-inc'));
+    if (inc > 200) inc = 200;
+    var cycleMonths = cycleYears * 12;
+    var totalMonths = guaranteeYears * 12;
+
+    var cumRenew = 0, cumLevel = 0, breakeven = null;
+    var horizon = {};
+    var checkYears = [10, 20, 30, 40];
+    for (var m = 1; m <= totalMonths; m++) {
+      var k = Math.floor((m - 1) / cycleMonths);
+      var prem = initPremium * Math.pow(1 + inc / 100, k);
+      cumRenew += prem;
+      if (m <= levelPayYears * 12) cumLevel += levelPremium;
+      if (breakeven === null && cumRenew >= cumLevel) breakeven = m;
+      if (m % 12 === 0) {
+        var y = m / 12;
+        if (checkYears.indexOf(y) !== -1) {
+          horizon[y] = { renew: Math.round(cumRenew), level: Math.round(cumLevel), diff: Math.round(cumRenew - cumLevel) };
+        }
+      }
+    }
+    var firstRenew = initPremium * (1 + inc / 100);
+    var beText, beYears = null;
+    if (breakeven !== null) {
+      var by = Math.floor(breakeven / 12);
+      var bm = breakeven % 12;
+      beYears = Math.round(breakeven / 12 * 100) / 100;
+      beText = (by > 0 ? by + '년' : '') + (bm > 0 ? (by > 0 ? ' ' : '') + bm + '개월' : (by > 0 ? '' : '0개월'));
+    } else {
+      beText = '보장기간 내 역전 없음';
+    }
+
+    QQ.text('res-ins-breakeven', breakeven !== null ? beText : beText);
+    QQ.text('res-ins-first-renew', QQ.krw(Math.round(firstRenew)));
+    QQ.text('res-ins-first-renew-sub', cycleYears + '년 후 첫 갱신 시 (인상률 ' + inc + '%)');
+    QQ.text('res-ins-guarantee', guaranteeYears + '년');
+    QQ.text('res-ins-guarantee-sub', startAge + '세 ~ ' + endAge + '세');
+    QQ.text('res-ins-20-re', horizon[20] ? QQ.krw(horizon[20].renew) : '—');
+    QQ.text('res-ins-20-lv', horizon[20] ? QQ.krw(horizon[20].level) : '—');
+
+    var note;
+    if (breakeven !== null) {
+      note = '가입 후 ' + beText + '째에 갱신형 누적 납입액이 비갱신형을 넘습니다 · 갱신 ' + cycleYears + '년 주기 · 인상률 ' + inc + '% 가정 · 보장 ' + guaranteeYears + '년';
+    } else {
+      note = '보장기간 ' + guaranteeYears + '년 안에는 갱신형 누적 납입액이 비갱신형을 넘지 않습니다 · 갱신 ' + cycleYears + '년 주기 · 인상률 ' + inc + '% 가정';
+    }
+    QQ.text('res-ins-breakeven-note', note);
+
+    var horizonsOut = [];
+    checkYears.forEach(function (yr) {
+      var alive = yr <= guaranteeYears && horizon[yr];
+      QQ.text('t-ins-' + yr + '-re', alive ? QQ.krw(horizon[yr].renew) : '—');
+      QQ.text('t-ins-' + yr + '-lv', alive ? QQ.krw(horizon[yr].level) : '—');
+      QQ.text('t-ins-' + yr + '-diff', alive ? ((horizon[yr].diff > 0 ? '+' : '') + QQ.krw(horizon[yr].diff)) : '보장 종료');
+      if (alive) horizonsOut.push({ year: yr, renew: horizon[yr].renew, level: horizon[yr].level, diff: horizon[yr].diff });
+    });
+
+    return {
+      levelPremium: levelPremium, levelPayYears: levelPayYears, startAge: startAge, endAge: endAge,
+      guaranteeYears: guaranteeYears, initPremium: initPremium, cycleYears: cycleYears, incRate: inc,
+      firstRenewPremium: Math.round(firstRenew), breakevenMonth: breakeven, breakevenYears: beYears,
+      breakevenText: beText, horizons: horizonsOut
+    };
+  }
+
+  function applyMode() {
+    var isRenew = MODE === 'renew';
+    $('ins-ratio-panel').hidden = isRenew;
+    $('ins-renew-panel').hidden = !isRenew;
+    $('ins-rp-ratio').hidden = isRenew;
+    $('ins-rp-renew').hidden = !isRenew;
+    QQ.text('ins-mode-hint', HINTS[MODE]);
+    Array.prototype.forEach.call(document.querySelectorAll('#ins-tabs .seg-btn'), function (b) {
+      var on = b.getAttribute('data-insmode') === MODE;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    window.__INS_MODE__ = MODE;
+  }
+
+  function calc() {
+    var ratio = calcRatio();
+    var renew = calcRenew();
+    window.__INS_RESULT__ = { ratio: ratio, renew: renew };
+  }
+
+  function summary() {
+    if (!window.__INS_RESULT__) calc();
+    var x = window.__INS_RESULT__;
+    if (window.__INS_MODE__ === 'renew') {
+      var r = x.renew;
+      return [
+        '[똑딱계산] 갱신형 vs 비갱신형 누적 보험료 비교',
+        '비갱신 ' + QQ.krw(r.levelPremium) + '×' + r.levelPayYears + '년납 vs 갱신형 ' + QQ.krw(r.initPremium) + ' 시작·' + r.cycleYears + '년 주기 ' + r.incRate + '% 인상 가정',
+        '역전 시점 ' + r.breakevenText + ' · 20년 갱신형 ' + QQ.krw(r.horizons.filter(function (h) { return h.year === 20; }).map(function (h) { return h.renew; })[0] || 0) + ' vs 비갱신형',
+        '※ 참고용 추정치 · 실제 견적 아님 · 기준일 2026-12-22'
+      ].join('\n');
+    }
+    var q = x.ratio;
+    return [
+      '[똑딱계산] 소득 대비 적정 보험료 점검',
+      '월 소득 ' + QQ.krw(q.monthlyIncome) + ' · 월 보험료 ' + QQ.krw(q.premium) + ' → 비중 ' + q.ratioPct.toFixed(1) + '% (' + q.verdict + ')',
+      '참고 범위 5~10%: ' + QQ.krw(q.band5) + ' ~ ' + QQ.krw(q.band10) + ' · 연 납입 ' + QQ.krw(q.annual) + ' · 10년 누적 ' + QQ.krw(q.tenYear),
+      '※ 참고용 추정치 · 공식 기준 아님 · 기준일 2026-12-22'
+    ].join('\n');
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('#ins-tabs .seg-btn'), function (b) {
+    b.addEventListener('click', function () {
+      MODE = b.getAttribute('data-insmode') === 'renew' ? 'renew' : 'ratio';
+      applyMode();
+      calc();
+    });
+  });
+  QQ.initKrwInputs();
+  applyMode();
+  QQ.initCopy(summary);
+  QQ.bind(calc);
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+}
+</script>
+</body>
+</html>
