@@ -142,6 +142,92 @@
     });
   };
 
+  /* 홈 계산기 검색·분류 필터 */
+  QQ.initFinder = function () {
+    var root = document.getElementById('finder');
+    if (!root || root.getAttribute('data-ready') === '1') return;
+    var input = document.getElementById('calc-search');
+    if (!input) return;
+    root.setAttribute('data-ready', '1');
+
+    var clearBtn = document.getElementById('search-clear');
+    var resetBtn = document.getElementById('finder-reset');
+    var empty = document.getElementById('finder-empty');
+    var status = document.getElementById('finder-status');
+    var pills = Array.prototype.slice.call(root.querySelectorAll('.filter-pill'));
+    var sections = Array.prototype.slice.call(document.querySelectorAll('[data-cat-section]'));
+    var tiles = Array.prototype.slice.call(document.querySelectorAll('.calc-tile[data-cat]'));
+    var items = tiles.map(function (el) {
+      return {
+        el: el,
+        cat: el.getAttribute('data-cat') || '',
+        hay: ((el.textContent || '') + ' ' + (el.getAttribute('data-keywords') || '')).toLowerCase()
+      };
+    });
+    var state = { cat: 'all' };
+
+    function apply() {
+      var tokens = input.value.toLowerCase().replace(/,/g, ' ').split(/\s+/).filter(Boolean);
+      var shown = 0;
+      var counts = {};
+      items.forEach(function (it) {
+        var okCat = state.cat === 'all' || it.cat === state.cat;
+        var okQuery = tokens.every(function (t) { return it.hay.indexOf(t) !== -1; });
+        var ok = okCat && okQuery;
+        it.el.hidden = !ok;
+        if (ok) {
+          shown += 1;
+          counts[it.cat] = (counts[it.cat] || 0) + 1;
+        }
+      });
+      sections.forEach(function (sec) {
+        var c = sec.getAttribute('data-cat-section');
+        sec.hidden = !counts[c];
+      });
+      if (empty) empty.hidden = shown !== 0;
+      if (status) {
+        status.textContent = shown === 0 ? '검색 결과가 없습니다.' : '계산기 ' + shown + '개가 표시되고 있습니다.';
+      }
+      if (clearBtn) clearBtn.hidden = input.value.length === 0;
+      pills.forEach(function (p) {
+        var active = p.getAttribute('data-filter') === state.cat;
+        p.classList.toggle('is-active', active);
+        p.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    }
+
+    function reset() {
+      input.value = '';
+      state.cat = 'all';
+      apply();
+      input.focus();
+    }
+
+    input.addEventListener('input', apply);
+    input.addEventListener('search', apply);
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && input.value) {
+        input.value = '';
+        apply();
+      }
+    });
+    if (clearBtn) {
+      clearBtn.addEventListener('click', function () {
+        input.value = '';
+        apply();
+        input.focus();
+      });
+    }
+    if (resetBtn) resetBtn.addEventListener('click', reset);
+    pills.forEach(function (p) {
+      p.addEventListener('click', function () {
+        state.cat = p.getAttribute('data-filter') || 'all';
+        apply();
+      });
+    });
+    apply();
+  };
+
   /* 폼 안의 모든 input/change에서 즉시 계산하고, 초기화 버튼을 연결합니다. */
   QQ.bind = function (calc) {
     var form = document.getElementById('calc-form');

@@ -14,12 +14,12 @@ Cloudflare Pages, GitHub Pages, Netlify, Vercel 등 어떤 정적 호스팅에�
    - `calculators/*.html` (10개) — `canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD의 `url`/`item`
    - `sitemap.xml` (모든 `<loc>`)
    - `robots.txt` (`Sitemap:` 줄)
-2. 연락처 이메일 `hello@example.com` 을 실제 운영 이메일로 바꿉니다. (`about.html`, `privacy.html`, `terms.html`)
+2. 연락처 이메일은 `dbtjd3590@naver.com` 으로 설정되어 있습니다. (`about.html`, `privacy.html`, `terms.html`) 다른 이메일로 바꾸려면 세 파일에서 `dbtjd3590@naver.com` 을 찾아 바꾸세요.
 3. 한 번에 바꾸려면 사이트 폴더에서:
    ```bash
    # 예: 도메인을 ttokttak-calc.com 으로 바꿀 때
    grep -rl "https://example.com" . | xargs sed -i 's#https://example.com#https://ttokttak-calc.com#g'
-   grep -rl "hello@example.com" . | xargs sed -i 's#hello@example.com#you@yourdomain.com#g'
+   grep -rl "dbtjd3590@naver.com" . | xargs sed -i 's#dbtjd3590@naver.com#you@yourdomain.com#g'
    ```
    ※ `DEPLOY-GUIDE.md` 자체는 바꾸지 않아도 됩니다(배포에서 빼도 됨).
 
