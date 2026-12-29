@@ -68,10 +68,10 @@
             <table class="data-table" style="min-width:520px">
               <thead><tr><th>실수</th><th>장부에서 보이는 증상</th><th>해결 한 줄</th></tr></thead>
               <tbody>
-                <tr><td><strong>① 마이너스 입력</strong><br>차변에 <strong>-50원</strong></td><td>미지급금이 50원 줄지 않고 오히려 50원 늘어남</td><td>마이너스를 빼고 <strong>차변 미지급금 50원 / 대변 보통예금 50원</strong> 양수로 입력</td></tr>
-                <tr><td><strong>② 거래처 코드 불일치</strong><br>발생은 카드 A, 정리는 공용 코드</td><td>미지급금 합계는 맞는데 카드 A 잔액만 그대로 남음</td><td>발생 전표의 대변과 정산 전표의 차변에 <strong>같은 카드(거래처) 코드</strong></td></tr>
-                <tr><td><strong>③ 단수 차이</strong><br>발생 120,550원 vs 결제 120,500원</td><td>미지급금에 50원 꼬리가 남음</td><td>마감 전이면 <strong>결제 전표 금액을 수정</strong>, 마감 후면 <strong>대체전표 한 줄</strong></td></tr>
-                <tr><td><strong>④ 카드 엇갈림</strong><br>발생은 카드 A, 결제는 카드 B</td><td>카드 A +100,000원, 카드 B −100,000원, 합계는 0</td><td><strong>차변 미지급금(카드 A) / 대변 미지급금(카드 B)</strong> 1줄 상계</td></tr>
+                <tr><td class="wrap"><strong>① 마이너스 입력</strong><br>차변에 <strong>-50원</strong></td><td class="wrap">미지급금이 50원 줄지 않고 오히려 50원 늘어남</td><td class="wrap">마이너스를 빼고 <strong>차변 미지급금 50원 / 대변 보통예금 50원</strong> 양수로 입력</td></tr>
+                <tr><td class="wrap"><strong>② 거래처 코드 불일치</strong><br>발생은 카드 A, 정리는 공용 코드</td><td class="wrap">미지급금 합계는 맞는데 카드 A 잔액만 그대로 남음</td><td class="wrap">발생 전표의 대변과 정산 전표의 차변에 <strong>같은 카드(거래처) 코드</strong></td></tr>
+                <tr><td class="wrap"><strong>③ 단수 차이</strong><br>발생 120,550원 vs 결제 120,500원</td><td class="wrap">미지급금에 50원 꼬리가 남음</td><td class="wrap">마감 전이면 <strong>결제 전표 금액을 수정</strong>, 마감 후면 <strong>대체전표 한 줄</strong></td></tr>
+                <tr><td class="wrap"><strong>④ 카드 엇갈림</strong><br>발생은 카드 A, 결제는 카드 B</td><td class="wrap">카드 A +100,000원, 카드 B −100,000원, 합계는 0</td><td class="wrap"><strong>차변 미지급금(카드 A) / 대변 미지급금(카드 B)</strong> 1줄 상계</td></tr>
               </tbody>
             </table>
           </div>
@@ -140,9 +140,9 @@
             <table class="data-table" style="min-width:640px">
               <thead><tr><th>전표</th><th>계정 · 방향</th><th>거래처(카드) 코드</th><th class="num">금액</th><th>그 코드의 잔액</th></tr></thead>
               <tbody>
-                <tr><td>4월 14일 발생</td><td>미지급금 · 대변</td><td>카드 A</td><td class="num">120,550원</td><td>카드 A +120,550원</td></tr>
-                <tr><td>5월 1일 정리 (잘못)</td><td>미지급금 · 차변</td><td>공용 카드결제</td><td class="num">120,550원</td><td>카드 A 그대로 +120,550원, 공용 카드결제 −120,550원</td></tr>
-                <tr class="is-total"><td>5월 1일 정리 (올바름)</td><td>미지급금 · 차변</td><td><strong>카드 A</strong></td><td class="num">120,550원</td><td><strong>카드 A 0원</strong></td></tr>
+                <tr><td class="wrap">4월 14일 발생</td><td>미지급금 · 대변</td><td>카드 A</td><td class="num">120,550원</td><td class="wrap">카드 A +120,550원</td></tr>
+                <tr><td class="wrap">5월 1일 정리 (잘못)</td><td>미지급금 · 차변</td><td>공용 카드결제</td><td class="num">120,550원</td><td class="wrap">카드 A 그대로 +120,550원, 공용 카드결제 −120,550원</td></tr>
+                <tr class="is-total"><td class="wrap">5월 1일 정리 (올바름)</td><td>미지급금 · 차변</td><td><strong>카드 A</strong></td><td class="num">120,550원</td><td class="wrap"><strong>카드 A 0원</strong></td></tr>
               </tbody>
             </table>
           </div>
@@ -167,9 +167,9 @@
             <table class="data-table" style="min-width:600px">
               <thead><tr><th>방법</th><th>쓸 수 있는 경우</th><th>넣는 전표</th></tr></thead>
               <tbody>
-                <tr class="is-total"><td><strong>① 원래 결제 전표 수정</strong></td><td>마감 전이라 그 전표를 열어 고칠 수 있을 때 (가장 깔끔)</td><td>5월 1일 결제 전표 금액을 120,500원 → <strong>120,550원</strong>으로 수정</td></tr>
-                <tr><td><strong>② 대체전표 · 통장 실출금 120,550원</strong></td><td>결제 전표는 120,500원인데 통장에서 실제로는 120,550원이 다 나갔을 때</td><td>차변 미지급금(카드 A) 50원 / 대변 <strong>보통예금</strong> 50원</td></tr>
-                <tr><td><strong>② 대체전표 · 통장 실출금 120,500원</strong></td><td>통장에서 실제로 나간 것도 120,500원이 맞을 때</td><td>차변 미지급금(카드 A) 50원 / 대변 <strong>잡이익</strong> 50원 (또는 원래 비용 계정을 50원 차감)</td></tr>
+                <tr class="is-total"><td class="wrap"><strong>① 원래 결제 전표 수정</strong></td><td class="wrap">마감 전이라 그 전표를 열어 고칠 수 있을 때 (가장 깔끔)</td><td class="wrap">5월 1일 결제 전표 금액을 120,500원 → <strong>120,550원</strong>으로 수정</td></tr>
+                <tr><td class="wrap"><strong>② 대체전표 · 통장 실출금 120,550원</strong></td><td class="wrap">결제 전표는 120,500원인데 통장에서 실제로는 120,550원이 다 나갔을 때</td><td class="wrap">차변 미지급금(카드 A) 50원 / 대변 <strong>보통예금</strong> 50원</td></tr>
+                <tr><td class="wrap"><strong>② 대체전표 · 통장 실출금 120,500원</strong></td><td class="wrap">통장에서 실제로 나간 것도 120,500원이 맞을 때</td><td class="wrap">차변 미지급금(카드 A) 50원 / 대변 <strong>잡이익</strong> 50원 (또는 원래 비용 계정을 50원 차감)</td></tr>
               </tbody>
             </table>
           </div>
