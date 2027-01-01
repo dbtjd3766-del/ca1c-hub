@@ -254,9 +254,15 @@
   </url>
   <url>
     <loc>https://calcddok.com/guide/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calcddok.com/guide/vat-filing-2027-jan.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://calcddok.com/guide/freelancer-withholding-2027.html</loc>
